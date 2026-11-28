@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T17:48:08.338932+00:00",
-  "rows_total_scanned_last_run": 1298,
-  "rows_mexico_last_run": 15,
-  "overall_avg_tone_4h": -1.153,
+  "generated_at": "2026-11-28T23:08:36.753506+00:00",
+  "rows_total_scanned_last_run": 2141,
+  "rows_mexico_last_run": 29,
+  "overall_avg_tone_4h": -1.418,
   "timeline": [
     {
       "time": "2026-11-25T23:15",
@@ -148,140 +148,165 @@
       "time": "2026-11-28T17:15",
       "avg_tone": -0.817,
       "n_articles": 7
+    },
+    {
+      "time": "2026-11-28T22:30",
+      "avg_tone": -3.296,
+      "n_articles": 6
+    },
+    {
+      "time": "2026-11-28T22:45",
+      "avg_tone": -1.685,
+      "n_articles": 7
+    },
+    {
+      "time": "2026-11-28T23:00",
+      "avg_tone": -2.044,
+      "n_articles": 10
+    },
+    {
+      "time": "2026-11-28T23:15",
+      "avg_tone": -2.201,
+      "n_articles": 6
     }
   ],
   "top_sources": [
     {
-      "source": "pressdemocrat.com",
+      "source": "ksat.com",
       "n": 2,
-      "avg_tone": 0.429
+      "avg_tone": -2.273
     },
     {
-      "source": "eonline.com",
-      "n": 1,
-      "avg_tone": 4.476
+      "source": "variety.com",
+      "n": 2,
+      "avg_tone": 0.368
     },
     {
-      "source": "gizchina.com",
-      "n": 1,
-      "avg_tone": 0.871
+      "source": "dailybreeze.com",
+      "n": 2,
+      "avg_tone": -1.61
     },
     {
-      "source": "el-balad.com",
-      "n": 1,
-      "avg_tone": -1.89
+      "source": "riotimesonline.com",
+      "n": 2,
+      "avg_tone": -2.004
     },
     {
-      "source": "iheart.com",
+      "source": "wnd.com",
       "n": 1,
-      "avg_tone": -5.727
+      "avg_tone": -5.097
     },
     {
-      "source": "nypost.com",
+      "source": "ibtimes.co.uk",
       "n": 1,
-      "avg_tone": -2.522
+      "avg_tone": -3.214
     },
     {
-      "source": "tennesseetitans.com",
+      "source": "postandcourier.com",
       "n": 1,
-      "avg_tone": 0.771
+      "avg_tone": 1.818
     },
     {
-      "source": "niagarafallsreview.ca",
+      "source": "canada.com",
       "n": 1,
-      "avg_tone": -1.698
+      "avg_tone": 2.475
     },
     {
-      "source": "elitetraveler.com",
+      "source": "latintimes.com",
       "n": 1,
-      "avg_tone": 4.412
+      "avg_tone": -5.464
     },
     {
-      "source": "wellandtribune.ca",
+      "source": "wsls.com",
       "n": 1,
-      "avg_tone": -1.698
+      "avg_tone": -3.723
     },
     {
-      "source": "timminspress.com",
+      "source": "union-bulletin.com",
       "n": 1,
-      "avg_tone": 8.262
+      "avg_tone": -3.576
     },
     {
-      "source": "jamaica-gleaner.com",
+      "source": "al-monitor.com",
       "n": 1,
-      "avg_tone": 4.028
+      "avg_tone": -2.249
     },
     {
-      "source": "kimt.com",
+      "source": "reflector.com",
       "n": 1,
-      "avg_tone": -2.551
+      "avg_tone": -3.861
     },
     {
-      "source": "fox21online.com",
+      "source": "news4jax.com",
       "n": 1,
-      "avg_tone": 5.124
+      "avg_tone": -3.723
+    },
+    {
+      "source": "jalopnik.com",
+      "n": 1,
+      "avg_tone": -1.818
     }
   ],
   "top_themes": [
     {
-      "theme": "NATURAL_DISASTER_WILDFIRES",
-      "n": 30
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 53
     },
     {
-      "theme": "TAX_ETHNICITY_BOLIVIA",
-      "n": 19
+      "theme": "WB_135_TRANSPORT",
+      "n": 53
     },
     {
-      "theme": "NATURAL_DISASTER_WILDFIRE",
-      "n": 18
-    },
-    {
-      "theme": "CRISISLEX_T01_CAUTION_ADVICE",
-      "n": 18
-    },
-    {
-      "theme": "WB_1803_TRANSPORT_INFRASTRUCTURE",
-      "n": 14
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 51
     },
     {
       "theme": "SOC_POINTSOFINTEREST_AIRPORT",
-      "n": 12
+      "n": 49
+    },
+    {
+      "theme": "WB_1803_TRANSPORT_INFRASTRUCTURE",
+      "n": 49
     },
     {
       "theme": "WB_1804_AIRPORTS",
-      "n": 12
+      "n": 49
     },
     {
-      "theme": "GEN_HOLIDAY",
-      "n": 8
+      "theme": "LEADER",
+      "n": 47
     },
     {
-      "theme": "SECURITY_SERVICES",
-      "n": 7
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 44
     },
     {
-      "theme": "TAX_FNCACT_POLICE",
-      "n": 7
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 42
     },
     {
-      "theme": "WB_2024_ANTI_CORRUPTION_AUTHORITIES",
-      "n": 7
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 39
     },
     {
-      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
-      "n": 7
+      "theme": "WB_2670_JOBS",
+      "n": 39
     },
     {
-      "theme": "WB_831_GOVERNANCE",
-      "n": 7
+      "theme": "TAX_ETHNICITY_PALESTINIAN",
+      "n": 39
     },
     {
-      "theme": "WB_832_ANTI_CORRUPTION",
-      "n": 7
+      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
+      "n": 38
     },
     {
-      "theme": "TAX_FNCACT_CHEF",
-      "n": 7
+      "theme": "IMMIGRATION",
+      "n": 37
+    },
+    {
+      "theme": "WB_2769_JOBS_STRATEGIES",
+      "n": 37
     }
   ]
 }
