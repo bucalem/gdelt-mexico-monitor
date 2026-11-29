@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-11-28T23:08:36.753506+00:00",
-  "rows_total_scanned_last_run": 2141,
-  "rows_mexico_last_run": 29,
-  "overall_avg_tone_4h": -1.418,
+  "generated_at": "2026-11-29T03:42:05.625499+00:00",
+  "rows_total_scanned_last_run": 1537,
+  "rows_mexico_last_run": 10,
+  "overall_avg_tone_4h": -1.619,
   "timeline": [
-    {
-      "time": "2026-11-25T23:15",
-      "avg_tone": 0.298,
-      "n_articles": 11
-    },
-    {
-      "time": "2026-11-25T23:30",
-      "avg_tone": -1.311,
-      "n_articles": 10
-    },
-    {
-      "time": "2026-11-25T23:45",
-      "avg_tone": 0.341,
-      "n_articles": 14
-    },
-    {
-      "time": "2026-11-26T00:00",
-      "avg_tone": 0.226,
-      "n_articles": 15
-    },
     {
       "time": "2026-11-26T05:15",
       "avg_tone": -1.393,
@@ -168,145 +148,140 @@
       "time": "2026-11-28T23:15",
       "avg_tone": -2.201,
       "n_articles": 6
+    },
+    {
+      "time": "2026-11-29T03:00",
+      "avg_tone": 3.693,
+      "n_articles": 2
+    },
+    {
+      "time": "2026-11-29T03:15",
+      "avg_tone": -1.851,
+      "n_articles": 4
+    },
+    {
+      "time": "2026-11-29T03:30",
+      "avg_tone": -1.4,
+      "n_articles": 2
+    },
+    {
+      "time": "2026-11-29T03:45",
+      "avg_tone": -4.102,
+      "n_articles": 2
     }
   ],
   "top_sources": [
     {
-      "source": "ksat.com",
-      "n": 2,
-      "avg_tone": -2.273
-    },
-    {
-      "source": "variety.com",
-      "n": 2,
-      "avg_tone": 0.368
-    },
-    {
-      "source": "dailybreeze.com",
-      "n": 2,
-      "avg_tone": -1.61
-    },
-    {
-      "source": "riotimesonline.com",
-      "n": 2,
-      "avg_tone": -2.004
-    },
-    {
-      "source": "wnd.com",
+      "source": "thegazette.com",
       "n": 1,
-      "avg_tone": -5.097
+      "avg_tone": -4.717
     },
     {
-      "source": "ibtimes.co.uk",
+      "source": "abc7news.com",
       "n": 1,
-      "avg_tone": -3.214
+      "avg_tone": -3.487
     },
     {
-      "source": "postandcourier.com",
+      "source": "thetelegraphandargus.co.uk",
       "n": 1,
-      "avg_tone": 1.818
+      "avg_tone": 2.036
     },
     {
-      "source": "canada.com",
+      "source": "zerohedge.com",
       "n": 1,
-      "avg_tone": 2.475
+      "avg_tone": -4.836
     },
     {
-      "source": "latintimes.com",
+      "source": "wrestlinginc.com",
       "n": 1,
-      "avg_tone": -5.464
+      "avg_tone": -4.469
     },
     {
-      "source": "wsls.com",
+      "source": "abc13.com",
       "n": 1,
-      "avg_tone": -3.723
+      "avg_tone": -3.487
     },
     {
-      "source": "union-bulletin.com",
+      "source": "walkermn.com",
       "n": 1,
-      "avg_tone": -3.576
+      "avg_tone": 5.124
     },
     {
-      "source": "al-monitor.com",
+      "source": "nypost.com",
       "n": 1,
-      "avg_tone": -2.249
+      "avg_tone": -4.573
     },
     {
-      "source": "reflector.com",
+      "source": "grandprix247.com",
       "n": 1,
-      "avg_tone": -3.861
+      "avg_tone": 0.961
     },
     {
-      "source": "news4jax.com",
+      "source": "azbigmedia.com",
       "n": 1,
-      "avg_tone": -3.723
-    },
-    {
-      "source": "jalopnik.com",
-      "n": 1,
-      "avg_tone": -1.818
+      "avg_tone": 6.425
     }
   ],
   "top_themes": [
     {
-      "theme": "GENERAL_GOVERNMENT",
-      "n": 53
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 43
     },
     {
-      "theme": "WB_135_TRANSPORT",
-      "n": 53
+      "theme": "TAX_FNCACT_DRIVERS",
+      "n": 18
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 16
     },
     {
       "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 51
+      "n": 16
+    },
+    {
+      "theme": "WB_135_TRANSPORT",
+      "n": 14
+    },
+    {
+      "theme": "NATURAL_DISASTER_EARTHQUAKE",
+      "n": 14
+    },
+    {
+      "theme": "CRISISLEX_T01_CAUTION_ADVICE",
+      "n": 14
     },
     {
       "theme": "SOC_POINTSOFINTEREST_AIRPORT",
-      "n": 49
+      "n": 12
     },
     {
       "theme": "WB_1803_TRANSPORT_INFRASTRUCTURE",
-      "n": 49
+      "n": 12
     },
     {
       "theme": "WB_1804_AIRPORTS",
-      "n": 49
+      "n": 12
     },
     {
-      "theme": "LEADER",
-      "n": 47
+      "theme": "TAX_ETHNICITY_POLE",
+      "n": 12
     },
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 44
+      "theme": "CRISISLEX_T11_UPDATESSYMPATHY",
+      "n": 10
     },
     {
-      "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 42
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 10
     },
     {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 39
-    },
-    {
-      "theme": "WB_2670_JOBS",
-      "n": 39
+      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
+      "n": 9
     },
     {
       "theme": "TAX_ETHNICITY_PALESTINIAN",
-      "n": 39
-    },
-    {
-      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
-      "n": 38
-    },
-    {
-      "theme": "IMMIGRATION",
-      "n": 37
-    },
-    {
-      "theme": "WB_2769_JOBS_STRATEGIES",
-      "n": 37
+      "n": 8
     }
   ]
 }
