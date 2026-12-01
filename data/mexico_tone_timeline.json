@@ -1,44 +1,9 @@
 {
-  "generated_at": "2026-12-01T01:13:41.567636+00:00",
-  "rows_total_scanned_last_run": 1115,
-  "rows_mexico_last_run": 19,
-  "overall_avg_tone_4h": -0.148,
+  "generated_at": "2026-12-01T17:23:39.734257+00:00",
+  "rows_total_scanned_last_run": 6360,
+  "rows_mexico_last_run": 92,
+  "overall_avg_tone_4h": -0.909,
   "timeline": [
-    {
-      "time": "2026-11-28T01:30",
-      "avg_tone": -0.745,
-      "n_articles": 12
-    },
-    {
-      "time": "2026-11-28T09:00",
-      "avg_tone": -1.697,
-      "n_articles": 2
-    },
-    {
-      "time": "2026-11-28T09:15",
-      "avg_tone": -1.158,
-      "n_articles": 4
-    },
-    {
-      "time": "2026-11-28T09:30",
-      "avg_tone": -1.287,
-      "n_articles": 4
-    },
-    {
-      "time": "2026-11-28T09:45",
-      "avg_tone": -5.338,
-      "n_articles": 9
-    },
-    {
-      "time": "2026-11-28T17:00",
-      "avg_tone": 2.304,
-      "n_articles": 8
-    },
-    {
-      "time": "2026-11-28T17:15",
-      "avg_tone": -0.817,
-      "n_articles": 7
-    },
     {
       "time": "2026-11-28T22:30",
       "avg_tone": -3.296,
@@ -158,145 +123,165 @@
       "time": "2026-12-01T00:45",
       "avg_tone": -1.696,
       "n_articles": 19
+    },
+    {
+      "time": "2026-12-01T16:45",
+      "avg_tone": -1.425,
+      "n_articles": 21
+    },
+    {
+      "time": "2026-12-01T17:00",
+      "avg_tone": -2.593,
+      "n_articles": 25
+    },
+    {
+      "time": "2026-12-01T17:15",
+      "avg_tone": -0.389,
+      "n_articles": 21
+    },
+    {
+      "time": "2026-12-01T17:30",
+      "avg_tone": -2.806,
+      "n_articles": 25
     }
   ],
   "top_sources": [
     {
-      "source": "thedailymeal.com",
+      "source": "riviera-maya-news.com",
+      "n": 5,
+      "avg_tone": -5.036
+    },
+    {
+      "source": "prnewswire.com",
+      "n": 3,
+      "avg_tone": 3.364
+    },
+    {
+      "source": "aol.com",
       "n": 2,
-      "avg_tone": 2.369
+      "avg_tone": -1.17
     },
     {
-      "source": "usmagazine.com",
+      "source": "finanznachrichten.de",
       "n": 2,
-      "avg_tone": -6.128
+      "avg_tone": 2.284
     },
     {
-      "source": "medicinehatnews.com",
+      "source": "cbs4local.com",
       "n": 2,
-      "avg_tone": -0.778
+      "avg_tone": -5.986
     },
     {
-      "source": "postregister.com",
-      "n": 1,
-      "avg_tone": -4.762
+      "source": "kesq.com",
+      "n": 2,
+      "avg_tone": 0.615
     },
     {
-      "source": "kvia.com",
-      "n": 1,
-      "avg_tone": -6.314
+      "source": "sun-sentinel.com",
+      "n": 2,
+      "avg_tone": -4.793
     },
     {
-      "source": "dailybulletin.com",
-      "n": 1,
-      "avg_tone": -3.324
+      "source": "zerohedge.com",
+      "n": 2,
+      "avg_tone": -4.809
     },
     {
-      "source": "kpcnews.com",
-      "n": 1,
-      "avg_tone": -2.652
+      "source": "republicanherald.com",
+      "n": 2,
+      "avg_tone": -4.793
     },
     {
-      "source": "theobserver.ca",
+      "source": "wtae.com",
       "n": 1,
-      "avg_tone": 0.391
+      "avg_tone": -4.957
     },
     {
-      "source": "orangeville.com",
+      "source": "wcvb.com",
       "n": 1,
-      "avg_tone": 0.377
+      "avg_tone": -4.957
     },
     {
-      "source": "koat.com",
+      "source": "kccu.org",
       "n": 1,
-      "avg_tone": -3.201
+      "avg_tone": -3.805
     },
     {
-      "source": "krforadio.com",
+      "source": "intelligencer.ca",
       "n": 1,
-      "avg_tone": 0.671
+      "avg_tone": 3.21
     },
     {
-      "source": "livemint.com",
+      "source": "dailybreeze.com",
       "n": 1,
-      "avg_tone": -0.239
+      "avg_tone": 2.569
     },
     {
-      "source": "kool1017.com",
+      "source": "abc6onyourside.com",
       "n": 1,
-      "avg_tone": 0.671
-    },
-    {
-      "source": "puckettspond.com",
-      "n": 1,
-      "avg_tone": 0.365
-    },
-    {
-      "source": "santafenewmexican.com",
-      "n": 1,
-      "avg_tone": -6.574
+      "avg_tone": -6.417
     }
   ],
   "top_themes": [
     {
-      "theme": "TAX_ETHNICITY_AMERICAN",
-      "n": 36
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 184
     },
     {
-      "theme": "ECON_WORLDCURRENCIES_DOLLAR",
-      "n": 33
+      "theme": "CRISISLEX_C07_SAFETY",
+      "n": 162
     },
     {
-      "theme": "GENERAL_HEALTH",
-      "n": 28
+      "theme": "LEGISLATION",
+      "n": 144
     },
     {
-      "theme": "MEDICAL",
-      "n": 28
+      "theme": "EPU_POLICY_LAW",
+      "n": 142
     },
     {
-      "theme": "CRISISLEX_C03_WELLBEING_HEALTH",
-      "n": 28
+      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
+      "n": 127
     },
     {
-      "theme": "SOC_POINTSOFINTEREST_HOSPITAL",
-      "n": 24
-    },
-    {
-      "theme": "TAX_MILITARY_TITLE_OFFICER",
-      "n": 20
-    },
-    {
-      "theme": "TAX_FNCACT_OFFICER",
-      "n": 20
-    },
-    {
-      "theme": "TAX_FNCACT_BABY",
-      "n": 19
+      "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
+      "n": 122
     },
     {
       "theme": "SECURITY_SERVICES",
-      "n": 18
+      "n": 116
     },
     {
-      "theme": "CONSTITUTIONAL",
-      "n": 14
+      "theme": "WB_840_JUSTICE",
+      "n": 115
     },
     {
-      "theme": "TAX_ETHNICITY_CANADIAN",
-      "n": 13
+      "theme": "WB_1014_CRIMINAL_JUSTICE",
+      "n": 114
     },
     {
-      "theme": "TAX_ECON_PRICE",
-      "n": 13
+      "theme": "WB_1920_FINANCIAL_SECTOR_DEVELOPMENT",
+      "n": 110
     },
     {
-      "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 13
+      "theme": "WB_328_FINANCIAL_INTEGRITY",
+      "n": 101
     },
     {
-      "theme": "TAX_FNCACT_CHEERLEADER",
-      "n": 13
+      "theme": "WB_2082_LAW_ENFORCEMENT",
+      "n": 101
+    },
+    {
+      "theme": "TAX_FNCACT_AGENTS",
+      "n": 90
+    },
+    {
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 89
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 87
     }
   ]
 }
