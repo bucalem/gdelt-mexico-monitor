@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-04T09:03:21.725268+00:00",
-  "rows_total_scanned_last_run": 858,
-  "rows_mexico_last_run": 9,
-  "overall_avg_tone_4h": -1.248,
+  "generated_at": "2026-12-04T17:54:17.428225+00:00",
+  "rows_total_scanned_last_run": 5542,
+  "rows_mexico_last_run": 46,
+  "overall_avg_tone_4h": 0.214,
   "timeline": [
-    {
-      "time": "2026-12-01T16:45",
-      "avg_tone": -1.425,
-      "n_articles": 21
-    },
-    {
-      "time": "2026-12-01T17:00",
-      "avg_tone": -2.593,
-      "n_articles": 25
-    },
-    {
-      "time": "2026-12-01T17:15",
-      "avg_tone": -0.389,
-      "n_articles": 21
-    },
-    {
-      "time": "2026-12-01T17:30",
-      "avg_tone": -2.806,
-      "n_articles": 25
-    },
     {
       "time": "2026-12-02T13:45",
       "avg_tone": -0.264,
@@ -53,105 +33,165 @@
       "time": "2026-12-04T08:15",
       "avg_tone": -0.506,
       "n_articles": 9
+    },
+    {
+      "time": "2026-12-04T17:15",
+      "avg_tone": 1.934,
+      "n_articles": 12
+    },
+    {
+      "time": "2026-12-04T17:30",
+      "avg_tone": 0.113,
+      "n_articles": 14
+    },
+    {
+      "time": "2026-12-04T17:45",
+      "avg_tone": 2.035,
+      "n_articles": 15
+    },
+    {
+      "time": "2026-12-04T18:00",
+      "avg_tone": 0.323,
+      "n_articles": 5
     }
   ],
   "top_sources": [
     {
-      "source": "riotimesonline.com",
+      "source": "krod.com",
       "n": 2,
-      "avg_tone": -0.983
+      "avg_tone": 7.824
     },
     {
-      "source": "planetf1.com",
+      "source": "hppr.org",
       "n": 2,
-      "avg_tone": -0.003
+      "avg_tone": 0.456
     },
     {
-      "source": "aceshowbiz.com",
+      "source": "philippinetimes.com",
       "n": 1,
-      "avg_tone": 1.026
+      "avg_tone": 4.024
     },
     {
-      "source": "mirror.co.uk",
+      "source": "thedialog.org",
       "n": 1,
-      "avg_tone": 0.61
+      "avg_tone": 4.969
     },
     {
-      "source": "kfoxtv.com",
+      "source": "aol.com",
       "n": 1,
-      "avg_tone": -4.04
+      "avg_tone": -5.263
     },
     {
-      "source": "thetyee.ca",
+      "source": "thesudburystar.com",
       "n": 1,
-      "avg_tone": 2.838
+      "avg_tone": 2.883
     },
     {
-      "source": "internationalviewpoint.org",
+      "source": "havanatimes.org",
       "n": 1,
-      "avg_tone": -3.014
+      "avg_tone": -4.996
+    },
+    {
+      "source": "wpsu.org",
+      "n": 1,
+      "avg_tone": -0.152
+    },
+    {
+      "source": "wctrib.com",
+      "n": 1,
+      "avg_tone": 1.92
+    },
+    {
+      "source": "varsity.co.uk",
+      "n": 1,
+      "avg_tone": 0.503
+    },
+    {
+      "source": "ksat.com",
+      "n": 1,
+      "avg_tone": -2.886
+    },
+    {
+      "source": "thepointsguy.com",
+      "n": 1,
+      "avg_tone": 9.361
+    },
+    {
+      "source": "countrylife.co.uk",
+      "n": 1,
+      "avg_tone": 3.591
+    },
+    {
+      "source": "gq.co.za",
+      "n": 1,
+      "avg_tone": 2.582
+    },
+    {
+      "source": "cedarnews.net",
+      "n": 1,
+      "avg_tone": -4.396
     }
   ],
   "top_themes": [
     {
-      "theme": "TAX_FNCACT_OFFICIAL",
-      "n": 28
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 59
     },
     {
-      "theme": "ECON_WORLDCURRENCIES_PESOS",
-      "n": 24
+      "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
+      "n": 53
     },
     {
-      "theme": "NATURAL_DISASTER_ICE",
-      "n": 23
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 52
     },
     {
-      "theme": "WB_2433_CONFLICT_AND_VIOLENCE",
-      "n": 22
-    },
-    {
-      "theme": "GENERAL_GOVERNMENT",
-      "n": 21
-    },
-    {
-      "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 21
+      "theme": "AGRICULTURE",
+      "n": 52
     },
     {
       "theme": "USPEC_POLICY1",
-      "n": 20
+      "n": 50
     },
     {
-      "theme": "ECON_CENTRALBANK",
-      "n": 17
+      "theme": "WB_346_COMPETITIVE_INDUSTRIES",
+      "n": 46
     },
     {
-      "theme": "WB_1235_CENTRAL_BANKS",
-      "n": 17
+      "theme": "WB_818_INDUSTRY_POLICY_AND_REAL_SECTORS",
+      "n": 46
     },
     {
-      "theme": "WB_318_FINANCIAL_ARCHITECTURE_AND_BANKING",
-      "n": 17
+      "theme": "WB_1281_MANUFACTURING",
+      "n": 41
     },
     {
-      "theme": "WB_1920_FINANCIAL_SECTOR_DEVELOPMENT",
-      "n": 17
+      "theme": "TAX_RELIGION_CHURCH",
+      "n": 38
     },
     {
-      "theme": "WB_1234_BANKING_INSTITUTIONS",
-      "n": 17
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 37
     },
     {
-      "theme": "EPU_POLICY_CENTRAL_BANK",
-      "n": 17
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 35
     },
     {
-      "theme": "EPU_CATS_MONETARY_POLICY",
-      "n": 17
+      "theme": "LEADER",
+      "n": 34
     },
     {
-      "theme": "MOVEMENT_GENERAL",
-      "n": 17
+      "theme": "TAX_ETHNICITY_AMERICAN",
+      "n": 33
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 31
+    },
+    {
+      "theme": "SCIENCE",
+      "n": 28
     }
   ]
 }
