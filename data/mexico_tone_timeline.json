@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-05T08:09:44.316416+00:00",
-  "rows_total_scanned_last_run": 0,
-  "rows_mexico_last_run": 0,
-  "overall_avg_tone_4h": -0.374,
+  "generated_at": "2026-12-05T17:08:31.491992+00:00",
+  "rows_total_scanned_last_run": 2575,
+  "rows_mexico_last_run": 40,
+  "overall_avg_tone_4h": -0.529,
   "timeline": [
-    {
-      "time": "2026-12-02T13:45",
-      "avg_tone": -0.264,
-      "n_articles": 8
-    },
-    {
-      "time": "2026-12-02T14:00",
-      "avg_tone": -0.105,
-      "n_articles": 12
-    },
-    {
-      "time": "2026-12-02T14:15",
-      "avg_tone": 0.359,
-      "n_articles": 12
-    },
-    {
-      "time": "2026-12-02T14:30",
-      "avg_tone": -1.087,
-      "n_articles": 9
-    },
     {
       "time": "2026-12-03T16:15",
       "avg_tone": -0.829,
@@ -68,8 +48,165 @@
       "time": "2026-12-05T00:30",
       "avg_tone": -2.22,
       "n_articles": 11
+    },
+    {
+      "time": "2026-12-05T16:30",
+      "avg_tone": -1.679,
+      "n_articles": 13
+    },
+    {
+      "time": "2026-12-05T16:45",
+      "avg_tone": 0.849,
+      "n_articles": 12
+    },
+    {
+      "time": "2026-12-05T17:00",
+      "avg_tone": -1.769,
+      "n_articles": 9
+    },
+    {
+      "time": "2026-12-05T17:15",
+      "avg_tone": -0.866,
+      "n_articles": 6
     }
   ],
-  "top_sources": [],
-  "top_themes": []
+  "top_sources": [
+    {
+      "source": "edmontonsun.com",
+      "n": 6,
+      "avg_tone": -0.061
+    },
+    {
+      "source": "demingheadlight.com",
+      "n": 4,
+      "avg_tone": 5.188
+    },
+    {
+      "source": "breitbart.com",
+      "n": 2,
+      "avg_tone": -3.876
+    },
+    {
+      "source": "wellandtribune.ca",
+      "n": 1,
+      "avg_tone": 0.292
+    },
+    {
+      "source": "thedigitalcourier.com",
+      "n": 1,
+      "avg_tone": 1.763
+    },
+    {
+      "source": "ewtnnews.com",
+      "n": 1,
+      "avg_tone": 2.502
+    },
+    {
+      "source": "manilatimes.net",
+      "n": 1,
+      "avg_tone": -6.823
+    },
+    {
+      "source": "surinenglish.com",
+      "n": 1,
+      "avg_tone": -2.367
+    },
+    {
+      "source": "northafricapost.com",
+      "n": 1,
+      "avg_tone": -0.565
+    },
+    {
+      "source": "hometownregister.com",
+      "n": 1,
+      "avg_tone": -6.268
+    },
+    {
+      "source": "nbcwashington.com",
+      "n": 1,
+      "avg_tone": -6.98
+    },
+    {
+      "source": "caranddriver.com",
+      "n": 1,
+      "avg_tone": -0.169
+    },
+    {
+      "source": "stcatharinesstandard.ca",
+      "n": 1,
+      "avg_tone": 0.292
+    },
+    {
+      "source": "niagarafallsreview.ca",
+      "n": 1,
+      "avg_tone": 0.292
+    },
+    {
+      "source": "businessinsider.com",
+      "n": 1,
+      "avg_tone": 1.788
+    }
+  ],
+  "top_themes": [
+    {
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 80
+    },
+    {
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 46
+    },
+    {
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 44
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 44
+    },
+    {
+      "theme": "USPEC_POLICY1",
+      "n": 43
+    },
+    {
+      "theme": "MEDICAL",
+      "n": 37
+    },
+    {
+      "theme": "GENERAL_HEALTH",
+      "n": 36
+    },
+    {
+      "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
+      "n": 34
+    },
+    {
+      "theme": "MEDIA_MSM",
+      "n": 33
+    },
+    {
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 30
+    },
+    {
+      "theme": "TAX_WORLDREPTILES_CROCODILE",
+      "n": 27
+    },
+    {
+      "theme": "LEADER",
+      "n": 26
+    },
+    {
+      "theme": "TAX_ETHNICITY_CANADIAN",
+      "n": 25
+    },
+    {
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 24
+    },
+    {
+      "theme": "TAX_FNCACT_MAN",
+      "n": 23
+    }
+  ]
 }
