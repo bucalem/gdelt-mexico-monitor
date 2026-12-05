@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T17:08:31.491992+00:00",
-  "rows_total_scanned_last_run": 2575,
-  "rows_mexico_last_run": 40,
-  "overall_avg_tone_4h": -0.529,
+  "generated_at": "2026-12-05T23:12:19.625949+00:00",
+  "rows_total_scanned_last_run": 993,
+  "rows_mexico_last_run": 12,
+  "overall_avg_tone_4h": -0.614,
   "timeline": [
     {
       "time": "2026-12-03T16:15",
@@ -68,145 +68,140 @@
       "time": "2026-12-05T17:15",
       "avg_tone": -0.866,
       "n_articles": 6
+    },
+    {
+      "time": "2026-12-05T22:30",
+      "avg_tone": -2.51,
+      "n_articles": 8
+    },
+    {
+      "time": "2026-12-05T22:45",
+      "avg_tone": -0.145,
+      "n_articles": 4
     }
   ],
   "top_sources": [
     {
-      "source": "edmontonsun.com",
-      "n": 6,
-      "avg_tone": -0.061
-    },
-    {
-      "source": "demingheadlight.com",
-      "n": 4,
-      "avg_tone": 5.188
-    },
-    {
-      "source": "breitbart.com",
-      "n": 2,
-      "avg_tone": -3.876
-    },
-    {
-      "source": "wellandtribune.ca",
+      "source": "bignewsnetwork.com",
       "n": 1,
-      "avg_tone": 0.292
+      "avg_tone": 1.63
     },
     {
-      "source": "thedigitalcourier.com",
+      "source": "winknews.com",
       "n": 1,
-      "avg_tone": 1.763
+      "avg_tone": -2.893
     },
     {
-      "source": "ewtnnews.com",
+      "source": "kten.com",
       "n": 1,
-      "avg_tone": 2.502
+      "avg_tone": -2.846
     },
     {
-      "source": "manilatimes.net",
+      "source": "recorder.ca",
       "n": 1,
-      "avg_tone": -6.823
+      "avg_tone": 3.526
     },
     {
-      "source": "surinenglish.com",
+      "source": "abqjournal.com",
       "n": 1,
-      "avg_tone": -2.367
+      "avg_tone": -2.52
     },
     {
-      "source": "northafricapost.com",
+      "source": "riotimesonline.com",
       "n": 1,
-      "avg_tone": -0.565
+      "avg_tone": -0.597
     },
     {
-      "source": "hometownregister.com",
+      "source": "wfmz.com",
       "n": 1,
-      "avg_tone": -6.268
+      "avg_tone": -2.789
     },
     {
-      "source": "nbcwashington.com",
+      "source": "skeptic.com",
       "n": 1,
-      "avg_tone": -6.98
+      "avg_tone": -0.119
     },
     {
-      "source": "caranddriver.com",
+      "source": "indiatimes.com",
       "n": 1,
-      "avg_tone": -0.169
+      "avg_tone": -3.016
     },
     {
-      "source": "stcatharinesstandard.ca",
+      "source": "wrganews.com",
       "n": 1,
-      "avg_tone": 0.292
+      "avg_tone": -7.565
     },
     {
-      "source": "niagarafallsreview.ca",
+      "source": "variety.com",
       "n": 1,
-      "avg_tone": 0.292
+      "avg_tone": 0.783
     },
     {
-      "source": "businessinsider.com",
+      "source": "times-standard.com",
       "n": 1,
-      "avg_tone": 1.788
+      "avg_tone": -4.255
     }
   ],
   "top_themes": [
     {
-      "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 80
+      "theme": "TAX_FNCACT_WOMEN",
+      "n": 87
     },
     {
-      "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 46
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 44
-    },
-    {
-      "theme": "GENERAL_GOVERNMENT",
-      "n": 44
-    },
-    {
-      "theme": "USPEC_POLICY1",
-      "n": 43
-    },
-    {
-      "theme": "MEDICAL",
-      "n": 37
-    },
-    {
-      "theme": "GENERAL_HEALTH",
-      "n": 36
-    },
-    {
-      "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
-      "n": 34
-    },
-    {
-      "theme": "MEDIA_MSM",
-      "n": 33
-    },
-    {
-      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
-      "n": 30
-    },
-    {
-      "theme": "TAX_WORLDREPTILES_CROCODILE",
-      "n": 27
-    },
-    {
-      "theme": "LEADER",
-      "n": 26
-    },
-    {
-      "theme": "TAX_ETHNICITY_CANADIAN",
-      "n": 25
+      "theme": "EDUCATION",
+      "n": 40
     },
     {
       "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 24
+      "n": 32
     },
     {
-      "theme": "TAX_FNCACT_MAN",
+      "theme": "SOC_POINTSOFINTEREST_UNIVERSITY",
+      "n": 32
+    },
+    {
+      "theme": "TAX_FNCACT_STUDENTS",
       "n": 23
+    },
+    {
+      "theme": "MARITIME",
+      "n": 22
+    },
+    {
+      "theme": "WB_615_GENDER",
+      "n": 21
+    },
+    {
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 19
+    },
+    {
+      "theme": "NATURAL_DISASTER_EARTHQUAKE",
+      "n": 19
+    },
+    {
+      "theme": "SCIENCE",
+      "n": 17
+    },
+    {
+      "theme": "EPU_POLICY_POLITICAL",
+      "n": 17
+    },
+    {
+      "theme": "SOC_POINTSOFINTEREST_UNIVERSITIES",
+      "n": 17
+    },
+    {
+      "theme": "NATURAL_DISASTER_TSUNAMI",
+      "n": 17
+    },
+    {
+      "theme": "NATURAL_DISASTER_TORNADOES",
+      "n": 15
+    },
+    {
+      "theme": "CRISISLEX_O01_WEATHER",
+      "n": 15
     }
   ]
 }
