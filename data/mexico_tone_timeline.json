@@ -1,14 +1,9 @@
 {
-  "generated_at": "2026-12-07T02:29:09.009220+00:00",
-  "rows_total_scanned_last_run": 2208,
-  "rows_mexico_last_run": 36,
-  "overall_avg_tone_4h": -0.48,
+  "generated_at": "2026-12-07T11:56:19.915933+00:00",
+  "rows_total_scanned_last_run": 3910,
+  "rows_mexico_last_run": 54,
+  "overall_avg_tone_4h": -0.259,
   "timeline": [
-    {
-      "time": "2026-12-04T08:15",
-      "avg_tone": -0.506,
-      "n_articles": 9
-    },
     {
       "time": "2026-12-04T17:15",
       "avg_tone": 1.934,
@@ -153,145 +148,165 @@
       "time": "2026-12-07T02:30",
       "avg_tone": -4.102,
       "n_articles": 10
+    },
+    {
+      "time": "2026-12-07T11:15",
+      "avg_tone": 1.281,
+      "n_articles": 11
+    },
+    {
+      "time": "2026-12-07T11:30",
+      "avg_tone": -1.118,
+      "n_articles": 16
+    },
+    {
+      "time": "2026-12-07T11:45",
+      "avg_tone": -0.187,
+      "n_articles": 12
+    },
+    {
+      "time": "2026-12-07T12:00",
+      "avg_tone": -0.495,
+      "n_articles": 15
     }
   ],
   "top_sources": [
     {
       "source": "eturbonews.com",
+      "n": 3,
+      "avg_tone": 1.634
+    },
+    {
+      "source": "americanthinker.com",
+      "n": 3,
+      "avg_tone": -2.142
+    },
+    {
+      "source": "nwaonline.com",
       "n": 2,
-      "avg_tone": 5.609
+      "avg_tone": -4.126
     },
     {
-      "source": "pressdemocrat.com",
-      "n": 2,
-      "avg_tone": -0.739
-    },
-    {
-      "source": "wyomingnewsnow.tv",
+      "source": "krcu.org",
       "n": 1,
-      "avg_tone": -5.368
+      "avg_tone": 0.938
     },
     {
-      "source": "berkshireeagle.com",
+      "source": "ksmu.org",
       "n": 1,
-      "avg_tone": 1.735
+      "avg_tone": 0.938
     },
     {
-      "source": "kgw.com",
+      "source": "surinenglish.com",
       "n": 1,
-      "avg_tone": -8.267
+      "avg_tone": -1.67
     },
     {
-      "source": "13wmaz.com",
+      "source": "kvpr.org",
       "n": 1,
-      "avg_tone": -8.267
+      "avg_tone": 0.938
     },
     {
-      "source": "kpcnews.com",
+      "source": "kwbu.org",
       "n": 1,
-      "avg_tone": -5.368
+      "avg_tone": 0.938
     },
     {
-      "source": "inquirer.com",
+      "source": "wrvo.org",
       "n": 1,
-      "avg_tone": -4.751
+      "avg_tone": 0.938
     },
     {
-      "source": "wzzm13.com",
+      "source": "bordertelegraph.com",
       "n": 1,
-      "avg_tone": -8.267
+      "avg_tone": 3.824
     },
     {
-      "source": "bworldonline.com",
+      "source": "jcpost.com",
       "n": 1,
-      "avg_tone": -2.065
+      "avg_tone": -8.0
     },
     {
-      "source": "kmbc.com",
+      "source": "chicoer.com",
       "n": 1,
-      "avg_tone": -8.876
+      "avg_tone": -6.035
     },
     {
-      "source": "capjournal.com",
+      "source": "houstonpublicmedia.org",
       "n": 1,
-      "avg_tone": 2.028
+      "avg_tone": 0.938
     },
     {
-      "source": "ninersnation.com",
+      "source": "morningstaronline.co.uk",
       "n": 1,
-      "avg_tone": -1.493
+      "avg_tone": -4.239
     },
     {
-      "source": "mynbc5.com",
+      "source": "thegardenisland.com",
       "n": 1,
-      "avg_tone": -8.876
-    },
-    {
-      "source": "wjcl.com",
-      "n": 1,
-      "avg_tone": -8.876
+      "avg_tone": 1.141
     }
   ],
   "top_themes": [
     {
+      "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
+      "n": 98
+    },
+    {
+      "theme": "TAX_ETHNICITY_BLACK",
+      "n": 86
+    },
+    {
+      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
+      "n": 83
+    },
+    {
+      "theme": "WB_346_COMPETITIVE_INDUSTRIES",
+      "n": 81
+    },
+    {
+      "theme": "WB_818_INDUSTRY_POLICY_AND_REAL_SECTORS",
+      "n": 81
+    },
+    {
       "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 93
+      "n": 79
     },
     {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 82
+      "theme": "TAX_ETHNICITY_AMERICAN",
+      "n": 76
     },
     {
-      "theme": "WB_2433_CONFLICT_AND_VIOLENCE",
+      "theme": "WB_2670_JOBS",
+      "n": 75
+    },
+    {
+      "theme": "TOURISM",
+      "n": 75
+    },
+    {
+      "theme": "WB_825_TOURISM",
       "n": 74
     },
     {
-      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
+      "theme": "TAX_FNCACT_ARTISTS",
+      "n": 73
+    },
+    {
+      "theme": "WB_2048_COMPENSATION_CAREERS_AND_INCENTIVES",
+      "n": 73
+    },
+    {
+      "theme": "WB_723_PUBLIC_ADMINISTRATION",
+      "n": 73
+    },
+    {
+      "theme": "WB_724_HUMAN_RESOURCES_FOR_PUBLIC_SECTOR",
+      "n": 73
+    },
+    {
+      "theme": "TAX_ETHNICITY_FRENCH",
       "n": 72
-    },
-    {
-      "theme": "MARITIME_INCIDENT",
-      "n": 71
-    },
-    {
-      "theme": "MARITIME",
-      "n": 71
-    },
-    {
-      "theme": "WB_1331_HEALTH_TECHNOLOGIES",
-      "n": 70
-    },
-    {
-      "theme": "WB_2453_ORGANIZED_CRIME",
-      "n": 70
-    },
-    {
-      "theme": "WB_1350_PHARMACEUTICALS",
-      "n": 70
-    },
-    {
-      "theme": "WB_2456_DRUGS_AND_NARCOTICS",
-      "n": 70
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 57
-    },
-    {
-      "theme": "CRISISLEX_T03_DEAD",
-      "n": 49
-    },
-    {
-      "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
-      "n": 47
-    },
-    {
-      "theme": "NATURAL_DISASTER_ICE",
-      "n": 45
-    },
-    {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 33
     }
   ]
 }
