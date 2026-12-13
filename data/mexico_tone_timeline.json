@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-12T10:44:12.784598+00:00",
-  "rows_total_scanned_last_run": 2315,
-  "rows_mexico_last_run": 10,
-  "overall_avg_tone_4h": -1.305,
+  "generated_at": "2026-12-13T02:21:23.052063+00:00",
+  "rows_total_scanned_last_run": 1273,
+  "rows_mexico_last_run": 14,
+  "overall_avg_tone_4h": -1.189,
   "timeline": [
-    {
-      "time": "2026-12-09T22:00",
-      "avg_tone": -0.151,
-      "n_articles": 19
-    },
-    {
-      "time": "2026-12-09T22:15",
-      "avg_tone": -1.412,
-      "n_articles": 12
-    },
-    {
-      "time": "2026-12-09T22:30",
-      "avg_tone": -1.297,
-      "n_articles": 17
-    },
-    {
-      "time": "2026-12-09T22:45",
-      "avg_tone": -0.689,
-      "n_articles": 30
-    },
     {
       "time": "2026-12-10T10:00",
       "avg_tone": 0.17,
@@ -88,115 +68,140 @@
       "time": "2026-12-12T10:45",
       "avg_tone": -0.225,
       "n_articles": 1
+    },
+    {
+      "time": "2026-12-13T01:45",
+      "avg_tone": -0.904,
+      "n_articles": 4
+    },
+    {
+      "time": "2026-12-13T02:00",
+      "avg_tone": 1.668,
+      "n_articles": 7
+    },
+    {
+      "time": "2026-12-13T02:15",
+      "avg_tone": 2.622,
+      "n_articles": 3
     }
   ],
   "top_sources": [
     {
-      "source": "brazilsun.com",
+      "source": "kvia.com",
       "n": 2,
-      "avg_tone": 1.277
+      "avg_tone": 1.759
     },
     {
-      "source": "sunset.com",
-      "n": 1,
-      "avg_tone": -0.225
+      "source": "freemalaysiatoday.com",
+      "n": 2,
+      "avg_tone": -0.309
     },
     {
-      "source": "governing.com",
-      "n": 1,
-      "avg_tone": -0.129
+      "source": "krgv.com",
+      "n": 2,
+      "avg_tone": 3.548
     },
     {
-      "source": "wn.com",
+      "source": "grandprix.com",
       "n": 1,
-      "avg_tone": -8.0
+      "avg_tone": 4.348
     },
     {
-      "source": "miningjournal.net",
+      "source": "fox35orlando.com",
       "n": 1,
-      "avg_tone": -0.532
+      "avg_tone": 3.293
     },
     {
-      "source": "indianweekender.co.nz",
+      "source": "mynewsla.com",
       "n": 1,
-      "avg_tone": 4.545
+      "avg_tone": 2.075
     },
     {
-      "source": "newstalkkit.com",
+      "source": "usmagazine.com",
       "n": 1,
-      "avg_tone": 3.252
+      "avg_tone": -0.168
     },
     {
-      "source": "khqa.com",
+      "source": "catholicregister.org",
       "n": 1,
-      "avg_tone": 0.258
+      "avg_tone": 1.843
     },
     {
-      "source": "chronofhorse.com",
+      "source": "indiatimes.com",
       "n": 1,
-      "avg_tone": 1.99
+      "avg_tone": 0.617
+    },
+    {
+      "source": "boxingnews24.com",
+      "n": 1,
+      "avg_tone": -3.682
+    },
+    {
+      "source": "cagesideseats.com",
+      "n": 1,
+      "avg_tone": -2.392
     }
   ],
   "top_themes": [
     {
-      "theme": "TAX_FNCACT_CHEF",
-      "n": 17
-    },
-    {
-      "theme": "TAX_WORLDFISH_FISH",
-      "n": 14
-    },
-    {
-      "theme": "TAX_FOODSTAPLES_RICE",
+      "theme": "TAX_FNCACT_LADY",
       "n": 13
     },
     {
-      "theme": "URBAN",
-      "n": 13
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 12
     },
     {
-      "theme": "TAX_ETHNICITY_AMERICANS",
+      "theme": "EDUCATION",
+      "n": 12
+    },
+    {
+      "theme": "TAX_RELIGION_CHURCH",
       "n": 11
     },
     {
-      "theme": "GENERAL_GOVERNMENT",
+      "theme": "TAX_FNCACT_POPE",
+      "n": 11
+    },
+    {
+      "theme": "TAX_WORLDLANGUAGES_TURKI",
       "n": 9
     },
     {
-      "theme": "EPU_POLICY_CONGRESS",
-      "n": 9
-    },
-    {
-      "theme": "TAX_ETHNICITY_JAPANESE",
+      "theme": "SOC_POINTSOFINTEREST_UNIVERSITY",
       "n": 8
     },
     {
-      "theme": "TAX_WORLDLANGUAGES_JAPANESE",
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 8
+    },
+    {
+      "theme": "TAX_WORLDCRUSTACEANS_LOBSTER",
       "n": 8
     },
     {
       "theme": "LEADER",
-      "n": 8
-    },
-    {
-      "theme": "ELECTION",
-      "n": 8
-    },
-    {
-      "theme": "TAX_WORLDCRUSTACEANS_CRAB",
       "n": 7
     },
     {
-      "theme": "TAX_ETHNICITY_FRENCH",
+      "theme": "EPU_ECONOMY_HISTORIC",
       "n": 7
     },
     {
-      "theme": "TAX_WORLDLANGUAGES_FRENCH",
+      "theme": "TAX_FNCACT_CHILDREN",
       "n": 7
     },
     {
-      "theme": "TAX_ETHNICITY_AMERICAN",
+      "theme": "TAX_WORLDFISH_FISH",
       "n": 6
+    },
+    {
+      "theme": "TAX_FNCACT_LEADERS",
+      "n": 6
+    },
+    {
+      "theme": "CLOSURE",
+      "n": 5
     }
   ]
 }
