@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-15T02:41:26.057464+00:00",
-  "rows_total_scanned_last_run": 3746,
-  "rows_mexico_last_run": 56,
-  "overall_avg_tone_4h": 0.15,
+  "generated_at": "2026-12-15T22:09:23.106607+00:00",
+  "rows_total_scanned_last_run": 5784,
+  "rows_mexico_last_run": 113,
+  "overall_avg_tone_4h": -0.828,
   "timeline": [
-    {
-      "time": "2026-12-12T10:00",
-      "avg_tone": 1.611,
-      "n_articles": 5
-    },
-    {
-      "time": "2026-12-12T10:15",
-      "avg_tone": 4.545,
-      "n_articles": 1
-    },
-    {
-      "time": "2026-12-12T10:30",
-      "avg_tone": -2.887,
-      "n_articles": 3
-    },
-    {
-      "time": "2026-12-12T10:45",
-      "avg_tone": -0.225,
-      "n_articles": 1
-    },
     {
       "time": "2026-12-13T01:45",
       "avg_tone": -0.904,
@@ -93,145 +73,165 @@
       "time": "2026-12-15T02:45",
       "avg_tone": 0.422,
       "n_articles": 14
+    },
+    {
+      "time": "2026-12-15T21:30",
+      "avg_tone": -1.26,
+      "n_articles": 24
+    },
+    {
+      "time": "2026-12-15T21:45",
+      "avg_tone": -1.903,
+      "n_articles": 28
+    },
+    {
+      "time": "2026-12-15T22:00",
+      "avg_tone": -1.592,
+      "n_articles": 28
+    },
+    {
+      "time": "2026-12-15T22:15",
+      "avg_tone": -1.984,
+      "n_articles": 33
     }
   ],
   "top_sources": [
     {
-      "source": "haitisun.com",
+      "source": "iheart.com",
+      "n": 22,
+      "avg_tone": 1.131
+    },
+    {
+      "source": "kob.com",
       "n": 4,
-      "avg_tone": 3.832
+      "avg_tone": -1.528
     },
     {
-      "source": "riotimesonline.com",
+      "source": "zerohedge.com",
       "n": 3,
-      "avg_tone": -0.846
+      "avg_tone": -2.929
     },
     {
-      "source": "saultstar.com",
+      "source": "valleynewslive.com",
       "n": 2,
-      "avg_tone": 1.659
+      "avg_tone": -3.157
     },
     {
-      "source": "wyomingnewsnow.tv",
+      "source": "nbclosangeles.com",
       "n": 2,
-      "avg_tone": -4.206
+      "avg_tone": -2.515
     },
     {
-      "source": "africaleader.com",
+      "source": "hngnews.com",
       "n": 2,
-      "avg_tone": 2.492
+      "avg_tone": -2.293
     },
     {
-      "source": "timminspress.com",
+      "source": "gringogazette.com",
       "n": 2,
-      "avg_tone": 1.659
+      "avg_tone": 0.176
     },
     {
-      "source": "cantechletter.com",
+      "source": "ibtimes.co.uk",
       "n": 2,
-      "avg_tone": 1.179
+      "avg_tone": -4.753
     },
     {
-      "source": "bignewsnetwork.com",
+      "source": "dailygazette.com",
       "n": 2,
-      "avg_tone": 4.058
+      "avg_tone": -6.231
     },
     {
-      "source": "thesudburystar.com",
+      "source": "el-balad.com",
       "n": 2,
-      "avg_tone": 1.659
+      "avg_tone": -0.383
     },
     {
-      "source": "brantfordexpositor.ca",
+      "source": "canberratimes.com.au",
       "n": 2,
-      "avg_tone": 1.659
+      "avg_tone": -0.149
     },
     {
-      "source": "calcuttanews.net",
-      "n": 2,
-      "avg_tone": 3.653
-    },
-    {
-      "source": "sounderatheart.com",
+      "source": "kgns.tv",
       "n": 1,
-      "avg_tone": 2.087
+      "avg_tone": -7.005
     },
     {
-      "source": "dailymail.com",
+      "source": "thewrap.com",
       "n": 1,
-      "avg_tone": -5.797
+      "avg_tone": 2.107
     },
     {
-      "source": "hudsonstarobserver.com",
+      "source": "news4jax.com",
       "n": 1,
-      "avg_tone": 6.213
+      "avg_tone": -6.912
     },
     {
-      "source": "keanradio.com",
+      "source": "massreview.org",
       "n": 1,
-      "avg_tone": 3.474
+      "avg_tone": 2.731
     }
   ],
   "top_themes": [
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 220
-    },
-    {
       "theme": "LEADER",
-      "n": 149
-    },
-    {
-      "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 134
-    },
-    {
-      "theme": "TAX_FNCACT_MINISTER",
-      "n": 134
+      "n": 254
     },
     {
       "theme": "TAX_FNCACT_LEADERS",
-      "n": 114
+      "n": 223
     },
     {
-      "theme": "TAX_FNCACT_PRIME_MINISTER",
-      "n": 106
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 191
     },
     {
-      "theme": "ENV_METALS",
-      "n": 71
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 182
     },
     {
-      "theme": "WB_1699_METAL_ORE_MINING",
-      "n": 71
+      "theme": "TAX_FNCACT_OFFICER",
+      "n": 176
     },
     {
-      "theme": "WB_507_ENERGY_AND_EXTRACTIVES",
-      "n": 70
+      "theme": "TAX_MILITARY_TITLE_OFFICER",
+      "n": 171
     },
     {
-      "theme": "WB_895_MINING_SYSTEMS",
-      "n": 69
+      "theme": "WB_840_JUSTICE",
+      "n": 168
     },
     {
-      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
-      "n": 65
+      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
+      "n": 167
     },
     {
-      "theme": "WB_698_TRADE",
-      "n": 64
+      "theme": "TAX_MILITARY_TITLE_OFFICERS",
+      "n": 167
     },
     {
-      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
-      "n": 55
+      "theme": "TAX_FNCACT_OFFICERS",
+      "n": 167
     },
     {
-      "theme": "EPU_ECONOMY_HISTORIC",
-      "n": 53
+      "theme": "IMMIGRATION",
+      "n": 166
     },
     {
-      "theme": "WB_2937_SILVER",
-      "n": 52
+      "theme": "WB_2670_JOBS",
+      "n": 165
+    },
+    {
+      "theme": "WB_2769_JOBS_STRATEGIES",
+      "n": 163
+    },
+    {
+      "theme": "WB_2836_MIGRATION_POLICIES_AND_JOBS",
+      "n": 163
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 163
     }
   ]
 }
