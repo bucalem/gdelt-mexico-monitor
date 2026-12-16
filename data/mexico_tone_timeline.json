@@ -1,24 +1,9 @@
 {
-  "generated_at": "2026-12-16T09:49:17.574202+00:00",
-  "rows_total_scanned_last_run": 753,
-  "rows_mexico_last_run": 8,
-  "overall_avg_tone_4h": -0.868,
+  "generated_at": "2026-12-16T19:43:37.312719+00:00",
+  "rows_total_scanned_last_run": 6810,
+  "rows_mexico_last_run": 62,
+  "overall_avg_tone_4h": -0.709,
   "timeline": [
-    {
-      "time": "2026-12-13T15:45",
-      "avg_tone": -1.139,
-      "n_articles": 12
-    },
-    {
-      "time": "2026-12-13T16:00",
-      "avg_tone": -1.338,
-      "n_articles": 10
-    },
-    {
-      "time": "2026-12-13T16:15",
-      "avg_tone": -1.66,
-      "n_articles": 6
-    },
     {
       "time": "2026-12-14T06:00",
       "avg_tone": -4.406,
@@ -83,95 +68,165 @@
       "time": "2026-12-16T09:00",
       "avg_tone": -0.619,
       "n_articles": 8
+    },
+    {
+      "time": "2026-12-16T19:00",
+      "avg_tone": -2.375,
+      "n_articles": 19
+    },
+    {
+      "time": "2026-12-16T19:15",
+      "avg_tone": 0.55,
+      "n_articles": 14
+    },
+    {
+      "time": "2026-12-16T19:30",
+      "avg_tone": -0.062,
+      "n_articles": 17
+    },
+    {
+      "time": "2026-12-16T19:45",
+      "avg_tone": 0.076,
+      "n_articles": 12
     }
   ],
   "top_sources": [
     {
-      "source": "winnipegfreepress.com",
-      "n": 3,
-      "avg_tone": -2.135
-    },
-    {
-      "source": "latinfinance.com",
+      "source": "iheart.com",
       "n": 2,
-      "avg_tone": 1.053
+      "avg_tone": 0.42
     },
     {
-      "source": "samaa.tv",
-      "n": 1,
-      "avg_tone": 0.115
+      "source": "mymotherlode.com",
+      "n": 2,
+      "avg_tone": -2.475
     },
     {
-      "source": "rte.ie",
-      "n": 1,
-      "avg_tone": -0.694
+      "source": "newswiretoday.com",
+      "n": 2,
+      "avg_tone": 1.765
     },
     {
-      "source": "sjrnews.com",
+      "source": "sitkasentinel.com",
+      "n": 2,
+      "avg_tone": 0.955
+    },
+    {
+      "source": "cbc.ca",
       "n": 1,
-      "avg_tone": -0.073
+      "avg_tone": 3.815
+    },
+    {
+      "source": "fastcasual.com",
+      "n": 1,
+      "avg_tone": 2.405
+    },
+    {
+      "source": "fool.com",
+      "n": 1,
+      "avg_tone": -0.23
+    },
+    {
+      "source": "applevalleynewsnow.com",
+      "n": 1,
+      "avg_tone": 0.451
+    },
+    {
+      "source": "crooksandliars.com",
+      "n": 1,
+      "avg_tone": 1.913
+    },
+    {
+      "source": "thedailybeast.com",
+      "n": 1,
+      "avg_tone": 0.781
+    },
+    {
+      "source": "chicagotribune.com",
+      "n": 1,
+      "avg_tone": -6.608
+    },
+    {
+      "source": "kezj.com",
+      "n": 1,
+      "avg_tone": 1.36
+    },
+    {
+      "source": "smdp.com",
+      "n": 1,
+      "avg_tone": 1.553
+    },
+    {
+      "source": "prnewswire.com",
+      "n": 1,
+      "avg_tone": 3.86
+    },
+    {
+      "source": "dailyherald.com",
+      "n": 1,
+      "avg_tone": -0.253
     }
   ],
   "top_themes": [
     {
-      "theme": "LEADER",
-      "n": 65
-    },
-    {
-      "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 39
-    },
-    {
-      "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 37
-    },
-    {
-      "theme": "EDUCATION",
-      "n": 30
-    },
-    {
-      "theme": "TAX_FNCACT_MINISTER",
-      "n": 30
+      "theme": "TAX_FNCACT_MARSHALL",
+      "n": 99
     },
     {
       "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 27
+      "n": 93
     },
     {
-      "theme": "SOC_POINTSOFINTEREST_SCHOOL",
-      "n": 27
+      "theme": "LEADER",
+      "n": 85
     },
     {
-      "theme": "TAX_ETHNICITY_CANADIAN",
-      "n": 25
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 85
+    },
+    {
+      "theme": "TAX_FNCACT_OFFICER",
+      "n": 70
+    },
+    {
+      "theme": "TAX_MILITARY_TITLE_OFFICER",
+      "n": 66
     },
     {
       "theme": "WB_698_TRADE",
-      "n": 21
+      "n": 59
     },
     {
-      "theme": "TAX_FNCACT_LEADERS",
-      "n": 18
+      "theme": "WB_2670_JOBS",
+      "n": 54
     },
     {
-      "theme": "EVACUATION",
-      "n": 15
+      "theme": "IMMIGRATION",
+      "n": 50
     },
     {
-      "theme": "TAX_WORLDLANGUAGES_RUSSIA",
-      "n": 11
+      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
+      "n": 49
     },
     {
-      "theme": "TAX_FNCACT_STUDENTS",
-      "n": 11
+      "theme": "WB_2769_JOBS_STRATEGIES",
+      "n": 49
     },
     {
-      "theme": "MARITIME_INCIDENT",
-      "n": 8
+      "theme": "WB_2836_MIGRATION_POLICIES_AND_JOBS",
+      "n": 49
     },
     {
-      "theme": "MARITIME",
-      "n": 8
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 48
+    },
+    {
+      "theme": "WB_2837_IMMIGRATION",
+      "n": 47
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 44
     }
   ]
 }
