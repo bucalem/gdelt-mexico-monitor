@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T07:12:42.804297+00:00",
-  "rows_total_scanned_last_run": 839,
-  "rows_mexico_last_run": 9,
-  "overall_avg_tone_4h": -1.237,
+  "generated_at": "2026-12-17T14:20:11.587068+00:00",
+  "rows_total_scanned_last_run": 5245,
+  "rows_mexico_last_run": 42,
+  "overall_avg_tone_4h": -1.11,
   "timeline": [
     {
       "time": "2026-12-15T02:00",
@@ -93,105 +93,165 @@
       "time": "2026-12-17T06:45",
       "avg_tone": -1.939,
       "n_articles": 9
+    },
+    {
+      "time": "2026-12-17T13:30",
+      "avg_tone": 2.491,
+      "n_articles": 9
+    },
+    {
+      "time": "2026-12-17T13:45",
+      "avg_tone": -2.307,
+      "n_articles": 12
+    },
+    {
+      "time": "2026-12-17T14:00",
+      "avg_tone": 2.523,
+      "n_articles": 7
+    },
+    {
+      "time": "2026-12-17T14:15",
+      "avg_tone": -0.927,
+      "n_articles": 14
     }
   ],
   "top_sources": [
     {
-      "source": "arkansasonline.com",
+      "source": "banderasnews.com",
+      "n": 4,
+      "avg_tone": 2.706
+    },
+    {
+      "source": "newsroomamerica.com",
+      "n": 3,
+      "avg_tone": -0.91
+    },
+    {
+      "source": "prnewswire.com",
+      "n": 3,
+      "avg_tone": 4.56
+    },
+    {
+      "source": "cubaheadlines.com",
       "n": 2,
-      "avg_tone": -4.747
+      "avg_tone": -3.227
     },
     {
-      "source": "saultstar.com",
+      "source": "finanznachrichten.de",
       "n": 2,
-      "avg_tone": 1.843
+      "avg_tone": 2.454
     },
     {
-      "source": "manilatimes.net",
+      "source": "grandprix247.com",
       "n": 1,
-      "avg_tone": -6.519
+      "avg_tone": -2.683
     },
     {
-      "source": "billboard.com",
+      "source": "aol.com",
       "n": 1,
-      "avg_tone": 1.479
+      "avg_tone": 0.832
     },
     {
-      "source": "dailymail.com",
+      "source": "sciencealert.com",
       "n": 1,
-      "avg_tone": -5.511
+      "avg_tone": -1.333
     },
     {
-      "source": "nikkei.com",
+      "source": "argentinastar.com",
+      "n": 1,
+      "avg_tone": -3.546
+    },
+    {
+      "source": "latinnews.com",
+      "n": 1,
+      "avg_tone": -5.455
+    },
+    {
+      "source": "mexicoledger.com",
+      "n": 1,
+      "avg_tone": 1.897
+    },
+    {
+      "source": "dailyherald.com",
+      "n": 1,
+      "avg_tone": -0.367
+    },
+    {
+      "source": "cyprus-mail.com",
+      "n": 1,
+      "avg_tone": 9.067
+    },
+    {
+      "source": "cedarnews.net",
       "n": 1,
       "avg_tone": 0.0
     },
     {
-      "source": "foreignpolicy.com",
+      "source": "nylon.com",
       "n": 1,
-      "avg_tone": -1.094
+      "avg_tone": 1.529
     }
   ],
   "top_themes": [
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 18
+      "theme": "WB_1920_FINANCIAL_SECTOR_DEVELOPMENT",
+      "n": 61
+    },
+    {
+      "theme": "WB_336_NON_BANK_FINANCIAL_INSTITUTIONS",
+      "n": 54
+    },
+    {
+      "theme": "WB_612_HOUSING_FINANCE",
+      "n": 54
+    },
+    {
+      "theme": "WB_332_CAPITAL_MARKETS",
+      "n": 54
+    },
+    {
+      "theme": "CRIME_ILLEGAL_DRUGS",
+      "n": 52
+    },
+    {
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 50
     },
     {
       "theme": "CRISISLEX_C07_SAFETY",
-      "n": 17
+      "n": 48
     },
     {
-      "theme": "LEADER",
-      "n": 15
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 43
     },
     {
-      "theme": "SOC_POINTSOFINTEREST_JAIL",
-      "n": 14
+      "theme": "WB_698_TRADE",
+      "n": 43
     },
     {
-      "theme": "TAX_ETHNICITY_CHINESE",
-      "n": 14
-    },
-    {
-      "theme": "TAX_WORLDLANGUAGES_CHINESE",
-      "n": 14
-    },
-    {
-      "theme": "TAX_MILITARY_TITLE_OFFICER",
-      "n": 13
-    },
-    {
-      "theme": "TAX_FNCACT_OFFICER",
-      "n": 13
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 11
-    },
-    {
-      "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 11
-    },
-    {
-      "theme": "ARREST",
-      "n": 11
-    },
-    {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 11
-    },
-    {
-      "theme": "EPU_ECONOMY_HISTORIC",
-      "n": 11
-    },
-    {
-      "theme": "TAX_FNCACT_JUDGE",
-      "n": 10
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 42
     },
     {
       "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
-      "n": 10
+      "n": 39
+    },
+    {
+      "theme": "EDUCATION",
+      "n": 34
+    },
+    {
+      "theme": "WB_840_JUSTICE",
+      "n": 31
+    },
+    {
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 31
+    },
+    {
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 30
     }
   ]
 }
