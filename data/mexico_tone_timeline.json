@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T19:43:37.312719+00:00",
-  "rows_total_scanned_last_run": 6810,
-  "rows_mexico_last_run": 62,
-  "overall_avg_tone_4h": -0.709,
+  "generated_at": "2026-12-17T01:05:28.466318+00:00",
+  "rows_total_scanned_last_run": 4459,
+  "rows_mexico_last_run": 95,
+  "overall_avg_tone_4h": -1.031,
   "timeline": [
     {
       "time": "2026-12-14T06:00",
@@ -88,145 +88,165 @@
       "time": "2026-12-16T19:45",
       "avg_tone": 0.076,
       "n_articles": 12
+    },
+    {
+      "time": "2026-12-17T00:30",
+      "avg_tone": -1.365,
+      "n_articles": 20
+    },
+    {
+      "time": "2026-12-17T00:45",
+      "avg_tone": -1.11,
+      "n_articles": 23
+    },
+    {
+      "time": "2026-12-17T01:00",
+      "avg_tone": -2.333,
+      "n_articles": 26
+    },
+    {
+      "time": "2026-12-17T01:15",
+      "avg_tone": -0.901,
+      "n_articles": 26
     }
   ],
   "top_sources": [
     {
-      "source": "iheart.com",
+      "source": "ksat.com",
       "n": 2,
-      "avg_tone": 0.42
+      "avg_tone": -2.336
     },
     {
-      "source": "mymotherlode.com",
+      "source": "abc3340.com",
       "n": 2,
-      "avg_tone": -2.475
+      "avg_tone": 1.921
     },
     {
-      "source": "newswiretoday.com",
+      "source": "foxbaltimore.com",
       "n": 2,
-      "avg_tone": 1.765
+      "avg_tone": 1.921
     },
     {
-      "source": "sitkasentinel.com",
+      "source": "cosmopolitan.com",
       "n": 2,
-      "avg_tone": 0.955
+      "avg_tone": 1.065
     },
     {
-      "source": "cbc.ca",
-      "n": 1,
-      "avg_tone": 3.815
+      "source": "kpbs.org",
+      "n": 2,
+      "avg_tone": -1.491
     },
     {
-      "source": "fastcasual.com",
-      "n": 1,
-      "avg_tone": 2.405
+      "source": "midmichigannow.com",
+      "n": 2,
+      "avg_tone": 1.921
     },
     {
-      "source": "fool.com",
-      "n": 1,
-      "avg_tone": -0.23
+      "source": "krgv.com",
+      "n": 2,
+      "avg_tone": -4.487
     },
     {
-      "source": "applevalleynewsnow.com",
-      "n": 1,
-      "avg_tone": 0.451
+      "source": "dailykos.com",
+      "n": 2,
+      "avg_tone": -0.34
     },
     {
-      "source": "crooksandliars.com",
-      "n": 1,
-      "avg_tone": 1.913
+      "source": "galvnews.com",
+      "n": 2,
+      "avg_tone": -1.191
     },
     {
-      "source": "thedailybeast.com",
-      "n": 1,
-      "avg_tone": 0.781
+      "source": "foxreno.com",
+      "n": 2,
+      "avg_tone": 1.921
     },
     {
-      "source": "chicagotribune.com",
-      "n": 1,
-      "avg_tone": -6.608
+      "source": "katv.com",
+      "n": 2,
+      "avg_tone": 1.921
     },
     {
-      "source": "kezj.com",
-      "n": 1,
-      "avg_tone": 1.36
+      "source": "ktxs.com",
+      "n": 2,
+      "avg_tone": 1.921
     },
     {
-      "source": "smdp.com",
-      "n": 1,
-      "avg_tone": 1.553
+      "source": "fox23.com",
+      "n": 2,
+      "avg_tone": 1.921
     },
     {
-      "source": "prnewswire.com",
-      "n": 1,
-      "avg_tone": 3.86
+      "source": "riotimesonline.com",
+      "n": 2,
+      "avg_tone": -1.766
     },
     {
-      "source": "dailyherald.com",
-      "n": 1,
-      "avg_tone": -0.253
+      "source": "kvia.com",
+      "n": 2,
+      "avg_tone": 1.766
     }
   ],
   "top_themes": [
     {
-      "theme": "TAX_FNCACT_MARSHALL",
-      "n": 99
+      "theme": "GENERAL_HEALTH",
+      "n": 329
+    },
+    {
+      "theme": "MEDICAL",
+      "n": 288
+    },
+    {
+      "theme": "EPU_CATS_HEALTHCARE",
+      "n": 257
+    },
+    {
+      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
+      "n": 207
     },
     {
       "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 93
-    },
-    {
-      "theme": "LEADER",
-      "n": 85
-    },
-    {
-      "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 85
-    },
-    {
-      "theme": "TAX_FNCACT_OFFICER",
-      "n": 70
-    },
-    {
-      "theme": "TAX_MILITARY_TITLE_OFFICER",
-      "n": 66
-    },
-    {
-      "theme": "WB_698_TRADE",
-      "n": 59
-    },
-    {
-      "theme": "WB_2670_JOBS",
-      "n": 54
-    },
-    {
-      "theme": "IMMIGRATION",
-      "n": 50
-    },
-    {
-      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
-      "n": 49
-    },
-    {
-      "theme": "WB_2769_JOBS_STRATEGIES",
-      "n": 49
-    },
-    {
-      "theme": "WB_2836_MIGRATION_POLICIES_AND_JOBS",
-      "n": 49
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 48
-    },
-    {
-      "theme": "WB_2837_IMMIGRATION",
-      "n": 47
+      "n": 204
     },
     {
       "theme": "GENERAL_GOVERNMENT",
-      "n": 44
+      "n": 182
+    },
+    {
+      "theme": "WB_840_JUSTICE",
+      "n": 129
+    },
+    {
+      "theme": "WB_2670_JOBS",
+      "n": 119
+    },
+    {
+      "theme": "WB_831_GOVERNANCE",
+      "n": 114
+    },
+    {
+      "theme": "WB_832_ANTI_CORRUPTION",
+      "n": 112
+    },
+    {
+      "theme": "LEADER",
+      "n": 110
+    },
+    {
+      "theme": "EPU_POLICY_CONGRESS",
+      "n": 108
+    },
+    {
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 108
+    },
+    {
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 105
+    },
+    {
+      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
+      "n": 99
     }
   ]
 }
