@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-18T19:07:14.704149+00:00",
-  "rows_total_scanned_last_run": 5535,
-  "rows_mexico_last_run": 129,
-  "overall_avg_tone_4h": -1.334,
+  "generated_at": "2026-12-18T22:54:30.132110+00:00",
+  "rows_total_scanned_last_run": 4755,
+  "rows_mexico_last_run": 86,
+  "overall_avg_tone_4h": -1.016,
   "timeline": [
-    {
-      "time": "2026-12-15T21:30",
-      "avg_tone": -1.26,
-      "n_articles": 24
-    },
-    {
-      "time": "2026-12-15T21:45",
-      "avg_tone": -1.903,
-      "n_articles": 28
-    },
-    {
-      "time": "2026-12-15T22:00",
-      "avg_tone": -1.592,
-      "n_articles": 28
-    },
-    {
-      "time": "2026-12-15T22:15",
-      "avg_tone": -1.984,
-      "n_articles": 33
-    },
     {
       "time": "2026-12-16T09:00",
       "avg_tone": -0.619,
@@ -173,145 +153,165 @@
       "time": "2026-12-18T19:15",
       "avg_tone": -0.419,
       "n_articles": 34
+    },
+    {
+      "time": "2026-12-18T22:15",
+      "avg_tone": 0.072,
+      "n_articles": 23
+    },
+    {
+      "time": "2026-12-18T22:30",
+      "avg_tone": 0.079,
+      "n_articles": 22
+    },
+    {
+      "time": "2026-12-18T22:45",
+      "avg_tone": 0.005,
+      "n_articles": 27
+    },
+    {
+      "time": "2026-12-18T23:00",
+      "avg_tone": -1.467,
+      "n_articles": 14
     }
   ],
   "top_sources": [
     {
       "source": "iheart.com",
-      "n": 17,
+      "n": 5,
       "avg_tone": -0.407
     },
     {
-      "source": "riotimesonline.com",
-      "n": 4,
-      "avg_tone": -0.781
-    },
-    {
-      "source": "abc7chicago.com",
+      "source": "latintimes.com",
       "n": 3,
-      "avg_tone": -1.553
+      "avg_tone": 1.1
     },
     {
-      "source": "abc30.com",
+      "source": "fool.com",
       "n": 2,
-      "avg_tone": 1.059
+      "avg_tone": 1.077
     },
     {
-      "source": "adn.com",
+      "source": "timesofsandiego.com",
       "n": 2,
-      "avg_tone": -2.2
+      "avg_tone": 1.262
     },
     {
-      "source": "houstonpublicmedia.org",
+      "source": "vietnamtribune.com",
       "n": 2,
-      "avg_tone": -2.718
+      "avg_tone": 8.369
     },
     {
-      "source": "kxl.com",
+      "source": "americamagazine.org",
       "n": 2,
-      "avg_tone": -2.589
+      "avg_tone": -3.286
     },
     {
-      "source": "smh.com.au",
-      "n": 2,
-      "avg_tone": 3.509
-    },
-    {
-      "source": "abc13.com",
-      "n": 2,
-      "avg_tone": 1.059
-    },
-    {
-      "source": "ksl.com",
-      "n": 2,
-      "avg_tone": 1.123
-    },
-    {
-      "source": "kwch.com",
-      "n": 2,
-      "avg_tone": -0.643
-    },
-    {
-      "source": "channel3000.com",
-      "n": 2,
-      "avg_tone": -3.281
-    },
-    {
-      "source": "hendersondispatch.com",
+      "source": "el-balad.com",
       "n": 1,
-      "avg_tone": -0.569
+      "avg_tone": -1.871
     },
     {
-      "source": "981theriver.com",
+      "source": "grandforksherald.com",
       "n": 1,
-      "avg_tone": 2.969
+      "avg_tone": -1.698
     },
     {
-      "source": "santafenewmexican.com",
+      "source": "wbaltv.com",
       "n": 1,
-      "avg_tone": -0.471
+      "avg_tone": -0.74
+    },
+    {
+      "source": "whitecountycitizen.com",
+      "n": 1,
+      "avg_tone": -2.598
+    },
+    {
+      "source": "dailykos.com",
+      "n": 1,
+      "avg_tone": -0.935
+    },
+    {
+      "source": "brainerddispatch.com",
+      "n": 1,
+      "avg_tone": -1.698
+    },
+    {
+      "source": "stcatharinesstandard.ca",
+      "n": 1,
+      "avg_tone": -6.873
+    },
+    {
+      "source": "wral.com",
+      "n": 1,
+      "avg_tone": -1.162
+    },
+    {
+      "source": "wxii12.com",
+      "n": 1,
+      "avg_tone": -0.74
     }
   ],
   "top_themes": [
     {
-      "theme": "TAX_ECON_PRICE",
-      "n": 176
+      "theme": "TAX_ETHNICITY_BLACK",
+      "n": 144
     },
     {
-      "theme": "TAX_FNCACT_FARMERS",
-      "n": 168
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 127
     },
     {
-      "theme": "GENERAL_GOVERNMENT",
-      "n": 148
-    },
-    {
-      "theme": "GENERAL_HEALTH",
-      "n": 145
-    },
-    {
-      "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 136
-    },
-    {
-      "theme": "DELAY",
-      "n": 134
-    },
-    {
-      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
-      "n": 133
-    },
-    {
-      "theme": "USPEC_UNCERTAINTY1",
-      "n": 131
-    },
-    {
-      "theme": "TAX_FOODSTAPLES_CORN",
-      "n": 124
+      "theme": "BORDER",
+      "n": 126
     },
     {
       "theme": "USPEC_POLICY1",
-      "n": 123
+      "n": 122
     },
     {
-      "theme": "WB_644_NUTRITION",
+      "theme": "GENERAL_GOVERNMENT",
       "n": 121
     },
     {
-      "theme": "TAX_FNCACT_LAWMAKERS",
-      "n": 120
+      "theme": "WB_2670_JOBS",
+      "n": 103
     },
     {
-      "theme": "EPU_POLICY_LAWMAKERS",
-      "n": 120
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 101
     },
     {
-      "theme": "AGRICULTURE",
-      "n": 114
+      "theme": "IMMIGRATION",
+      "n": 99
     },
     {
-      "theme": "EPU_ECONOMY_HISTORIC",
-      "n": 107
+      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
+      "n": 99
+    },
+    {
+      "theme": "WB_2769_JOBS_STRATEGIES",
+      "n": 98
+    },
+    {
+      "theme": "WB_2836_MIGRATION_POLICIES_AND_JOBS",
+      "n": 98
+    },
+    {
+      "theme": "WB_2837_IMMIGRATION",
+      "n": 97
+    },
+    {
+      "theme": "LEGISLATION",
+      "n": 76
+    },
+    {
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 75
+    },
+    {
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 69
     }
   ]
 }
