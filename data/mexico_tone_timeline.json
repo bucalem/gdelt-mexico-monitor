@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T14:22:52.052873+00:00",
-  "rows_total_scanned_last_run": 0,
-  "rows_mexico_last_run": 0,
-  "overall_avg_tone_4h": -2.005,
+  "generated_at": "2026-12-18T19:07:14.704149+00:00",
+  "rows_total_scanned_last_run": 5535,
+  "rows_mexico_last_run": 129,
+  "overall_avg_tone_4h": -1.334,
   "timeline": [
     {
       "time": "2026-12-15T21:30",
@@ -153,8 +153,165 @@
       "time": "2026-12-18T07:15",
       "avg_tone": -0.529,
       "n_articles": 11
+    },
+    {
+      "time": "2026-12-18T18:30",
+      "avg_tone": 0.555,
+      "n_articles": 28
+    },
+    {
+      "time": "2026-12-18T18:45",
+      "avg_tone": 0.567,
+      "n_articles": 36
+    },
+    {
+      "time": "2026-12-18T19:00",
+      "avg_tone": 0.1,
+      "n_articles": 31
+    },
+    {
+      "time": "2026-12-18T19:15",
+      "avg_tone": -0.419,
+      "n_articles": 34
     }
   ],
-  "top_sources": [],
-  "top_themes": []
+  "top_sources": [
+    {
+      "source": "iheart.com",
+      "n": 17,
+      "avg_tone": -0.407
+    },
+    {
+      "source": "riotimesonline.com",
+      "n": 4,
+      "avg_tone": -0.781
+    },
+    {
+      "source": "abc7chicago.com",
+      "n": 3,
+      "avg_tone": -1.553
+    },
+    {
+      "source": "abc30.com",
+      "n": 2,
+      "avg_tone": 1.059
+    },
+    {
+      "source": "adn.com",
+      "n": 2,
+      "avg_tone": -2.2
+    },
+    {
+      "source": "houstonpublicmedia.org",
+      "n": 2,
+      "avg_tone": -2.718
+    },
+    {
+      "source": "kxl.com",
+      "n": 2,
+      "avg_tone": -2.589
+    },
+    {
+      "source": "smh.com.au",
+      "n": 2,
+      "avg_tone": 3.509
+    },
+    {
+      "source": "abc13.com",
+      "n": 2,
+      "avg_tone": 1.059
+    },
+    {
+      "source": "ksl.com",
+      "n": 2,
+      "avg_tone": 1.123
+    },
+    {
+      "source": "kwch.com",
+      "n": 2,
+      "avg_tone": -0.643
+    },
+    {
+      "source": "channel3000.com",
+      "n": 2,
+      "avg_tone": -3.281
+    },
+    {
+      "source": "hendersondispatch.com",
+      "n": 1,
+      "avg_tone": -0.569
+    },
+    {
+      "source": "981theriver.com",
+      "n": 1,
+      "avg_tone": 2.969
+    },
+    {
+      "source": "santafenewmexican.com",
+      "n": 1,
+      "avg_tone": -0.471
+    }
+  ],
+  "top_themes": [
+    {
+      "theme": "TAX_ECON_PRICE",
+      "n": 176
+    },
+    {
+      "theme": "TAX_FNCACT_FARMERS",
+      "n": 168
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 148
+    },
+    {
+      "theme": "GENERAL_HEALTH",
+      "n": 145
+    },
+    {
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 136
+    },
+    {
+      "theme": "DELAY",
+      "n": 134
+    },
+    {
+      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
+      "n": 133
+    },
+    {
+      "theme": "USPEC_UNCERTAINTY1",
+      "n": 131
+    },
+    {
+      "theme": "TAX_FOODSTAPLES_CORN",
+      "n": 124
+    },
+    {
+      "theme": "USPEC_POLICY1",
+      "n": 123
+    },
+    {
+      "theme": "WB_644_NUTRITION",
+      "n": 121
+    },
+    {
+      "theme": "TAX_FNCACT_LAWMAKERS",
+      "n": 120
+    },
+    {
+      "theme": "EPU_POLICY_LAWMAKERS",
+      "n": 120
+    },
+    {
+      "theme": "AGRICULTURE",
+      "n": 114
+    },
+    {
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 107
+    }
+  ]
 }
