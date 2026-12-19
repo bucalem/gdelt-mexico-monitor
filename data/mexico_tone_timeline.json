@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-19T17:26:30.094453+00:00",
-  "rows_total_scanned_last_run": 3176,
-  "rows_mexico_last_run": 45,
-  "overall_avg_tone_4h": -0.265,
+  "generated_at": "2026-12-19T20:24:43.754665+00:00",
+  "rows_total_scanned_last_run": 1673,
+  "rows_mexico_last_run": 28,
+  "overall_avg_tone_4h": 0.163,
   "timeline": [
-    {
-      "time": "2026-12-16T19:00",
-      "avg_tone": -2.375,
-      "n_articles": 19
-    },
-    {
-      "time": "2026-12-16T19:15",
-      "avg_tone": 0.55,
-      "n_articles": 14
-    },
-    {
-      "time": "2026-12-16T19:30",
-      "avg_tone": -0.062,
-      "n_articles": 17
-    },
-    {
-      "time": "2026-12-16T19:45",
-      "avg_tone": 0.076,
-      "n_articles": 12
-    },
     {
       "time": "2026-12-17T00:30",
       "avg_tone": -1.365,
@@ -238,145 +218,160 @@
       "time": "2026-12-19T17:30",
       "avg_tone": 2.127,
       "n_articles": 9
+    },
+    {
+      "time": "2026-12-19T19:45",
+      "avg_tone": 2.022,
+      "n_articles": 8
+    },
+    {
+      "time": "2026-12-19T20:00",
+      "avg_tone": 1.292,
+      "n_articles": 11
+    },
+    {
+      "time": "2026-12-19T20:15",
+      "avg_tone": 1.95,
+      "n_articles": 9
     }
   ],
   "top_sources": [
     {
-      "source": "latintimes.com",
-      "n": 3,
-      "avg_tone": -3.061
-    },
-    {
-      "source": "riviera-maya-news.com",
-      "n": 3,
-      "avg_tone": -6.71
+      "source": "ktep.org",
+      "n": 2,
+      "avg_tone": 1.664
     },
     {
       "source": "aol.com",
       "n": 2,
-      "avg_tone": 0.184
+      "avg_tone": 4.279
     },
     {
-      "source": "targetednews.com",
+      "source": "whbl.com",
       "n": 2,
-      "avg_tone": 2.819
+      "avg_tone": -2.999
     },
     {
-      "source": "wzpl.com",
+      "source": "screenrant.com",
+      "n": 1,
+      "avg_tone": -0.926
+    },
+    {
+      "source": "cbc.ca",
+      "n": 1,
+      "avg_tone": -0.606
+    },
+    {
+      "source": "cedarnews.net",
+      "n": 1,
+      "avg_tone": 0.0
+    },
+    {
+      "source": "961jamz.com",
       "n": 1,
       "avg_tone": 4.891
     },
     {
-      "source": "mymix1061.com",
+      "source": "speedcafe.com",
+      "n": 1,
+      "avg_tone": 1.085
+    },
+    {
+      "source": "q105.fm",
       "n": 1,
       "avg_tone": 4.891
     },
     {
-      "source": "wellandtribune.ca",
-      "n": 1,
-      "avg_tone": -1.65
-    },
-    {
-      "source": "wctv.tv",
-      "n": 1,
-      "avg_tone": -0.915
-    },
-    {
-      "source": "dailyfreeman.com",
-      "n": 1,
-      "avg_tone": 3.011
-    },
-    {
-      "source": "yankton.net",
-      "n": 1,
-      "avg_tone": -2.054
-    },
-    {
-      "source": "1019online.com",
+      "source": "kfru.com",
       "n": 1,
       "avg_tone": 4.891
     },
     {
-      "source": "star98.net",
+      "source": "news-journal.com",
+      "n": 1,
+      "avg_tone": -1.515
+    },
+    {
+      "source": "kcbd.com",
+      "n": 1,
+      "avg_tone": 4.458
+    },
+    {
+      "source": "krbe.com",
       "n": 1,
       "avg_tone": 4.891
     },
     {
-      "source": "carbuzz.com",
+      "source": "pilotonline.com",
       "n": 1,
-      "avg_tone": 1.183
+      "avg_tone": -2.046
     },
     {
-      "source": "magic1029fm.com",
+      "source": "norfolkdailynews.com",
       "n": 1,
-      "avg_tone": 4.891
-    },
-    {
-      "source": "wsls.com",
-      "n": 1,
-      "avg_tone": -1.921
+      "avg_tone": 1.92
     }
   ],
   "top_themes": [
     {
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 44
+    },
+    {
       "theme": "BORDER",
-      "n": 63
-    },
-    {
-      "theme": "TAX_FNCACT_ARTISTS",
-      "n": 40
-    },
-    {
-      "theme": "TAX_WORLDLANGUAGES_LATIN",
-      "n": 36
-    },
-    {
-      "theme": "GENERAL_GOVERNMENT",
-      "n": 36
-    },
-    {
-      "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 35
-    },
-    {
-      "theme": "TAX_FNCACT_GUIDE",
-      "n": 32
-    },
-    {
-      "theme": "GENERAL_HEALTH",
-      "n": 31
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 29
-    },
-    {
-      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
-      "n": 28
-    },
-    {
-      "theme": "TAX_FNCACT_INSPECTORS",
-      "n": 27
-    },
-    {
-      "theme": "CRISISLEX_C07_SAFETY",
       "n": 25
     },
     {
-      "theme": "WB_435_AGRICULTURE_AND_FOOD_SECURITY",
-      "n": 24
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 23
     },
     {
-      "theme": "WB_1967_AGRICULTURAL_RISK_AND_SECURITY",
-      "n": 24
+      "theme": "CRISISLEX_C07_SAFETY",
+      "n": 18
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 17
+    },
+    {
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 17
+    },
+    {
+      "theme": "GEN_HOLIDAY",
+      "n": 17
+    },
+    {
+      "theme": "MILITARY",
+      "n": 17
+    },
+    {
+      "theme": "TAX_WORLDLANGUAGES_LATIN",
+      "n": 14
+    },
+    {
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 13
+    },
+    {
+      "theme": "EDUCATION",
+      "n": 13
+    },
+    {
+      "theme": "CRISISLEX_T11_UPDATESSYMPATHY",
+      "n": 13
     },
     {
       "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 23
+      "n": 12
     },
     {
-      "theme": "WB_1973_FINANCIAL_RISK_REDUCTION",
-      "n": 23
+      "theme": "TAX_FNCACT_ARTIST",
+      "n": 11
+    },
+    {
+      "theme": "TAX_FNCACT_WOMEN",
+      "n": 11
     }
   ]
 }
