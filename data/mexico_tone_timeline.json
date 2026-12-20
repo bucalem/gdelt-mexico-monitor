@@ -1,24 +1,9 @@
 {
-  "generated_at": "2026-12-20T13:39:28.686836+00:00",
-  "rows_total_scanned_last_run": 2281,
-  "rows_mexico_last_run": 21,
-  "overall_avg_tone_4h": -3.641,
+  "generated_at": "2026-12-20T17:56:03.690682+00:00",
+  "rows_total_scanned_last_run": 2847,
+  "rows_mexico_last_run": 27,
+  "overall_avg_tone_4h": -3.143,
   "timeline": [
-    {
-      "time": "2026-12-17T13:45",
-      "avg_tone": -2.307,
-      "n_articles": 12
-    },
-    {
-      "time": "2026-12-17T14:00",
-      "avg_tone": 2.523,
-      "n_articles": 7
-    },
-    {
-      "time": "2026-12-17T14:15",
-      "avg_tone": -0.927,
-      "n_articles": 14
-    },
     {
       "time": "2026-12-17T18:30",
       "avg_tone": -1.321,
@@ -283,144 +268,164 @@
       "time": "2026-12-20T13:45",
       "avg_tone": -5.712,
       "n_articles": 3
+    },
+    {
+      "time": "2026-12-20T17:15",
+      "avg_tone": -0.399,
+      "n_articles": 3
+    },
+    {
+      "time": "2026-12-20T17:30",
+      "avg_tone": -5.45,
+      "n_articles": 4
+    },
+    {
+      "time": "2026-12-20T17:45",
+      "avg_tone": -0.008,
+      "n_articles": 9
+    },
+    {
+      "time": "2026-12-20T18:00",
+      "avg_tone": 0.745,
+      "n_articles": 11
     }
   ],
   "top_sources": [
     {
-      "source": "aol.com",
-      "n": 2,
-      "avg_tone": -2.569
+      "source": "abqjournal.com",
+      "n": 6,
+      "avg_tone": 2.497
     },
     {
-      "source": "jcpost.com",
+      "source": "sgvtribune.com",
       "n": 1,
-      "avg_tone": -7.111
+      "avg_tone": 1.408
     },
     {
-      "source": "theguardian.com",
+      "source": "mexicostar.com",
       "n": 1,
-      "avg_tone": -3.144
+      "avg_tone": -1.875
     },
     {
-      "source": "abc7chicago.com",
+      "source": "latimes.com",
       "n": 1,
-      "avg_tone": -6.882
+      "avg_tone": -0.308
     },
     {
-      "source": "bernews.com",
+      "source": "variety.com",
       "n": 1,
-      "avg_tone": 2.202
+      "avg_tone": -5.47
     },
     {
-      "source": "missionlocal.org",
+      "source": "tucson.com",
       "n": 1,
-      "avg_tone": 1.852
+      "avg_tone": -0.542
     },
     {
-      "source": "formula1.com",
+      "source": "screenrant.com",
       "n": 1,
-      "avg_tone": 2.077
+      "avg_tone": -1.653
     },
     {
-      "source": "metro.co.uk",
+      "source": "androidpolice.com",
       "n": 1,
-      "avg_tone": 0.915
+      "avg_tone": -0.491
     },
     {
-      "source": "greatbendpost.com",
+      "source": "cronista.com",
       "n": 1,
-      "avg_tone": -7.111
+      "avg_tone": 1.854
     },
     {
-      "source": "dailymail.com",
+      "source": "thenews.com.pk",
       "n": 1,
-      "avg_tone": 2.565
+      "avg_tone": 3.793
     },
     {
-      "source": "wral.com",
+      "source": "thewrap.com",
       "n": 1,
-      "avg_tone": 0.398
+      "avg_tone": 0.183
     },
     {
-      "source": "presstv.co.uk",
+      "source": "gazette.com",
       "n": 1,
-      "avg_tone": -7.549
+      "avg_tone": 2.162
     },
     {
-      "source": "theworldlink.com",
+      "source": "wxyz.com",
       "n": 1,
-      "avg_tone": -2.575
+      "avg_tone": -6.941
     },
     {
-      "source": "rrobserver.com",
+      "source": "postcourier.com.pg",
       "n": 1,
-      "avg_tone": 0.636
+      "avg_tone": -0.791
     },
     {
-      "source": "arkansasonline.com",
+      "source": "caranddriver.com",
       "n": 1,
-      "avg_tone": -1.905
+      "avg_tone": 1.816
     }
   ],
   "top_themes": [
     {
-      "theme": "EPU_ECONOMY_HISTORIC",
-      "n": 51
+      "theme": "WB_137_WATER",
+      "n": 104
     },
     {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 50
-    },
-    {
-      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
-      "n": 42
-    },
-    {
-      "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 39
-    },
-    {
-      "theme": "WB_2670_JOBS",
-      "n": 32
-    },
-    {
-      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
-      "n": 31
-    },
-    {
-      "theme": "MARITIME",
-      "n": 30
-    },
-    {
-      "theme": "MARITIME_INCIDENT",
-      "n": 29
-    },
-    {
-      "theme": "EPU_ECONOMY",
-      "n": 28
-    },
-    {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 27
+      "theme": "TAX_FNCACT_WOMEN",
+      "n": 63
     },
     {
       "theme": "LEADER",
+      "n": 51
+    },
+    {
+      "theme": "EDUCATION",
+      "n": 41
+    },
+    {
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 33
+    },
+    {
+      "theme": "WB_698_TRADE",
+      "n": 33
+    },
+    {
+      "theme": "MARITIME",
+      "n": 31
+    },
+    {
+      "theme": "MARITIME_INCIDENT",
+      "n": 30
+    },
+    {
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 29
+    },
+    {
+      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
+      "n": 28
+    },
+    {
+      "theme": "CRISISLEX_CRISISLEXREC",
       "n": 26
     },
     {
-      "theme": "USPEC_POLICY1",
+      "theme": "EPU_ECONOMY_HISTORIC",
       "n": 26
     },
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
       "n": 25
     },
     {
-      "theme": "WB_1331_HEALTH_TECHNOLOGIES",
-      "n": 24
+      "theme": "TAX_WORLDFISH_FISH",
+      "n": 25
     },
     {
-      "theme": "WB_1350_PHARMACEUTICALS",
+      "theme": "NATURAL_DISASTER_ICE",
       "n": 24
     }
   ]
