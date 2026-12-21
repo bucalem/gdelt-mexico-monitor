@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-20T20:58:27.266947+00:00",
-  "rows_total_scanned_last_run": 2364,
-  "rows_mexico_last_run": 17,
-  "overall_avg_tone_4h": -2.174,
+  "generated_at": "2026-12-21T00:13:01.843038+00:00",
+  "rows_total_scanned_last_run": 1970,
+  "rows_mexico_last_run": 12,
+  "overall_avg_tone_4h": -1.761,
   "timeline": [
-    {
-      "time": "2026-12-17T22:00",
-      "avg_tone": -1.397,
-      "n_articles": 23
-    },
-    {
-      "time": "2026-12-17T22:15",
-      "avg_tone": -3.767,
-      "n_articles": 18
-    },
     {
       "time": "2026-12-18T01:15",
       "avg_tone": -4.467,
@@ -293,145 +283,150 @@
       "time": "2026-12-20T21:00",
       "avg_tone": 0.27,
       "n_articles": 4
+    },
+    {
+      "time": "2026-12-20T23:30",
+      "avg_tone": -1.854,
+      "n_articles": 5
+    },
+    {
+      "time": "2026-12-20T23:45",
+      "avg_tone": -4.544,
+      "n_articles": 3
+    },
+    {
+      "time": "2026-12-21T00:00",
+      "avg_tone": 4.789,
+      "n_articles": 1
+    },
+    {
+      "time": "2026-12-21T00:15",
+      "avg_tone": -8.963,
+      "n_articles": 3
     }
   ],
   "top_sources": [
     {
-      "source": "emsnow.com",
-      "n": 2,
-      "avg_tone": 0.656
-    },
-    {
-      "source": "gringogazette.com",
-      "n": 2,
-      "avg_tone": -1.622
-    },
-    {
-      "source": "comicbook.com",
+      "source": "wndu.com",
       "n": 1,
-      "avg_tone": 1.089
+      "avg_tone": -6.852
     },
     {
-      "source": "chronline.com",
+      "source": "zerohedge.com",
       "n": 1,
-      "avg_tone": -4.868
-    },
-    {
-      "source": "dailymail.com",
-      "n": 1,
-      "avg_tone": 1.885
-    },
-    {
-      "source": "abc.net.au",
-      "n": 1,
-      "avg_tone": 2.974
-    },
-    {
-      "source": "torontotelegraph.com",
-      "n": 1,
-      "avg_tone": 3.497
-    },
-    {
-      "source": "kjct8.com",
-      "n": 1,
-      "avg_tone": -6.941
-    },
-    {
-      "source": "wptv.com",
-      "n": 1,
-      "avg_tone": -6.941
-    },
-    {
-      "source": "latimes.com",
-      "n": 1,
-      "avg_tone": -0.333
-    },
-    {
-      "source": "fox17online.com",
-      "n": 1,
-      "avg_tone": -6.941
-    },
-    {
-      "source": "tpr.org",
-      "n": 1,
-      "avg_tone": -4.177
-    },
-    {
-      "source": "boxingnewsonline.net",
-      "n": 1,
-      "avg_tone": -1.742
-    },
-    {
-      "source": "calgarysun.com",
-      "n": 1,
-      "avg_tone": 0.538
+      "avg_tone": -13.842
     },
     {
       "source": "nypost.com",
       "n": 1,
-      "avg_tone": -7.836
+      "avg_tone": -6.195
+    },
+    {
+      "source": "mymmanews.com",
+      "n": 1,
+      "avg_tone": 4.789
+    },
+    {
+      "source": "screenrant.com",
+      "n": 1,
+      "avg_tone": -2.639
+    },
+    {
+      "source": "abc7.com",
+      "n": 1,
+      "avg_tone": -6.823
+    },
+    {
+      "source": "santafenewmexican.com",
+      "n": 1,
+      "avg_tone": -4.171
+    },
+    {
+      "source": "planetf1.com",
+      "n": 1,
+      "avg_tone": -0.947
+    },
+    {
+      "source": "cedarnews.net",
+      "n": 1,
+      "avg_tone": -4.878
+    },
+    {
+      "source": "boxingnews24.com",
+      "n": 1,
+      "avg_tone": -3.155
+    },
+    {
+      "source": "haitisun.com",
+      "n": 1,
+      "avg_tone": 2.083
+    },
+    {
+      "source": "wnd.com",
+      "n": 1,
+      "avg_tone": -2.373
     }
   ],
   "top_themes": [
     {
       "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 36
-    },
-    {
-      "theme": "WB_137_WATER",
-      "n": 36
-    },
-    {
-      "theme": "MARITIME",
-      "n": 27
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 25
-    },
-    {
-      "theme": "MARITIME_INCIDENT",
-      "n": 25
-    },
-    {
-      "theme": "NATURAL_DISASTER_ICE",
       "n": 24
     },
     {
-      "theme": "TAX_MILITARY_TITLE_OFFICERS",
-      "n": 19
+      "theme": "MARITIME_INCIDENT",
+      "n": 21
     },
     {
-      "theme": "TAX_FNCACT_OFFICERS",
-      "n": 19
+      "theme": "MARITIME",
+      "n": 21
+    },
+    {
+      "theme": "SOC_USSECURITYAGENCIES",
+      "n": 15
+    },
+    {
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 15
+    },
+    {
+      "theme": "EDUCATION",
+      "n": 13
+    },
+    {
+      "theme": "NATURAL_DISASTER_ICE",
+      "n": 12
+    },
+    {
+      "theme": "SOC_POINTSOFINTEREST_SCHOOL",
+      "n": 11
+    },
+    {
+      "theme": "TAX_FNCACT_GUARD",
+      "n": 10
     },
     {
       "theme": "UNGP_FORESTS_RIVERS_OCEANS",
-      "n": 17
-    },
-    {
-      "theme": "WB_2433_CONFLICT_AND_VIOLENCE",
-      "n": 15
+      "n": 10
     },
     {
       "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 15
+      "n": 9
+    },
+    {
+      "theme": "WB_2670_JOBS",
+      "n": 9
+    },
+    {
+      "theme": "TAX_FNCACT_MAN",
+      "n": 9
     },
     {
       "theme": "KILL",
-      "n": 15
-    },
-    {
-      "theme": "WB_167_PORTS",
-      "n": 14
+      "n": 8
     },
     {
       "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
-      "n": 14
-    },
-    {
-      "theme": "WB_698_TRADE",
-      "n": 14
+      "n": 8
     }
   ]
 }
