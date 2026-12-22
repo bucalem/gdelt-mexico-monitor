@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-22T17:19:20.748772+00:00",
-  "rows_total_scanned_last_run": 1338,
-  "rows_mexico_last_run": 17,
-  "overall_avg_tone_4h": -1.791,
+  "generated_at": "2026-12-22T22:15:23.350167+00:00",
+  "rows_total_scanned_last_run": 5034,
+  "rows_mexico_last_run": 151,
+  "overall_avg_tone_4h": -0.087,
   "timeline": [
-    {
-      "time": "2026-12-19T17:30",
-      "avg_tone": 2.127,
-      "n_articles": 9
-    },
-    {
-      "time": "2026-12-19T19:45",
-      "avg_tone": 2.022,
-      "n_articles": 8
-    },
-    {
-      "time": "2026-12-19T20:00",
-      "avg_tone": 1.292,
-      "n_articles": 11
-    },
-    {
-      "time": "2026-12-19T20:15",
-      "avg_tone": 1.95,
-      "n_articles": 9
-    },
     {
       "time": "2026-12-19T22:30",
       "avg_tone": -3.717,
@@ -223,120 +203,165 @@
       "time": "2026-12-22T16:30",
       "avg_tone": -3.363,
       "n_articles": 17
+    },
+    {
+      "time": "2026-12-22T21:30",
+      "avg_tone": 1.86,
+      "n_articles": 31
+    },
+    {
+      "time": "2026-12-22T21:45",
+      "avg_tone": 1.288,
+      "n_articles": 46
+    },
+    {
+      "time": "2026-12-22T22:00",
+      "avg_tone": 0.78,
+      "n_articles": 39
+    },
+    {
+      "time": "2026-12-22T22:15",
+      "avg_tone": 0.68,
+      "n_articles": 35
     }
   ],
   "top_sources": [
     {
       "source": "iheart.com",
-      "n": 7,
-      "avg_tone": -5.594
+      "n": 24,
+      "avg_tone": 0.652
     },
     {
-      "source": "democracynow.org",
+      "source": "riotimesonline.com",
+      "n": 5,
+      "avg_tone": -1.073
+    },
+    {
+      "source": "venezuelastar.com",
       "n": 2,
-      "avg_tone": -4.824
+      "avg_tone": -1.989
     },
     {
-      "source": "journal-advocate.com",
-      "n": 1,
-      "avg_tone": 3.627
+      "source": "kshb.com",
+      "n": 2,
+      "avg_tone": -8.016
     },
     {
-      "source": "dailymail.com",
-      "n": 1,
-      "avg_tone": -4.37
-    },
-    {
-      "source": "cbc.ca",
-      "n": 1,
-      "avg_tone": -4.776
-    },
-    {
-      "source": "wypr.org",
-      "n": 1,
-      "avg_tone": 1.701
-    },
-    {
-      "source": "hawaiitelegraph.com",
-      "n": 1,
-      "avg_tone": 1.228
+      "source": "channel3000.com",
+      "n": 2,
+      "avg_tone": 3.193
     },
     {
       "source": "prnewswire.com",
-      "n": 1,
-      "avg_tone": -0.188
+      "n": 2,
+      "avg_tone": 3.706
     },
     {
-      "source": "theepochtimes.com",
+      "source": "ktik.com",
       "n": 1,
-      "avg_tone": -1.685
+      "avg_tone": 0.593
     },
     {
-      "source": "kztv10.com",
+      "source": "jamaicantimes.com",
       "n": 1,
-      "avg_tone": -3.892
+      "avg_tone": 0.87
+    },
+    {
+      "source": "krcgtv.com",
+      "n": 1,
+      "avg_tone": -8.743
+    },
+    {
+      "source": "ktvh.com",
+      "n": 1,
+      "avg_tone": -12.667
+    },
+    {
+      "source": "abc7news.com",
+      "n": 1,
+      "avg_tone": 2.459
+    },
+    {
+      "source": "dailygalaxy.com",
+      "n": 1,
+      "avg_tone": -0.931
+    },
+    {
+      "source": "rollingstone.com",
+      "n": 1,
+      "avg_tone": 4.441
+    },
+    {
+      "source": "12newsnow.com",
+      "n": 1,
+      "avg_tone": 2.559
+    },
+    {
+      "source": "afr.net",
+      "n": 1,
+      "avg_tone": 0.067
     }
   ],
   "top_themes": [
     {
-      "theme": "NATURAL_DISASTER_ICE",
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 133
+    },
+    {
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 92
+    },
+    {
+      "theme": "TAX_ECON_PRICE",
+      "n": 92
+    },
+    {
+      "theme": "WB_133_INFORMATION_AND_COMMUNICATION_TECHNOLOGIES",
+      "n": 82
+    },
+    {
+      "theme": "BORDER",
+      "n": 78
+    },
+    {
+      "theme": "WB_286_TELECOMMUNICATIONS_AND_BROADBAND_ACCESS",
+      "n": 75
+    },
+    {
+      "theme": "TAX_FNCACT_DIRECTOR",
+      "n": 66
+    },
+    {
+      "theme": "WB_2120_SATELLITES",
+      "n": 66
+    },
+    {
+      "theme": "WB_2329_ACCESS_AND_CONNECTIVITY",
+      "n": 66
+    },
+    {
+      "theme": "TAX_FNCACT_ADMINISTRATOR",
+      "n": 65
+    },
+    {
+      "theme": "TAX_FNCACT_WORKERS",
+      "n": 63
+    },
+    {
+      "theme": "LGBT",
+      "n": 51
+    },
+    {
+      "theme": "TAX_ETHNICITY_AMERICAN",
       "n": 45
     },
     {
-      "theme": "TAX_FNCACT_FATHER",
-      "n": 34
+      "theme": "NATURAL_DISASTER_ICE",
+      "n": 44
     },
     {
-      "theme": "AFFECT",
-      "n": 26
-    },
-    {
-      "theme": "REFUGEES",
-      "n": 25
-    },
-    {
-      "theme": "TAX_FNCACT_AGENTS",
-      "n": 25
-    },
-    {
-      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
-      "n": 24
-    },
-    {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 23
-    },
-    {
-      "theme": "IMMIGRATION",
-      "n": 23
-    },
-    {
-      "theme": "WB_2670_JOBS",
-      "n": 23
-    },
-    {
-      "theme": "WB_2769_JOBS_STRATEGIES",
-      "n": 23
-    },
-    {
-      "theme": "WB_2837_IMMIGRATION",
-      "n": 23
-    },
-    {
-      "theme": "WB_2836_MIGRATION_POLICIES_AND_JOBS",
-      "n": 23
-    },
-    {
-      "theme": "LEADER",
-      "n": 22
-    },
-    {
-      "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 22
-    },
-    {
-      "theme": "TAX_FNCACT_JUDGE",
-      "n": 19
+      "theme": "WB_698_TRADE",
+      "n": 42
     }
   ]
 }
