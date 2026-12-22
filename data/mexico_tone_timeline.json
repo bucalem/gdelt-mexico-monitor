@@ -1,34 +1,9 @@
 {
-  "generated_at": "2026-12-22T09:48:06.960652+00:00",
-  "rows_total_scanned_last_run": 1533,
-  "rows_mexico_last_run": 11,
-  "overall_avg_tone_4h": -1.502,
+  "generated_at": "2026-12-22T17:19:20.748772+00:00",
+  "rows_total_scanned_last_run": 1338,
+  "rows_mexico_last_run": 17,
+  "overall_avg_tone_4h": -1.791,
   "timeline": [
-    {
-      "time": "2026-12-19T12:15",
-      "avg_tone": 0.712,
-      "n_articles": 7
-    },
-    {
-      "time": "2026-12-19T12:30",
-      "avg_tone": -1.339,
-      "n_articles": 6
-    },
-    {
-      "time": "2026-12-19T16:45",
-      "avg_tone": 1.959,
-      "n_articles": 8
-    },
-    {
-      "time": "2026-12-19T17:00",
-      "avg_tone": 3.512,
-      "n_articles": 8
-    },
-    {
-      "time": "2026-12-19T17:15",
-      "avg_tone": -0.978,
-      "n_articles": 20
-    },
     {
       "time": "2026-12-19T17:30",
       "avg_tone": 2.127,
@@ -243,120 +218,125 @@
       "time": "2026-12-22T09:15",
       "avg_tone": 0.793,
       "n_articles": 6
+    },
+    {
+      "time": "2026-12-22T16:30",
+      "avg_tone": -3.363,
+      "n_articles": 17
     }
   ],
   "top_sources": [
     {
-      "source": "riotimesonline.com",
+      "source": "iheart.com",
+      "n": 7,
+      "avg_tone": -5.594
+    },
+    {
+      "source": "democracynow.org",
       "n": 2,
-      "avg_tone": -2.982
+      "avg_tone": -4.824
     },
     {
-      "source": "bleedcubbieblue.com",
+      "source": "journal-advocate.com",
       "n": 1,
-      "avg_tone": 0.705
+      "avg_tone": 3.627
     },
     {
-      "source": "newyorktelegraph.com",
+      "source": "dailymail.com",
       "n": 1,
-      "avg_tone": 3.294
+      "avg_tone": -4.37
     },
     {
-      "source": "thechronicle.com.gh",
+      "source": "cbc.ca",
       "n": 1,
-      "avg_tone": 3.435
+      "avg_tone": -4.776
     },
     {
-      "source": "bignewsnetwork.com",
+      "source": "wypr.org",
       "n": 1,
-      "avg_tone": 3.289
+      "avg_tone": 1.701
     },
     {
-      "source": "7newsbelize.com",
+      "source": "hawaiitelegraph.com",
       "n": 1,
-      "avg_tone": -2.151
+      "avg_tone": 1.228
     },
     {
-      "source": "click2houston.com",
+      "source": "prnewswire.com",
       "n": 1,
-      "avg_tone": -2.212
+      "avg_tone": -0.188
     },
     {
-      "source": "lufkindailynews.com",
+      "source": "theepochtimes.com",
       "n": 1,
-      "avg_tone": -1.159
+      "avg_tone": -1.685
     },
     {
-      "source": "batonrougepost.com",
+      "source": "kztv10.com",
       "n": 1,
-      "avg_tone": 3.294
-    },
-    {
-      "source": "koreaherald.com",
-      "n": 1,
-      "avg_tone": -0.172
+      "avg_tone": -3.892
     }
   ],
   "top_themes": [
     {
-      "theme": "TAX_WORLDMAMMALS_HUMAN",
+      "theme": "NATURAL_DISASTER_ICE",
+      "n": 45
+    },
+    {
+      "theme": "TAX_FNCACT_FATHER",
+      "n": 34
+    },
+    {
+      "theme": "AFFECT",
+      "n": 26
+    },
+    {
+      "theme": "REFUGEES",
+      "n": 25
+    },
+    {
+      "theme": "TAX_FNCACT_AGENTS",
+      "n": 25
+    },
+    {
+      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
       "n": 24
     },
     {
-      "theme": "CRISISLEX_C07_SAFETY",
-      "n": 17
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 23
     },
     {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 15
+      "theme": "IMMIGRATION",
+      "n": 23
     },
     {
-      "theme": "WB_2470_PEACE_OPERATIONS_AND_CONFLICT_MANAGEMENT",
-      "n": 15
+      "theme": "WB_2670_JOBS",
+      "n": 23
     },
     {
-      "theme": "LEGISLATION",
-      "n": 13
+      "theme": "WB_2769_JOBS_STRATEGIES",
+      "n": 23
     },
     {
-      "theme": "SOC_POINTSOFINTEREST_PRISON",
-      "n": 12
+      "theme": "WB_2837_IMMIGRATION",
+      "n": 23
     },
     {
-      "theme": "WB_2495_DETENTION_PRISON_AND_CORRECTIONS_REFORM",
-      "n": 12
+      "theme": "WB_2836_MIGRATION_POLICIES_AND_JOBS",
+      "n": 23
     },
     {
-      "theme": "WB_2490_NATIONAL_PROTECTION_AND_SECURITY",
-      "n": 12
+      "theme": "LEADER",
+      "n": 22
     },
     {
-      "theme": "ENV_MINING",
-      "n": 11
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 22
     },
     {
-      "theme": "EPU_POLICY_LAW",
-      "n": 10
-    },
-    {
-      "theme": "TAX_FNCACT_REPRESENTATIVE",
-      "n": 9
-    },
-    {
-      "theme": "EPU_CATS_MIGRATION_FEAR_FEAR",
-      "n": 9
-    },
-    {
-      "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
-      "n": 9
-    },
-    {
-      "theme": "WB_405_BUSINESS_CLIMATE",
-      "n": 9
-    },
-    {
-      "theme": "WB_2531_INSPECTIONS_LICENSING_AND_PERMITS",
-      "n": 9
+      "theme": "TAX_FNCACT_JUDGE",
+      "n": 19
     }
   ]
 }
