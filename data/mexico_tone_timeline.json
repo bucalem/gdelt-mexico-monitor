@@ -1,49 +1,9 @@
 {
-  "generated_at": "2026-12-21T21:50:25.944371+00:00",
-  "rows_total_scanned_last_run": 1270,
-  "rows_mexico_last_run": 7,
-  "overall_avg_tone_4h": -1.68,
+  "generated_at": "2026-12-22T02:57:03.448914+00:00",
+  "rows_total_scanned_last_run": 972,
+  "rows_mexico_last_run": 21,
+  "overall_avg_tone_4h": -1.713,
   "timeline": [
-    {
-      "time": "2026-12-18T22:15",
-      "avg_tone": 0.072,
-      "n_articles": 23
-    },
-    {
-      "time": "2026-12-18T22:30",
-      "avg_tone": 0.079,
-      "n_articles": 22
-    },
-    {
-      "time": "2026-12-18T22:45",
-      "avg_tone": 0.005,
-      "n_articles": 27
-    },
-    {
-      "time": "2026-12-18T23:00",
-      "avg_tone": -1.467,
-      "n_articles": 14
-    },
-    {
-      "time": "2026-12-19T01:00",
-      "avg_tone": 0.157,
-      "n_articles": 13
-    },
-    {
-      "time": "2026-12-19T01:15",
-      "avg_tone": -0.139,
-      "n_articles": 6
-    },
-    {
-      "time": "2026-12-19T01:30",
-      "avg_tone": -1.443,
-      "n_articles": 6
-    },
-    {
-      "time": "2026-12-19T01:45",
-      "avg_tone": -0.923,
-      "n_articles": 12
-    },
     {
       "time": "2026-12-19T06:15",
       "avg_tone": -1.594,
@@ -288,105 +248,150 @@
       "time": "2026-12-21T21:15",
       "avg_tone": 0.21,
       "n_articles": 7
+    },
+    {
+      "time": "2026-12-22T02:15",
+      "avg_tone": -2.168,
+      "n_articles": 21
     }
   ],
   "top_sources": [
     {
-      "source": "northernnews.ca",
-      "n": 1,
-      "avg_tone": -0.534
+      "source": "abc23.com",
+      "n": 2,
+      "avg_tone": -3.752
     },
     {
-      "source": "foxnews.com",
-      "n": 1,
-      "avg_tone": -1.623
+      "source": "1069thefox.com",
+      "n": 2,
+      "avg_tone": 3.702
     },
     {
-      "source": "newser.com",
+      "source": "wdhafm.com",
       "n": 1,
-      "avg_tone": -6.024
+      "avg_tone": 0.909
     },
     {
-      "source": "fox29.com",
+      "source": "idahostatejournal.com",
       "n": 1,
-      "avg_tone": -3.359
+      "avg_tone": -3.81
     },
     {
-      "source": "cashboxcanada.ca",
+      "source": "brandonsun.com",
       "n": 1,
-      "avg_tone": 6.321
+      "avg_tone": -3.532
     },
     {
       "source": "hellomagazine.com",
       "n": 1,
-      "avg_tone": 6.691
+      "avg_tone": 4.568
     },
     {
-      "source": "cedarnews.net",
+      "source": "kpic.com",
       "n": 1,
-      "avg_tone": 0.0
+      "avg_tone": -6.122
+    },
+    {
+      "source": "stopthedrugwar.org",
+      "n": 1,
+      "avg_tone": -2.741
+    },
+    {
+      "source": "msu.edu",
+      "n": 1,
+      "avg_tone": 2.145
+    },
+    {
+      "source": "turnto10.com",
+      "n": 1,
+      "avg_tone": -6.122
+    },
+    {
+      "source": "kffm.com",
+      "n": 1,
+      "avg_tone": 0.421
+    },
+    {
+      "source": "languagehat.com",
+      "n": 1,
+      "avg_tone": -1.533
+    },
+    {
+      "source": "bakersfieldnow.com",
+      "n": 1,
+      "avg_tone": -6.122
+    },
+    {
+      "source": "wjla.com",
+      "n": 1,
+      "avg_tone": -6.122
+    },
+    {
+      "source": "wcti12.com",
+      "n": 1,
+      "avg_tone": -6.122
     }
   ],
   "top_themes": [
     {
-      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
-      "n": 27
+      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
+      "n": 64
     },
     {
-      "theme": "WB_2670_JOBS",
-      "n": 25
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 59
     },
     {
-      "theme": "WB_2048_COMPENSATION_CAREERS_AND_INCENTIVES",
-      "n": 23
+      "theme": "CRIME_ILLEGAL_DRUGS",
+      "n": 53
     },
     {
-      "theme": "WB_723_PUBLIC_ADMINISTRATION",
-      "n": 23
+      "theme": "WB_2433_CONFLICT_AND_VIOLENCE",
+      "n": 53
     },
     {
-      "theme": "WB_724_HUMAN_RESOURCES_FOR_PUBLIC_SECTOR",
-      "n": 23
+      "theme": "WB_1331_HEALTH_TECHNOLOGIES",
+      "n": 52
     },
     {
-      "theme": "TAX_FNCACT_ARTISTS",
-      "n": 19
+      "theme": "WB_2453_ORGANIZED_CRIME",
+      "n": 52
     },
     {
-      "theme": "EPU_ECONOMY_HISTORIC",
-      "n": 17
+      "theme": "WB_1350_PHARMACEUTICALS",
+      "n": 52
     },
     {
-      "theme": "TAX_ETHNICITY_CANADIAN",
-      "n": 11
+      "theme": "WB_2456_DRUGS_AND_NARCOTICS",
+      "n": 52
     },
     {
-      "theme": "TAX_FOODSTAPLES_MILK",
-      "n": 11
+      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
+      "n": 32
     },
     {
-      "theme": "TAX_FNCACT_BABY",
-      "n": 10
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 31
     },
     {
-      "theme": "MEDIA_MSM",
-      "n": 9
+      "theme": "IMMIGRATION",
+      "n": 31
+    },
+    {
+      "theme": "LEGISLATION",
+      "n": 31
+    },
+    {
+      "theme": "NATURAL_DISASTER_ICE",
+      "n": 28
+    },
+    {
+      "theme": "EPU_POLICY_LAW",
+      "n": 28
     },
     {
       "theme": "CRISISLEX_C07_SAFETY",
-      "n": 7
-    },
-    {
-      "theme": "TAX_ETHNICITY_JAIN",
-      "n": 6
-    },
-    {
-      "theme": "ECON_STOCKMARKET",
-      "n": 5
-    },
-    {
-      "theme": "TAX_WORLDMAMMALS_FOX",
-      "n": 5
+      "n": 27
     }
   ]
 }
