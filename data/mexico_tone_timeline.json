@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-23T02:24:38.751871+00:00",
-  "rows_total_scanned_last_run": 3860,
-  "rows_mexico_last_run": 93,
-  "overall_avg_tone_4h": -0.319,
+  "generated_at": "2026-12-23T08:56:30.700861+00:00",
+  "rows_total_scanned_last_run": 668,
+  "rows_mexico_last_run": 12,
+  "overall_avg_tone_4h": -0.393,
   "timeline": [
-    {
-      "time": "2026-12-20T06:45",
-      "avg_tone": -4.773,
-      "n_articles": 5
-    },
-    {
-      "time": "2026-12-20T07:00",
-      "avg_tone": -3.816,
-      "n_articles": 9
-    },
-    {
-      "time": "2026-12-20T07:15",
-      "avg_tone": -2.77,
-      "n_articles": 11
-    },
-    {
-      "time": "2026-12-20T07:30",
-      "avg_tone": -3.999,
-      "n_articles": 9
-    },
     {
       "time": "2026-12-20T13:00",
       "avg_tone": -2.515,
@@ -203,145 +183,125 @@
       "time": "2026-12-23T02:30",
       "avg_tone": -1.381,
       "n_articles": 22
+    },
+    {
+      "time": "2026-12-23T08:15",
+      "avg_tone": -2.798,
+      "n_articles": 12
     }
   ],
   "top_sources": [
     {
+      "source": "thehindu.com",
+      "n": 2,
+      "avg_tone": 1.802
+    },
+    {
       "source": "iheart.com",
-      "n": 7,
-      "avg_tone": 1.22
-    },
-    {
-      "source": "elpasoinc.com",
-      "n": 4,
-      "avg_tone": 0.535
-    },
-    {
-      "source": "wcvb.com",
-      "n": 3,
-      "avg_tone": -0.623
-    },
-    {
-      "source": "wisn.com",
       "n": 2,
-      "avg_tone": -1.478
+      "avg_tone": -8.333
     },
     {
-      "source": "nvdaily.com",
-      "n": 2,
-      "avg_tone": 2.024
-    },
-    {
-      "source": "kake.com",
-      "n": 2,
-      "avg_tone": 0.95
-    },
-    {
-      "source": "wesh.com",
-      "n": 2,
-      "avg_tone": -1.478
-    },
-    {
-      "source": "greatbendpost.com",
-      "n": 2,
-      "avg_tone": 1.709
-    },
-    {
-      "source": "kcci.com",
-      "n": 2,
-      "avg_tone": -1.478
-    },
-    {
-      "source": "kcra.com",
-      "n": 2,
-      "avg_tone": -1.478
-    },
-    {
-      "source": "ketv.com",
-      "n": 2,
-      "avg_tone": -1.478
-    },
-    {
-      "source": "wapt.com",
-      "n": 2,
-      "avg_tone": -1.478
-    },
-    {
-      "source": "el-balad.com",
+      "source": "riotimesonline.com",
       "n": 1,
-      "avg_tone": -9.339
+      "avg_tone": 0.632
     },
     {
-      "source": "edmontonsun.com",
+      "source": "thenews.com.pk",
       "n": 1,
-      "avg_tone": -1.493
+      "avg_tone": -5.963
     },
     {
-      "source": "saratogian.com",
+      "source": "thebeatdfw.com",
       "n": 1,
-      "avg_tone": 1.122
+      "avg_tone": -4.829
+    },
+    {
+      "source": "cedarnews.net",
+      "n": 1,
+      "avg_tone": 0.0
+    },
+    {
+      "source": "warm1069.com",
+      "n": 1,
+      "avg_tone": 1.249
+    },
+    {
+      "source": "dailysentinel.com",
+      "n": 1,
+      "avg_tone": -11.654
+    },
+    {
+      "source": "theguardian.com",
+      "n": 1,
+      "avg_tone": -1.193
+    },
+    {
+      "source": "kslx.com",
+      "n": 1,
+      "avg_tone": 1.249
     }
   ],
   "top_themes": [
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 158
+      "theme": "ARREST",
+      "n": 77
     },
     {
-      "theme": "LEADER",
-      "n": 131
+      "theme": "SOC_POINTSOFINTEREST_JAIL",
+      "n": 63
     },
     {
-      "theme": "WB_2670_JOBS",
-      "n": 104
+      "theme": "TAX_ECON_PRICE",
+      "n": 42
     },
     {
-      "theme": "TAX_WORLDLANGUAGES_KANSAS",
-      "n": 100
+      "theme": "WB_2495_DETENTION_PRISON_AND_CORRECTIONS_REFORM",
+      "n": 39
     },
     {
-      "theme": "WB_2769_JOBS_STRATEGIES",
-      "n": 95
+      "theme": "WB_2470_PEACE_OPERATIONS_AND_CONFLICT_MANAGEMENT",
+      "n": 39
     },
     {
-      "theme": "WB_2836_MIGRATION_POLICIES_AND_JOBS",
-      "n": 95
+      "theme": "WB_2490_NATIONAL_PROTECTION_AND_SECURITY",
+      "n": 39
     },
     {
-      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
-      "n": 90
+      "theme": "SOC_POINTSOFINTEREST_PRISON",
+      "n": 34
     },
     {
-      "theme": "IMMIGRATION",
-      "n": 89
+      "theme": "SOC_GENERALCRIME",
+      "n": 30
     },
     {
-      "theme": "WB_2837_IMMIGRATION",
-      "n": 89
+      "theme": "EPU_CATS_MIGRATION_FEAR_FEAR",
+      "n": 30
     },
     {
-      "theme": "TRIAL",
-      "n": 85
+      "theme": "UNGP_CRIME_VIOLENCE",
+      "n": 19
+    },
+    {
+      "theme": "TAX_FNCACT_DIRECTOR",
+      "n": 18
+    },
+    {
+      "theme": "DRUG_TRADE",
+      "n": 18
+    },
+    {
+      "theme": "CRIME_ILLEGAL_DRUGS",
+      "n": 16
     },
     {
       "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
-      "n": 83
-    },
-    {
-      "theme": "TAX_FNCACT_MAYOR",
-      "n": 78
-    },
-    {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 71
-    },
-    {
-      "theme": "NATURAL_DISASTER_ICE",
-      "n": 69
+      "n": 15
     },
     {
       "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 67
+      "n": 14
     }
   ]
 }
