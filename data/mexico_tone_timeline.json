@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-23T08:56:30.700861+00:00",
-  "rows_total_scanned_last_run": 668,
-  "rows_mexico_last_run": 12,
-  "overall_avg_tone_4h": -0.393,
+  "generated_at": "2026-12-23T16:14:03.050846+00:00",
+  "rows_total_scanned_last_run": 5218,
+  "rows_mexico_last_run": 87,
+  "overall_avg_tone_4h": -0.646,
   "timeline": [
-    {
-      "time": "2026-12-20T13:00",
-      "avg_tone": -2.515,
-      "n_articles": 6
-    },
-    {
-      "time": "2026-12-20T13:15",
-      "avg_tone": -1.817,
-      "n_articles": 7
-    },
-    {
-      "time": "2026-12-20T13:30",
-      "avg_tone": 0.199,
-      "n_articles": 5
-    },
-    {
-      "time": "2026-12-20T13:45",
-      "avg_tone": -5.712,
-      "n_articles": 3
-    },
     {
       "time": "2026-12-20T17:15",
       "avg_tone": -0.399,
@@ -188,120 +168,165 @@
       "time": "2026-12-23T08:15",
       "avg_tone": -2.798,
       "n_articles": 12
+    },
+    {
+      "time": "2026-12-23T15:30",
+      "avg_tone": -3.141,
+      "n_articles": 26
+    },
+    {
+      "time": "2026-12-23T15:45",
+      "avg_tone": -1.273,
+      "n_articles": 23
+    },
+    {
+      "time": "2026-12-23T16:00",
+      "avg_tone": -2.708,
+      "n_articles": 20
+    },
+    {
+      "time": "2026-12-23T16:15",
+      "avg_tone": -1.258,
+      "n_articles": 18
     }
   ],
   "top_sources": [
     {
-      "source": "thehindu.com",
-      "n": 2,
-      "avg_tone": 1.802
+      "source": "iheart.com",
+      "n": 31,
+      "avg_tone": -6.769
     },
     {
-      "source": "iheart.com",
+      "source": "netscape.com",
+      "n": 3,
+      "avg_tone": -1.215
+    },
+    {
+      "source": "theguardian.com",
       "n": 2,
-      "avg_tone": -8.333
+      "avg_tone": -0.042
+    },
+    {
+      "source": "dailylocal.com",
+      "n": 2,
+      "avg_tone": 0.674
+    },
+    {
+      "source": "dailygazette.com",
+      "n": 2,
+      "avg_tone": 0.996
+    },
+    {
+      "source": "rustourismnews.com",
+      "n": 2,
+      "avg_tone": 1.98
+    },
+    {
+      "source": "kob.com",
+      "n": 2,
+      "avg_tone": -2.024
+    },
+    {
+      "source": "ksat.com",
+      "n": 2,
+      "avg_tone": 1.667
+    },
+    {
+      "source": "theautochannel.com",
+      "n": 2,
+      "avg_tone": 0.535
+    },
+    {
+      "source": "catholicworldreport.com",
+      "n": 1,
+      "avg_tone": 1.915
     },
     {
       "source": "riotimesonline.com",
       "n": 1,
-      "avg_tone": 0.632
+      "avg_tone": 1.018
     },
     {
-      "source": "thenews.com.pk",
+      "source": "intelligencer.ca",
       "n": 1,
-      "avg_tone": -5.963
+      "avg_tone": 1.662
     },
     {
-      "source": "thebeatdfw.com",
+      "source": "thehayride.com",
       "n": 1,
-      "avg_tone": -4.829
+      "avg_tone": 3.035
     },
     {
-      "source": "cedarnews.net",
+      "source": "attackofthefanboy.com",
       "n": 1,
-      "avg_tone": 0.0
+      "avg_tone": 0.174
     },
     {
-      "source": "warm1069.com",
+      "source": "aol.co.uk",
       "n": 1,
-      "avg_tone": 1.249
-    },
-    {
-      "source": "dailysentinel.com",
-      "n": 1,
-      "avg_tone": -11.654
-    },
-    {
-      "source": "theguardian.com",
-      "n": 1,
-      "avg_tone": -1.193
-    },
-    {
-      "source": "kslx.com",
-      "n": 1,
-      "avg_tone": 1.249
+      "avg_tone": 0.06
     }
   ],
   "top_themes": [
     {
-      "theme": "ARREST",
-      "n": 77
+      "theme": "LEGISLATION",
+      "n": 112
     },
     {
-      "theme": "SOC_POINTSOFINTEREST_JAIL",
-      "n": 63
+      "theme": "EPU_POLICY_LAW",
+      "n": 111
+    },
+    {
+      "theme": "LEADER",
+      "n": 108
+    },
+    {
+      "theme": "TAX_FNCACT_FARMERS",
+      "n": 95
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 86
     },
     {
       "theme": "TAX_ECON_PRICE",
-      "n": 42
+      "n": 83
     },
     {
-      "theme": "WB_2495_DETENTION_PRISON_AND_CORRECTIONS_REFORM",
-      "n": 39
+      "theme": "TRIAL",
+      "n": 74
     },
     {
-      "theme": "WB_2470_PEACE_OPERATIONS_AND_CONFLICT_MANAGEMENT",
-      "n": 39
+      "theme": "AGRICULTURE",
+      "n": 73
     },
     {
-      "theme": "WB_2490_NATIONAL_PROTECTION_AND_SECURITY",
-      "n": 39
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 70
     },
     {
-      "theme": "SOC_POINTSOFINTEREST_PRISON",
-      "n": 34
+      "theme": "EPU_POLICY_POLITICAL",
+      "n": 66
     },
     {
-      "theme": "SOC_GENERALCRIME",
-      "n": 30
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 66
     },
     {
-      "theme": "EPU_CATS_MIGRATION_FEAR_FEAR",
-      "n": 30
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 62
     },
     {
-      "theme": "UNGP_CRIME_VIOLENCE",
-      "n": 19
+      "theme": "TAX_ETHNICITY_AMERICAN",
+      "n": 58
     },
     {
-      "theme": "TAX_FNCACT_DIRECTOR",
-      "n": 18
+      "theme": "USPEC_POLICY1",
+      "n": 55
     },
     {
-      "theme": "DRUG_TRADE",
-      "n": 18
-    },
-    {
-      "theme": "CRIME_ILLEGAL_DRUGS",
-      "n": 16
-    },
-    {
-      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
-      "n": 15
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 14
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 48
     }
   ]
 }
