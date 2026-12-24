@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T15:16:14.439150+00:00",
-  "rows_total_scanned_last_run": 3856,
-  "rows_mexico_last_run": 35,
-  "overall_avg_tone_4h": -1.321,
+  "generated_at": "2026-12-24T20:45:05.396378+00:00",
+  "rows_total_scanned_last_run": 1786,
+  "rows_mexico_last_run": 15,
+  "overall_avg_tone_4h": -1.16,
   "timeline": [
     {
       "time": "2026-12-21T21:15",
@@ -158,145 +158,140 @@
       "time": "2026-12-24T15:15",
       "avg_tone": -1.919,
       "n_articles": 6
+    },
+    {
+      "time": "2026-12-24T20:00",
+      "avg_tone": -0.067,
+      "n_articles": 9
+    },
+    {
+      "time": "2026-12-24T20:15",
+      "avg_tone": -2.35,
+      "n_articles": 6
     }
   ],
   "top_sources": [
     {
-      "source": "cosmopolitan.com",
+      "source": "santafenewmexican.com",
       "n": 2,
-      "avg_tone": 1.355
+      "avg_tone": -1.744
     },
     {
-      "source": "timescall.com",
-      "n": 1,
-      "avg_tone": 0.187
+      "source": "riviera-maya-news.com",
+      "n": 2,
+      "avg_tone": -3.937
     },
     {
-      "source": "nydailynews.com",
-      "n": 1,
-      "avg_tone": 0.184
+      "source": "kob.com",
+      "n": 2,
+      "avg_tone": -2.192
     },
     {
-      "source": "pagosadailypost.com",
+      "source": "flickeringmyth.com",
       "n": 1,
-      "avg_tone": -1.529
+      "avg_tone": -1.16
     },
     {
-      "source": "postindependent.com",
+      "source": "newsroomamerica.com",
       "n": 1,
-      "avg_tone": -0.391
+      "avg_tone": -1.58
     },
     {
-      "source": "santacruzsentinel.com",
+      "source": "globalvoices.org",
       "n": 1,
-      "avg_tone": 0.187
+      "avg_tone": -3.438
     },
     {
-      "source": "wcbm.com",
+      "source": "oakdaleleader.com",
       "n": 1,
-      "avg_tone": -10.149
+      "avg_tone": 0.513
     },
     {
-      "source": "redstate.com",
+      "source": "maritimeprofessional.com",
       "n": 1,
-      "avg_tone": -4.856
+      "avg_tone": -0.326
     },
     {
-      "source": "times-standard.com",
+      "source": "wyomingnews.com",
       "n": 1,
-      "avg_tone": 0.187
+      "avg_tone": 1.2
     },
     {
-      "source": "currentargus.com",
+      "source": "wknofm.org",
       "n": 1,
-      "avg_tone": 0.943
+      "avg_tone": -0.971
     },
     {
-      "source": "fox5dc.com",
+      "source": "canplastics.com",
       "n": 1,
-      "avg_tone": -2.083
+      "avg_tone": 4.508
     },
     {
-      "source": "thereporteronline.com",
+      "source": "fool.com",
       "n": 1,
-      "avg_tone": 0.187
-    },
-    {
-      "source": "thecitizen.com",
-      "n": 1,
-      "avg_tone": 3.203
-    },
-    {
-      "source": "akronnewsreporter.com",
-      "n": 1,
-      "avg_tone": 0.187
-    },
-    {
-      "source": "orlandosentinel.com",
-      "n": 1,
-      "avg_tone": 0.187
+      "avg_tone": 2.297
     }
   ],
   "top_themes": [
     {
+      "theme": "LEADER",
+      "n": 23
+    },
+    {
+      "theme": "TAX_FNCACT_GOVERNOR",
+      "n": 15
+    },
+    {
+      "theme": "LEGISLATION",
+      "n": 14
+    },
+    {
+      "theme": "EPU_POLICY_LAW",
+      "n": 13
+    },
+    {
+      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
+      "n": 12
+    },
+    {
+      "theme": "ECON_STOCKMARKET",
+      "n": 12
+    },
+    {
       "theme": "UNGP_FORESTS_RIVERS_OCEANS",
-      "n": 84
+      "n": 11
     },
     {
-      "theme": "WB_137_WATER",
-      "n": 42
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 11
     },
     {
-      "theme": "TAX_WORLDBIRDS_GREAT_EGRET",
-      "n": 40
+      "theme": "TAX_ECON_PRICE",
+      "n": 11
     },
     {
-      "theme": "WB_566_ENVIRONMENT_AND_NATURAL_RESOURCES",
-      "n": 38
+      "theme": "CRISISLEX_C07_SAFETY",
+      "n": 10
     },
     {
-      "theme": "WB_590_ECOSYSTEMS",
-      "n": 37
+      "theme": "WB_135_TRANSPORT",
+      "n": 10
     },
     {
-      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
-      "n": 36
+      "theme": "ENV_OIL",
+      "n": 9
     },
     {
-      "theme": "EDUCATION",
-      "n": 36
+      "theme": "GENERAL_HEALTH",
+      "n": 9
     },
     {
-      "theme": "AFFECT",
-      "n": 33
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 9
     },
     {
-      "theme": "WB_1777_FORESTS",
-      "n": 32
-    },
-    {
-      "theme": "TAX_ETHNICITY_MAASAI",
-      "n": 32
-    },
-    {
-      "theme": "TAX_WORLDLANGUAGES_MAASAI",
-      "n": 32
-    },
-    {
-      "theme": "WB_2670_JOBS",
-      "n": 31
-    },
-    {
-      "theme": "IMMIGRATION",
-      "n": 29
-    },
-    {
-      "theme": "WB_2769_JOBS_STRATEGIES",
-      "n": 29
-    },
-    {
-      "theme": "WB_2837_IMMIGRATION",
-      "n": 29
+      "theme": "CRISISLEX_C03_WELLBEING_HEALTH",
+      "n": 9
     }
   ]
 }
