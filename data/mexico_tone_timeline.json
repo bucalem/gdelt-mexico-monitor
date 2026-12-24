@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-23T21:19:34.813954+00:00",
-  "rows_total_scanned_last_run": 4770,
-  "rows_mexico_last_run": 69,
-  "overall_avg_tone_4h": -0.809,
+  "generated_at": "2026-12-24T01:37:37.555588+00:00",
+  "rows_total_scanned_last_run": 1571,
+  "rows_mexico_last_run": 30,
+  "overall_avg_tone_4h": -1.383,
   "timeline": [
-    {
-      "time": "2026-12-20T23:30",
-      "avg_tone": -1.854,
-      "n_articles": 5
-    },
-    {
-      "time": "2026-12-20T23:45",
-      "avg_tone": -4.544,
-      "n_articles": 3
-    },
-    {
-      "time": "2026-12-21T00:00",
-      "avg_tone": 4.789,
-      "n_articles": 1
-    },
-    {
-      "time": "2026-12-21T00:15",
-      "avg_tone": -8.963,
-      "n_articles": 3
-    },
     {
       "time": "2026-12-21T05:15",
       "avg_tone": -2.777,
@@ -168,145 +148,155 @@
       "time": "2026-12-23T21:15",
       "avg_tone": -0.36,
       "n_articles": 23
+    },
+    {
+      "time": "2026-12-24T01:00",
+      "avg_tone": -2.295,
+      "n_articles": 17
+    },
+    {
+      "time": "2026-12-24T01:15",
+      "avg_tone": -1.051,
+      "n_articles": 13
     }
   ],
   "top_sources": [
     {
-      "source": "ghanamma.com",
-      "n": 3,
-      "avg_tone": 0.903
-    },
-    {
-      "source": "rockymounttelegram.com",
+      "source": "nmpoliticalreport.com",
       "n": 2,
-      "avg_tone": -4.595
+      "avg_tone": -0.163
     },
     {
-      "source": "foxla.com",
+      "source": "wgauradio.com",
       "n": 2,
-      "avg_tone": -3.606
+      "avg_tone": -6.691
     },
     {
-      "source": "phantis.com",
+      "source": "cowboysindians.com",
       "n": 2,
-      "avg_tone": 2.127
+      "avg_tone": -1.15
     },
     {
-      "source": "wral.com",
-      "n": 2,
-      "avg_tone": -4.572
-    },
-    {
-      "source": "fox29.com",
-      "n": 2,
-      "avg_tone": -3.606
-    },
-    {
-      "source": "inquisitr.com",
-      "n": 2,
-      "avg_tone": 0.454
-    },
-    {
-      "source": "fox4news.com",
-      "n": 2,
-      "avg_tone": -3.606
-    },
-    {
-      "source": "fox5dc.com",
-      "n": 2,
-      "avg_tone": -3.606
-    },
-    {
-      "source": "cinemablend.com",
+      "source": "wsbradio.com",
       "n": 1,
-      "avg_tone": 2.921
+      "avg_tone": 0.918
     },
     {
-      "source": "thereporter.com",
+      "source": "nypost.com",
       "n": 1,
-      "avg_tone": 0.924
+      "avg_tone": -9.804
     },
     {
-      "source": "theragblog.com",
+      "source": "dailyadvance.com",
       "n": 1,
-      "avg_tone": 0.135
+      "avg_tone": 0.935
     },
     {
-      "source": "orangeville.com",
+      "source": "patch.com",
       "n": 1,
-      "avg_tone": 2.273
+      "avg_tone": -5.354
     },
     {
-      "source": "chessbase.com",
+      "source": "ky3.com",
       "n": 1,
-      "avg_tone": 0.676
+      "avg_tone": 1.377
     },
     {
-      "source": "yorkregion.com",
+      "source": "koat.com",
       "n": 1,
-      "avg_tone": 2.273
+      "avg_tone": 1.046
+    },
+    {
+      "source": "whec.com",
+      "n": 1,
+      "avg_tone": -7.317
+    },
+    {
+      "source": "standard-freeholder.com",
+      "n": 1,
+      "avg_tone": 1.6
+    },
+    {
+      "source": "wcvb.com",
+      "n": 1,
+      "avg_tone": 1.046
+    },
+    {
+      "source": "wdsu.com",
+      "n": 1,
+      "avg_tone": 1.046
+    },
+    {
+      "source": "kfgo.com",
+      "n": 1,
+      "avg_tone": 1.17
+    },
+    {
+      "source": "hotair.com",
+      "n": 1,
+      "avg_tone": -9.326
     }
   ],
   "top_themes": [
     {
-      "theme": "BORDER",
-      "n": 110
-    },
-    {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 103
-    },
-    {
-      "theme": "WB_2433_CONFLICT_AND_VIOLENCE",
-      "n": 94
-    },
-    {
-      "theme": "LEADER",
-      "n": 82
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 75
-    },
-    {
-      "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 63
-    },
-    {
-      "theme": "WB_135_TRANSPORT",
-      "n": 59
-    },
-    {
-      "theme": "WB_1803_TRANSPORT_INFRASTRUCTURE",
-      "n": 58
-    },
-    {
-      "theme": "SOC_POINTSOFINTEREST_AIRPORT",
-      "n": 54
-    },
-    {
-      "theme": "WB_1804_AIRPORTS",
-      "n": 54
-    },
-    {
-      "theme": "GENERAL_GOVERNMENT",
-      "n": 52
-    },
-    {
-      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
-      "n": 52
-    },
-    {
       "theme": "TAX_FNCACT_FARMERS",
-      "n": 50
+      "n": 91
     },
     {
-      "theme": "EPU_POLICY_LAW",
-      "n": 49
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 60
     },
     {
       "theme": "LEGISLATION",
-      "n": 47
+      "n": 59
+    },
+    {
+      "theme": "EPU_POLICY_LAW",
+      "n": 59
+    },
+    {
+      "theme": "LEADER",
+      "n": 59
+    },
+    {
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 59
+    },
+    {
+      "theme": "AGRICULTURE",
+      "n": 59
+    },
+    {
+      "theme": "TAX_ECON_PRICE",
+      "n": 54
+    },
+    {
+      "theme": "TAX_FOODSTAPLES_CORN",
+      "n": 44
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 38
+    },
+    {
+      "theme": "EPU_POLICY_CONGRESS",
+      "n": 37
+    },
+    {
+      "theme": "GENERAL_HEALTH",
+      "n": 30
+    },
+    {
+      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
+      "n": 27
+    },
+    {
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 24
+    },
+    {
+      "theme": "DELAY",
+      "n": 23
     }
   ]
 }
