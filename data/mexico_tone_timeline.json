@@ -1,14 +1,9 @@
 {
-  "generated_at": "2026-12-25T00:50:21.886833+00:00",
-  "rows_total_scanned_last_run": 613,
-  "rows_mexico_last_run": 5,
-  "overall_avg_tone_4h": -1.165,
+  "generated_at": "2026-12-25T07:14:24.884560+00:00",
+  "rows_total_scanned_last_run": 1871,
+  "rows_mexico_last_run": 10,
+  "overall_avg_tone_4h": -1.056,
   "timeline": [
-    {
-      "time": "2026-12-22T02:15",
-      "avg_tone": -2.168,
-      "n_articles": 21
-    },
     {
       "time": "2026-12-22T09:00",
       "avg_tone": -0.48,
@@ -168,86 +163,118 @@
       "time": "2026-12-25T00:15",
       "avg_tone": -1.697,
       "n_articles": 5
+    },
+    {
+      "time": "2026-12-25T06:30",
+      "avg_tone": -2.541,
+      "n_articles": 1
+    },
+    {
+      "time": "2026-12-25T06:45",
+      "avg_tone": 1.788,
+      "n_articles": 3
+    },
+    {
+      "time": "2026-12-25T07:00",
+      "avg_tone": 2.548,
+      "n_articles": 2
+    },
+    {
+      "time": "2026-12-25T07:15",
+      "avg_tone": 2.142,
+      "n_articles": 4
     }
   ],
   "top_sources": [
     {
-      "source": "winnipegfreepress.com",
-      "n": 1,
-      "avg_tone": -0.16
+      "source": "ghanamma.com",
+      "n": 2,
+      "avg_tone": 4.526
     },
     {
-      "source": "dailygazette.com",
+      "source": "bignewsnetwork.com",
       "n": 1,
-      "avg_tone": -3.746
+      "avg_tone": 2.496
     },
     {
-      "source": "pilotonline.com",
+      "source": "wjct.org",
       "n": 1,
-      "avg_tone": -3.728
+      "avg_tone": 1.255
     },
     {
-      "source": "tribune.com.pk",
+      "source": "lasvegassun.com",
       "n": 1,
-      "avg_tone": 2.899
+      "avg_tone": 0.292
     },
     {
-      "source": "latimes.com",
+      "source": "carnewschina.com",
       "n": 1,
-      "avg_tone": -3.752
+      "avg_tone": 0.569
+    },
+    {
+      "source": "northbaynipissing.com",
+      "n": 1,
+      "avg_tone": 2.273
+    },
+    {
+      "source": "newsroomamerica.com",
+      "n": 1,
+      "avg_tone": -0.633
+    },
+    {
+      "source": "indiatimes.com",
+      "n": 1,
+      "avg_tone": 3.725
+    },
+    {
+      "source": "nypost.com",
+      "n": 1,
+      "avg_tone": -2.541
     }
   ],
   "top_themes": [
     {
-      "theme": "TAX_FNCACT_JUDGE",
-      "n": 21
+      "theme": "TAX_FNCACT_CHILDREN",
+      "n": 36
     },
     {
-      "theme": "GENERAL_GOVERNMENT",
-      "n": 18
+      "theme": "TAX_ETHNICITY_SPANISH",
+      "n": 17
     },
     {
-      "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 18
+      "theme": "TAX_WORLDLANGUAGES_SPANISH",
+      "n": 17
     },
     {
-      "theme": "IMMIGRATION",
+      "theme": "CRISISLEX_C07_SAFETY",
       "n": 15
     },
     {
-      "theme": "WB_2670_JOBS",
-      "n": 15
+      "theme": "WB_135_TRANSPORT",
+      "n": 13
     },
     {
-      "theme": "WB_2769_JOBS_STRATEGIES",
-      "n": 15
+      "theme": "WB_1803_TRANSPORT_INFRASTRUCTURE",
+      "n": 13
     },
     {
-      "theme": "WB_2837_IMMIGRATION",
-      "n": 15
+      "theme": "TAX_ETHNICITY_CHINESE",
+      "n": 12
     },
     {
-      "theme": "WB_2836_MIGRATION_POLICIES_AND_JOBS",
-      "n": 15
+      "theme": "TAX_WORLDLANGUAGES_CHINESE",
+      "n": 12
     },
     {
-      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
-      "n": 15
+      "theme": "TAX_ETHNICITY_AMERICAN",
+      "n": 10
     },
     {
-      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
+      "theme": "USPEC_POLICY1",
       "n": 9
     },
     {
-      "theme": "WB_840_JUSTICE",
-      "n": 9
-    },
-    {
-      "theme": "WB_2495_DETENTION_PRISON_AND_CORRECTIONS_REFORM",
-      "n": 9
-    },
-    {
-      "theme": "WB_2470_PEACE_OPERATIONS_AND_CONFLICT_MANAGEMENT",
+      "theme": "LEADER",
       "n": 9
     },
     {
@@ -255,8 +282,16 @@
       "n": 9
     },
     {
-      "theme": "WB_1014_CRIMINAL_JUSTICE",
+      "theme": "TAX_FNCACT_GOVERNOR",
       "n": 9
+    },
+    {
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 8
+    },
+    {
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 8
     }
   ]
 }
