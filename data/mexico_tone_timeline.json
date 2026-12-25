@@ -1,14 +1,9 @@
 {
-  "generated_at": "2026-12-24T20:45:05.396378+00:00",
-  "rows_total_scanned_last_run": 1786,
-  "rows_mexico_last_run": 15,
-  "overall_avg_tone_4h": -1.16,
+  "generated_at": "2026-12-25T00:50:21.886833+00:00",
+  "rows_total_scanned_last_run": 613,
+  "rows_mexico_last_run": 5,
+  "overall_avg_tone_4h": -1.165,
   "timeline": [
-    {
-      "time": "2026-12-21T21:15",
-      "avg_tone": 0.21,
-      "n_articles": 7
-    },
     {
       "time": "2026-12-22T02:15",
       "avg_tone": -2.168,
@@ -168,129 +163,99 @@
       "time": "2026-12-24T20:15",
       "avg_tone": -2.35,
       "n_articles": 6
+    },
+    {
+      "time": "2026-12-25T00:15",
+      "avg_tone": -1.697,
+      "n_articles": 5
     }
   ],
   "top_sources": [
     {
-      "source": "santafenewmexican.com",
-      "n": 2,
-      "avg_tone": -1.744
-    },
-    {
-      "source": "riviera-maya-news.com",
-      "n": 2,
-      "avg_tone": -3.937
-    },
-    {
-      "source": "kob.com",
-      "n": 2,
-      "avg_tone": -2.192
-    },
-    {
-      "source": "flickeringmyth.com",
+      "source": "winnipegfreepress.com",
       "n": 1,
-      "avg_tone": -1.16
+      "avg_tone": -0.16
     },
     {
-      "source": "newsroomamerica.com",
+      "source": "dailygazette.com",
       "n": 1,
-      "avg_tone": -1.58
+      "avg_tone": -3.746
     },
     {
-      "source": "globalvoices.org",
+      "source": "pilotonline.com",
       "n": 1,
-      "avg_tone": -3.438
+      "avg_tone": -3.728
     },
     {
-      "source": "oakdaleleader.com",
+      "source": "tribune.com.pk",
       "n": 1,
-      "avg_tone": 0.513
+      "avg_tone": 2.899
     },
     {
-      "source": "maritimeprofessional.com",
+      "source": "latimes.com",
       "n": 1,
-      "avg_tone": -0.326
-    },
-    {
-      "source": "wyomingnews.com",
-      "n": 1,
-      "avg_tone": 1.2
-    },
-    {
-      "source": "wknofm.org",
-      "n": 1,
-      "avg_tone": -0.971
-    },
-    {
-      "source": "canplastics.com",
-      "n": 1,
-      "avg_tone": 4.508
-    },
-    {
-      "source": "fool.com",
-      "n": 1,
-      "avg_tone": 2.297
+      "avg_tone": -3.752
     }
   ],
   "top_themes": [
     {
-      "theme": "LEADER",
-      "n": 23
+      "theme": "TAX_FNCACT_JUDGE",
+      "n": 21
     },
     {
-      "theme": "TAX_FNCACT_GOVERNOR",
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 18
+    },
+    {
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 18
+    },
+    {
+      "theme": "IMMIGRATION",
       "n": 15
     },
     {
-      "theme": "LEGISLATION",
-      "n": 14
+      "theme": "WB_2670_JOBS",
+      "n": 15
     },
     {
-      "theme": "EPU_POLICY_LAW",
-      "n": 13
+      "theme": "WB_2769_JOBS_STRATEGIES",
+      "n": 15
     },
     {
-      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
-      "n": 12
+      "theme": "WB_2837_IMMIGRATION",
+      "n": 15
     },
     {
-      "theme": "ECON_STOCKMARKET",
-      "n": 12
+      "theme": "WB_2836_MIGRATION_POLICIES_AND_JOBS",
+      "n": 15
     },
     {
-      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
-      "n": 11
+      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
+      "n": 15
     },
     {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 11
-    },
-    {
-      "theme": "TAX_ECON_PRICE",
-      "n": 11
-    },
-    {
-      "theme": "CRISISLEX_C07_SAFETY",
-      "n": 10
-    },
-    {
-      "theme": "WB_135_TRANSPORT",
-      "n": 10
-    },
-    {
-      "theme": "ENV_OIL",
+      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
       "n": 9
     },
     {
-      "theme": "GENERAL_HEALTH",
+      "theme": "WB_840_JUSTICE",
       "n": 9
     },
     {
-      "theme": "EPU_ECONOMY_HISTORIC",
+      "theme": "WB_2495_DETENTION_PRISON_AND_CORRECTIONS_REFORM",
       "n": 9
     },
     {
-      "theme": "CRISISLEX_C03_WELLBEING_HEALTH",
+      "theme": "WB_2470_PEACE_OPERATIONS_AND_CONFLICT_MANAGEMENT",
+      "n": 9
+    },
+    {
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 9
+    },
+    {
+      "theme": "WB_1014_CRIMINAL_JUSTICE",
       "n": 9
     }
   ]
