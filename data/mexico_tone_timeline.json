@@ -1,14 +1,9 @@
 {
-  "generated_at": "2026-12-25T14:47:36.350715+00:00",
-  "rows_total_scanned_last_run": 1323,
-  "rows_mexico_last_run": 12,
-  "overall_avg_tone_4h": -0.809,
+  "generated_at": "2026-12-25T20:20:02.079381+00:00",
+  "rows_total_scanned_last_run": 1713,
+  "rows_mexico_last_run": 7,
+  "overall_avg_tone_4h": -0.09,
   "timeline": [
-    {
-      "time": "2026-12-22T16:30",
-      "avg_tone": -3.363,
-      "n_articles": 17
-    },
     {
       "time": "2026-12-22T21:30",
       "avg_tone": 1.86,
@@ -183,125 +178,100 @@
       "time": "2026-12-25T14:15",
       "avg_tone": -0.447,
       "n_articles": 6
+    },
+    {
+      "time": "2026-12-25T19:45",
+      "avg_tone": 2.543,
+      "n_articles": 6
+    },
+    {
+      "time": "2026-12-25T20:00",
+      "avg_tone": 0.0,
+      "n_articles": 1
     }
   ],
   "top_sources": [
     {
-      "source": "minnpost.com",
-      "n": 2,
-      "avg_tone": -2.669
+      "source": "demingheadlight.com",
+      "n": 4,
+      "avg_tone": 4.095
     },
     {
-      "source": "dailycamera.com",
+      "source": "cedarnews.net",
       "n": 1,
-      "avg_tone": 3.091
+      "avg_tone": 0.0
     },
     {
-      "source": "businesstoday.in",
+      "source": "business-standard.com",
       "n": 1,
-      "avg_tone": -8.24
-    },
-    {
-      "source": "foreignpolicy.com",
-      "n": 1,
-      "avg_tone": -1.818
-    },
-    {
-      "source": "newsroompanama.com",
-      "n": 1,
-      "avg_tone": -1.221
-    },
-    {
-      "source": "premiumtimesng.com",
-      "n": 1,
-      "avg_tone": 6.215
+      "avg_tone": -0.195
     },
     {
       "source": "newsroomamerica.com",
       "n": 1,
-      "avg_tone": -0.71
-    },
-    {
-      "source": "the-messenger.com",
-      "n": 1,
-      "avg_tone": 3.38
-    },
-    {
-      "source": "foxcarolina.com",
-      "n": 1,
-      "avg_tone": -3.037
-    },
-    {
-      "source": "hazard-herald.com",
-      "n": 1,
-      "avg_tone": 3.38
-    },
-    {
-      "source": "theguardian.com",
-      "n": 1,
-      "avg_tone": -2.975
+      "avg_tone": -0.928
     }
   ],
   "top_themes": [
     {
-      "theme": "TAX_FNCACT_COOK",
-      "n": 34
+      "theme": "EDUCATION",
+      "n": 10
     },
     {
-      "theme": "LEADER",
-      "n": 23
+      "theme": "SOC_POINTSOFINTEREST_SCHOOL",
+      "n": 9
     },
     {
-      "theme": "TAX_FNCACT_GOVERNOR",
-      "n": 21
-    },
-    {
-      "theme": "UNGP_CRIME_VIOLENCE",
-      "n": 16
-    },
-    {
-      "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 16
-    },
-    {
-      "theme": "ETH_INDIGINOUS",
-      "n": 15
-    },
-    {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 14
-    },
-    {
-      "theme": "WB_2433_CONFLICT_AND_VIOLENCE",
-      "n": 13
-    },
-    {
-      "theme": "TAX_WORLDLANGUAGES_LATIN",
-      "n": 13
+      "theme": "TAX_FNCACT_STUDENTS",
+      "n": 9
     },
     {
       "theme": "GEN_HOLIDAY",
-      "n": 13
+      "n": 9
     },
     {
-      "theme": "TAX_RELIGION_CHURCH",
-      "n": 13
+      "theme": "LEADER",
+      "n": 8
     },
     {
-      "theme": "AFFECT",
-      "n": 12
+      "theme": "TAX_FNCACT_PORTER",
+      "n": 8
     },
     {
-      "theme": "CRISISLEX_T03_DEAD",
-      "n": 12
+      "theme": "WB_470_EDUCATION",
+      "n": 7
     },
     {
-      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
-      "n": 12
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 7
     },
     {
-      "theme": "TAX_WORLDLANGUAGES_DARI",
-      "n": 12
+      "theme": "WB_678_DIGITAL_GOVERNMENT",
+      "n": 7
+    },
+    {
+      "theme": "WB_694_BROADCAST_AND_MEDIA",
+      "n": 7
+    },
+    {
+      "theme": "WB_133_INFORMATION_AND_COMMUNICATION_TECHNOLOGIES",
+      "n": 7
+    },
+    {
+      "theme": "TAX_FNCACT_GOVERNOR",
+      "n": 7
+    },
+    {
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 6
+    },
+    {
+      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
+      "n": 6
+    },
+    {
+      "theme": "CRISISLEX_C03_WELLBEING_HEALTH",
+      "n": 6
     }
   ]
 }
