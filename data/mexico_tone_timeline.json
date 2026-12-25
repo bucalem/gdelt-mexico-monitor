@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-25T07:14:24.884560+00:00",
-  "rows_total_scanned_last_run": 1871,
-  "rows_mexico_last_run": 10,
-  "overall_avg_tone_4h": -1.056,
+  "generated_at": "2026-12-25T14:47:36.350715+00:00",
+  "rows_total_scanned_last_run": 1323,
+  "rows_mexico_last_run": 12,
+  "overall_avg_tone_4h": -0.809,
   "timeline": [
-    {
-      "time": "2026-12-22T09:00",
-      "avg_tone": -0.48,
-      "n_articles": 5
-    },
-    {
-      "time": "2026-12-22T09:15",
-      "avg_tone": 0.793,
-      "n_articles": 6
-    },
     {
       "time": "2026-12-22T16:30",
       "avg_tone": -3.363,
@@ -183,115 +173,135 @@
       "time": "2026-12-25T07:15",
       "avg_tone": 2.142,
       "n_articles": 4
+    },
+    {
+      "time": "2026-12-25T14:00",
+      "avg_tone": -0.765,
+      "n_articles": 6
+    },
+    {
+      "time": "2026-12-25T14:15",
+      "avg_tone": -0.447,
+      "n_articles": 6
     }
   ],
   "top_sources": [
     {
-      "source": "ghanamma.com",
+      "source": "minnpost.com",
       "n": 2,
-      "avg_tone": 4.526
+      "avg_tone": -2.669
     },
     {
-      "source": "bignewsnetwork.com",
+      "source": "dailycamera.com",
       "n": 1,
-      "avg_tone": 2.496
+      "avg_tone": 3.091
     },
     {
-      "source": "wjct.org",
+      "source": "businesstoday.in",
       "n": 1,
-      "avg_tone": 1.255
+      "avg_tone": -8.24
     },
     {
-      "source": "lasvegassun.com",
+      "source": "foreignpolicy.com",
       "n": 1,
-      "avg_tone": 0.292
+      "avg_tone": -1.818
     },
     {
-      "source": "carnewschina.com",
+      "source": "newsroompanama.com",
       "n": 1,
-      "avg_tone": 0.569
+      "avg_tone": -1.221
     },
     {
-      "source": "northbaynipissing.com",
+      "source": "premiumtimesng.com",
       "n": 1,
-      "avg_tone": 2.273
+      "avg_tone": 6.215
     },
     {
       "source": "newsroomamerica.com",
       "n": 1,
-      "avg_tone": -0.633
+      "avg_tone": -0.71
     },
     {
-      "source": "indiatimes.com",
+      "source": "the-messenger.com",
       "n": 1,
-      "avg_tone": 3.725
+      "avg_tone": 3.38
     },
     {
-      "source": "nypost.com",
+      "source": "foxcarolina.com",
       "n": 1,
-      "avg_tone": -2.541
+      "avg_tone": -3.037
+    },
+    {
+      "source": "hazard-herald.com",
+      "n": 1,
+      "avg_tone": 3.38
+    },
+    {
+      "source": "theguardian.com",
+      "n": 1,
+      "avg_tone": -2.975
     }
   ],
   "top_themes": [
     {
-      "theme": "TAX_FNCACT_CHILDREN",
-      "n": 36
-    },
-    {
-      "theme": "TAX_ETHNICITY_SPANISH",
-      "n": 17
-    },
-    {
-      "theme": "TAX_WORLDLANGUAGES_SPANISH",
-      "n": 17
-    },
-    {
-      "theme": "CRISISLEX_C07_SAFETY",
-      "n": 15
-    },
-    {
-      "theme": "WB_135_TRANSPORT",
-      "n": 13
-    },
-    {
-      "theme": "WB_1803_TRANSPORT_INFRASTRUCTURE",
-      "n": 13
-    },
-    {
-      "theme": "TAX_ETHNICITY_CHINESE",
-      "n": 12
-    },
-    {
-      "theme": "TAX_WORLDLANGUAGES_CHINESE",
-      "n": 12
-    },
-    {
-      "theme": "TAX_ETHNICITY_AMERICAN",
-      "n": 10
-    },
-    {
-      "theme": "USPEC_POLICY1",
-      "n": 9
+      "theme": "TAX_FNCACT_COOK",
+      "n": 34
     },
     {
       "theme": "LEADER",
-      "n": 9
-    },
-    {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 9
+      "n": 23
     },
     {
       "theme": "TAX_FNCACT_GOVERNOR",
-      "n": 9
+      "n": 21
     },
     {
-      "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 8
+      "theme": "UNGP_CRIME_VIOLENCE",
+      "n": 16
     },
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 8
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 16
+    },
+    {
+      "theme": "ETH_INDIGINOUS",
+      "n": 15
+    },
+    {
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 14
+    },
+    {
+      "theme": "WB_2433_CONFLICT_AND_VIOLENCE",
+      "n": 13
+    },
+    {
+      "theme": "TAX_WORLDLANGUAGES_LATIN",
+      "n": 13
+    },
+    {
+      "theme": "GEN_HOLIDAY",
+      "n": 13
+    },
+    {
+      "theme": "TAX_RELIGION_CHURCH",
+      "n": 13
+    },
+    {
+      "theme": "AFFECT",
+      "n": 12
+    },
+    {
+      "theme": "CRISISLEX_T03_DEAD",
+      "n": 12
+    },
+    {
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 12
+    },
+    {
+      "theme": "TAX_WORLDLANGUAGES_DARI",
+      "n": 12
     }
   ]
 }
