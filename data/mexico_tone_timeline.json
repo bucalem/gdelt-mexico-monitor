@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-25T20:20:02.079381+00:00",
-  "rows_total_scanned_last_run": 1713,
-  "rows_mexico_last_run": 7,
-  "overall_avg_tone_4h": -0.09,
+  "generated_at": "2026-12-26T00:21:01.995030+00:00",
+  "rows_total_scanned_last_run": 1260,
+  "rows_mexico_last_run": 9,
+  "overall_avg_tone_4h": -0.158,
   "timeline": [
-    {
-      "time": "2026-12-22T21:30",
-      "avg_tone": 1.86,
-      "n_articles": 31
-    },
-    {
-      "time": "2026-12-22T21:45",
-      "avg_tone": 1.288,
-      "n_articles": 46
-    },
-    {
-      "time": "2026-12-22T22:00",
-      "avg_tone": 0.78,
-      "n_articles": 39
-    },
-    {
-      "time": "2026-12-22T22:15",
-      "avg_tone": 0.68,
-      "n_articles": 35
-    },
     {
       "time": "2026-12-23T01:45",
       "avg_tone": -1.557,
@@ -188,89 +168,124 @@
       "time": "2026-12-25T20:00",
       "avg_tone": 0.0,
       "n_articles": 1
+    },
+    {
+      "time": "2026-12-25T23:45",
+      "avg_tone": -4.171,
+      "n_articles": 2
+    },
+    {
+      "time": "2026-12-26T00:00",
+      "avg_tone": 0.746,
+      "n_articles": 4
+    },
+    {
+      "time": "2026-12-26T00:15",
+      "avg_tone": -2.391,
+      "n_articles": 3
     }
   ],
   "top_sources": [
     {
-      "source": "demingheadlight.com",
-      "n": 4,
-      "avg_tone": 4.095
+      "source": "riotimesonline.com",
+      "n": 2,
+      "avg_tone": 0.561
     },
     {
-      "source": "cedarnews.net",
+      "source": "whec.com",
       "n": 1,
-      "avg_tone": 0.0
+      "avg_tone": -3.628
     },
     {
-      "source": "business-standard.com",
+      "source": "haitisun.com",
       "n": 1,
-      "avg_tone": -0.195
+      "avg_tone": -5.521
     },
     {
-      "source": "newsroomamerica.com",
+      "source": "apollo-magazine.com",
       "n": 1,
-      "avg_tone": -0.928
+      "avg_tone": 1.976
+    },
+    {
+      "source": "torontosun.com",
+      "n": 1,
+      "avg_tone": 0.202
+    },
+    {
+      "source": "lite987.com",
+      "n": 1,
+      "avg_tone": 1.66
+    },
+    {
+      "source": "womansworld.com",
+      "n": 1,
+      "avg_tone": 7.031
+    },
+    {
+      "source": "townhall.com",
+      "n": 1,
+      "avg_tone": -15.374
     }
   ],
   "top_themes": [
     {
-      "theme": "EDUCATION",
+      "theme": "TAX_DISEASE_FEVER",
+      "n": 21
+    },
+    {
+      "theme": "TAX_FNCACT_CHILD",
+      "n": 18
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 15
+    },
+    {
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 14
+    },
+    {
+      "theme": "LEGISLATION",
       "n": 10
     },
     {
-      "theme": "SOC_POINTSOFINTEREST_SCHOOL",
+      "theme": "CRISISLEX_CRISISLEXREC",
       "n": 9
     },
     {
-      "theme": "TAX_FNCACT_STUDENTS",
+      "theme": "EPU_POLICY_LAW",
       "n": 9
     },
     {
-      "theme": "GEN_HOLIDAY",
-      "n": 9
-    },
-    {
-      "theme": "LEADER",
+      "theme": "TAX_WORLDMAMMALS_HUMAN",
       "n": 8
     },
     {
-      "theme": "TAX_FNCACT_PORTER",
+      "theme": "SMUGGLING",
       "n": 8
     },
     {
-      "theme": "WB_470_EDUCATION",
+      "theme": "TAX_FNCACT_JUDGE",
       "n": 7
     },
     {
-      "theme": "MANMADE_DISASTER_IMPLIED",
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 7
+    },
+    {
+      "theme": "TAX_ECON_PRICE",
       "n": 7
     },
     {
       "theme": "WB_678_DIGITAL_GOVERNMENT",
-      "n": 7
-    },
-    {
-      "theme": "WB_694_BROADCAST_AND_MEDIA",
-      "n": 7
+      "n": 6
     },
     {
       "theme": "WB_133_INFORMATION_AND_COMMUNICATION_TECHNOLOGIES",
-      "n": 7
-    },
-    {
-      "theme": "TAX_FNCACT_GOVERNOR",
-      "n": 7
-    },
-    {
-      "theme": "EPU_ECONOMY_HISTORIC",
       "n": 6
     },
     {
-      "theme": "WB_621_HEALTH_NUTRITION_AND_POPULATION",
-      "n": 6
-    },
-    {
-      "theme": "CRISISLEX_C03_WELLBEING_HEALTH",
+      "theme": "WB_135_TRANSPORT",
       "n": 6
     }
   ]
