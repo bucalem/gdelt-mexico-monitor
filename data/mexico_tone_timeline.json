@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-26T00:21:01.995030+00:00",
-  "rows_total_scanned_last_run": 1260,
-  "rows_mexico_last_run": 9,
-  "overall_avg_tone_4h": -0.158,
+  "generated_at": "2026-12-26T06:21:46.577019+00:00",
+  "rows_total_scanned_last_run": 1705,
+  "rows_mexico_last_run": 11,
+  "overall_avg_tone_4h": -0.484,
   "timeline": [
-    {
-      "time": "2026-12-23T01:45",
-      "avg_tone": -1.557,
-      "n_articles": 29
-    },
-    {
-      "time": "2026-12-23T02:00",
-      "avg_tone": -1.407,
-      "n_articles": 25
-    },
-    {
-      "time": "2026-12-23T02:15",
-      "avg_tone": -1.403,
-      "n_articles": 17
-    },
-    {
-      "time": "2026-12-23T02:30",
-      "avg_tone": -1.381,
-      "n_articles": 22
-    },
     {
       "time": "2026-12-23T08:15",
       "avg_tone": -2.798,
@@ -183,110 +163,140 @@
       "time": "2026-12-26T00:15",
       "avg_tone": -2.391,
       "n_articles": 3
+    },
+    {
+      "time": "2026-12-26T05:45",
+      "avg_tone": -1.587,
+      "n_articles": 3
+    },
+    {
+      "time": "2026-12-26T06:00",
+      "avg_tone": -2.166,
+      "n_articles": 4
+    },
+    {
+      "time": "2026-12-26T06:15",
+      "avg_tone": -4.762,
+      "n_articles": 3
+    },
+    {
+      "time": "2026-12-26T06:30",
+      "avg_tone": -1.877,
+      "n_articles": 1
     }
   ],
   "top_sources": [
     {
-      "source": "riotimesonline.com",
+      "source": "cedarnews.net",
       "n": 2,
-      "avg_tone": 0.561
+      "avg_tone": 0.0
     },
     {
-      "source": "whec.com",
+      "source": "newsbusters.org",
       "n": 1,
-      "avg_tone": -3.628
+      "avg_tone": -1.877
     },
     {
-      "source": "haitisun.com",
+      "source": "wsau.com",
       "n": 1,
-      "avg_tone": -5.521
+      "avg_tone": -4.762
     },
     {
-      "source": "apollo-magazine.com",
+      "source": "wkzo.com",
       "n": 1,
-      "avg_tone": 1.976
+      "avg_tone": -4.762
     },
     {
-      "source": "torontosun.com",
+      "source": "whbl.com",
       "n": 1,
-      "avg_tone": 0.202
+      "avg_tone": -4.762
     },
     {
-      "source": "lite987.com",
+      "source": "aspenpublicradio.org",
       "n": 1,
-      "avg_tone": 1.66
+      "avg_tone": 1.28
     },
     {
-      "source": "womansworld.com",
+      "source": "nhgazette.com",
       "n": 1,
-      "avg_tone": 7.031
+      "avg_tone": -7.018
     },
     {
-      "source": "townhall.com",
+      "source": "411mania.com",
       "n": 1,
-      "avg_tone": -15.374
+      "avg_tone": -3.28
+    },
+    {
+      "source": "nzherald.co.nz",
+      "n": 1,
+      "avg_tone": 0.354
+    },
+    {
+      "source": "933thedrive.com",
+      "n": 1,
+      "avg_tone": -4.762
     }
   ],
   "top_themes": [
     {
-      "theme": "TAX_DISEASE_FEVER",
-      "n": 21
+      "theme": "EDUCATION",
+      "n": 28
     },
     {
-      "theme": "TAX_FNCACT_CHILD",
-      "n": 18
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 19
+    },
+    {
+      "theme": "CRISISLEX_C07_SAFETY",
+      "n": 19
     },
     {
       "theme": "GENERAL_GOVERNMENT",
-      "n": 15
+      "n": 17
     },
     {
-      "theme": "EPU_POLICY_GOVERNMENT",
+      "theme": "AFFECT",
       "n": 14
     },
     {
-      "theme": "LEGISLATION",
-      "n": 10
+      "theme": "KILL",
+      "n": 12
     },
     {
-      "theme": "CRISISLEX_CRISISLEXREC",
+      "theme": "CRISISLEX_T03_DEAD",
       "n": 9
     },
     {
-      "theme": "EPU_POLICY_LAW",
-      "n": 9
-    },
-    {
-      "theme": "TAX_WORLDMAMMALS_HUMAN",
+      "theme": "NATURAL_DISASTER_FLOODING",
       "n": 8
     },
     {
-      "theme": "SMUGGLING",
+      "theme": "CRISISLEX_C06_WATER_SANITATION",
       "n": 8
     },
     {
-      "theme": "TAX_FNCACT_JUDGE",
-      "n": 7
-    },
-    {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 7
-    },
-    {
-      "theme": "TAX_ECON_PRICE",
-      "n": 7
+      "theme": "NATURAL_DISASTER_LANDSLIDES",
+      "n": 8
     },
     {
       "theme": "WB_678_DIGITAL_GOVERNMENT",
-      "n": 6
+      "n": 7
+    },
+    {
+      "theme": "WB_694_BROADCAST_AND_MEDIA",
+      "n": 7
     },
     {
       "theme": "WB_133_INFORMATION_AND_COMMUNICATION_TECHNOLOGIES",
-      "n": 6
+      "n": 7
     },
     {
-      "theme": "WB_135_TRANSPORT",
-      "n": 6
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 7
+    },
+    {
+      "theme": "CRISISLEX_T01_CAUTION_ADVICE",
+      "n": 7
     }
   ]
 }
