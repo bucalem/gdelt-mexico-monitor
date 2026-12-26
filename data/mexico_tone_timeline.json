@@ -1,14 +1,9 @@
 {
-  "generated_at": "2026-12-26T06:21:46.577019+00:00",
-  "rows_total_scanned_last_run": 1705,
-  "rows_mexico_last_run": 11,
-  "overall_avg_tone_4h": -0.484,
+  "generated_at": "2026-12-26T13:32:00.858161+00:00",
+  "rows_total_scanned_last_run": 1667,
+  "rows_mexico_last_run": 8,
+  "overall_avg_tone_4h": -0.322,
   "timeline": [
-    {
-      "time": "2026-12-23T08:15",
-      "avg_tone": -2.798,
-      "n_articles": 12
-    },
     {
       "time": "2026-12-23T15:30",
       "avg_tone": -3.141,
@@ -183,120 +178,125 @@
       "time": "2026-12-26T06:30",
       "avg_tone": -1.877,
       "n_articles": 1
+    },
+    {
+      "time": "2026-12-26T12:45",
+      "avg_tone": 0.761,
+      "n_articles": 4
+    },
+    {
+      "time": "2026-12-26T13:00",
+      "avg_tone": 0.969,
+      "n_articles": 1
+    },
+    {
+      "time": "2026-12-26T13:15",
+      "avg_tone": -0.2,
+      "n_articles": 3
     }
   ],
   "top_sources": [
     {
-      "source": "cedarnews.net",
-      "n": 2,
-      "avg_tone": 0.0
+      "source": "thehindu.com",
+      "n": 1,
+      "avg_tone": 2.182
     },
     {
-      "source": "newsbusters.org",
+      "source": "wesm913.org",
       "n": 1,
-      "avg_tone": -1.877
+      "avg_tone": -3.751
     },
     {
-      "source": "wsau.com",
+      "source": "thelocal.ch",
       "n": 1,
-      "avg_tone": -4.762
+      "avg_tone": 0.969
     },
     {
-      "source": "wkzo.com",
+      "source": "thelocal.at",
       "n": 1,
-      "avg_tone": -4.762
+      "avg_tone": 0.969
     },
     {
-      "source": "whbl.com",
+      "source": "missionlocal.org",
       "n": 1,
-      "avg_tone": -4.762
+      "avg_tone": 1.404
     },
     {
-      "source": "aspenpublicradio.org",
+      "source": "kcur.org",
       "n": 1,
-      "avg_tone": 1.28
+      "avg_tone": 2.54
     },
     {
-      "source": "nhgazette.com",
+      "source": "lavozcolorado.com",
       "n": 1,
-      "avg_tone": -7.018
+      "avg_tone": -0.836
     },
     {
-      "source": "411mania.com",
+      "source": "tribuneindia.com",
       "n": 1,
-      "avg_tone": -3.28
-    },
-    {
-      "source": "nzherald.co.nz",
-      "n": 1,
-      "avg_tone": 0.354
-    },
-    {
-      "source": "933thedrive.com",
-      "n": 1,
-      "avg_tone": -4.762
+      "avg_tone": -0.066
     }
   ],
   "top_themes": [
     {
-      "theme": "EDUCATION",
-      "n": 28
+      "theme": "EPU_CATS_MIGRATION_FEAR_MIGRATION",
+      "n": 24
     },
     {
-      "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 19
-    },
-    {
-      "theme": "CRISISLEX_C07_SAFETY",
-      "n": 19
-    },
-    {
-      "theme": "GENERAL_GOVERNMENT",
+      "theme": "IMMIGRATION",
       "n": 17
     },
     {
-      "theme": "AFFECT",
-      "n": 14
+      "theme": "WB_2670_JOBS",
+      "n": 17
     },
     {
-      "theme": "KILL",
-      "n": 12
+      "theme": "WB_2769_JOBS_STRATEGIES",
+      "n": 17
     },
     {
-      "theme": "CRISISLEX_T03_DEAD",
-      "n": 9
+      "theme": "WB_2837_IMMIGRATION",
+      "n": 17
     },
     {
-      "theme": "NATURAL_DISASTER_FLOODING",
-      "n": 8
-    },
-    {
-      "theme": "CRISISLEX_C06_WATER_SANITATION",
-      "n": 8
-    },
-    {
-      "theme": "NATURAL_DISASTER_LANDSLIDES",
-      "n": 8
-    },
-    {
-      "theme": "WB_678_DIGITAL_GOVERNMENT",
-      "n": 7
-    },
-    {
-      "theme": "WB_694_BROADCAST_AND_MEDIA",
-      "n": 7
-    },
-    {
-      "theme": "WB_133_INFORMATION_AND_COMMUNICATION_TECHNOLOGIES",
-      "n": 7
+      "theme": "WB_2836_MIGRATION_POLICIES_AND_JOBS",
+      "n": 17
     },
     {
       "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 7
+      "n": 16
     },
     {
-      "theme": "CRISISLEX_T01_CAUTION_ADVICE",
-      "n": 7
+      "theme": "TAX_WORLDLANGUAGES_KANSAS",
+      "n": 16
+    },
+    {
+      "theme": "BORDER",
+      "n": 13
+    },
+    {
+      "theme": "CRISISLEX_C07_SAFETY",
+      "n": 10
+    },
+    {
+      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
+      "n": 9
+    },
+    {
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 9
+    },
+    {
+      "theme": "TAX_FOODSTAPLES_CORN",
+      "n": 9
+    },
+    {
+      "theme": "WB_1358_GENERIC_DRUGS",
+      "n": 8
+    },
+    {
+      "theme": "NATURAL_DISASTER_ICE",
+      "n": 8
     }
   ]
 }
