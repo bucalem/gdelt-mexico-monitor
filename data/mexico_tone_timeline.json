@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-26T22:12:31.092123+00:00",
-  "rows_total_scanned_last_run": 1258,
-  "rows_mexico_last_run": 10,
-  "overall_avg_tone_4h": -1.367,
+  "generated_at": "2026-12-27T01:29:18.913691+00:00",
+  "rows_total_scanned_last_run": 1161,
+  "rows_mexico_last_run": 11,
+  "overall_avg_tone_4h": -1.171,
   "timeline": [
-    {
-      "time": "2026-12-24T01:00",
-      "avg_tone": -2.295,
-      "n_articles": 17
-    },
-    {
-      "time": "2026-12-24T01:15",
-      "avg_tone": -1.051,
-      "n_articles": 13
-    },
     {
       "time": "2026-12-24T07:15",
       "avg_tone": -6.01,
@@ -183,110 +173,105 @@
       "time": "2026-12-26T21:45",
       "avg_tone": -1.449,
       "n_articles": 9
+    },
+    {
+      "time": "2026-12-27T00:45",
+      "avg_tone": 0.254,
+      "n_articles": 9
+    },
+    {
+      "time": "2026-12-27T01:00",
+      "avg_tone": -3.896,
+      "n_articles": 1
+    },
+    {
+      "time": "2026-12-27T01:15",
+      "avg_tone": -1.083,
+      "n_articles": 1
     }
   ],
   "top_sources": [
     {
       "source": "riotimesonline.com",
-      "n": 3,
-      "avg_tone": -1.352
+      "n": 8,
+      "avg_tone": 0.122
     },
     {
-      "source": "sbs.com.au",
+      "source": "foreignpolicyjournal.com",
       "n": 1,
-      "avg_tone": 4.806
+      "avg_tone": -1.083
     },
     {
-      "source": "fox56.com",
+      "source": "kgns.tv",
       "n": 1,
-      "avg_tone": -12.718
+      "avg_tone": -3.896
     },
     {
-      "source": "tdtnews.com",
+      "source": "theworldfolio.com",
       "n": 1,
-      "avg_tone": 8.696
-    },
-    {
-      "source": "wgme.com",
-      "n": 1,
-      "avg_tone": -12.718
-    },
-    {
-      "source": "abc.net.au",
-      "n": 1,
-      "avg_tone": 2.116
-    },
-    {
-      "source": "cornwallseawaynews.com",
-      "n": 1,
-      "avg_tone": 0.836
-    },
-    {
-      "source": "cinaradio.com",
-      "n": 1,
-      "avg_tone": -12.5
+      "avg_tone": 1.308
     }
   ],
   "top_themes": [
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 27
+      "theme": "TAX_ECON_PRICE",
+      "n": 26
     },
     {
-      "theme": "LEADER",
-      "n": 23
+      "theme": "GEN_HOLIDAY",
+      "n": 10
     },
     {
-      "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 22
+      "theme": "TAX_ETHNICITY_JAPANESE",
+      "n": 10
     },
     {
-      "theme": "MILITARY",
-      "n": 18
+      "theme": "TAX_WORLDLANGUAGES_JAPANESE",
+      "n": 10
     },
     {
-      "theme": "CRISISLEX_C07_SAFETY",
-      "n": 18
-    },
-    {
-      "theme": "TAX_FNCACT_OFFICIALS",
-      "n": 17
+      "theme": "WB_698_TRADE",
+      "n": 9
     },
     {
       "theme": "GENERAL_GOVERNMENT",
-      "n": 15
+      "n": 9
     },
     {
-      "theme": "SECURITY_SERVICES",
-      "n": 15
+      "theme": "TAX_FNCACT_GUIDE",
+      "n": 9
     },
     {
-      "theme": "TAX_FNCACT_POLICE",
-      "n": 15
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 14
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 8
     },
     {
       "theme": "TAX_WORLDLANGUAGES_LATIN",
-      "n": 14
+      "n": 8
     },
     {
-      "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 13
+      "theme": "TAX_ETHNICITY_AMERICAN",
+      "n": 8
     },
     {
-      "theme": "KILL",
-      "n": 13
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 8
     },
     {
-      "theme": "USPEC_POLICY1",
-      "n": 12
+      "theme": "TAX_WORLDLANGUAGES_GITANO",
+      "n": 8
     },
     {
-      "theme": "TAX_ECON_PRICE",
-      "n": 12
+      "theme": "SANCTIONS",
+      "n": 7
+    },
+    {
+      "theme": "LEADER",
+      "n": 6
+    },
+    {
+      "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
+      "n": 6
     }
   ]
 }
