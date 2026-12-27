@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-27T01:29:18.913691+00:00",
-  "rows_total_scanned_last_run": 1161,
-  "rows_mexico_last_run": 11,
-  "overall_avg_tone_4h": -1.171,
+  "generated_at": "2026-12-27T07:38:41.730260+00:00",
+  "rows_total_scanned_last_run": 1838,
+  "rows_mexico_last_run": 12,
+  "overall_avg_tone_4h": -0.919,
   "timeline": [
-    {
-      "time": "2026-12-24T07:15",
-      "avg_tone": -6.01,
-      "n_articles": 7
-    },
-    {
-      "time": "2026-12-24T07:30",
-      "avg_tone": -1.12,
-      "n_articles": 19
-    },
     {
       "time": "2026-12-24T07:45",
       "avg_tone": -1.209,
@@ -188,90 +178,130 @@
       "time": "2026-12-27T01:15",
       "avg_tone": -1.083,
       "n_articles": 1
+    },
+    {
+      "time": "2026-12-27T07:00",
+      "avg_tone": 0.797,
+      "n_articles": 2
+    },
+    {
+      "time": "2026-12-27T07:15",
+      "avg_tone": -0.123,
+      "n_articles": 2
+    },
+    {
+      "time": "2026-12-27T07:30",
+      "avg_tone": -1.668,
+      "n_articles": 6
+    },
+    {
+      "time": "2026-12-27T07:45",
+      "avg_tone": -2.867,
+      "n_articles": 2
     }
   ],
   "top_sources": [
     {
       "source": "riotimesonline.com",
-      "n": 8,
-      "avg_tone": 0.122
+      "n": 5,
+      "avg_tone": -2.51
     },
     {
-      "source": "foreignpolicyjournal.com",
+      "source": "freetalklive.com",
       "n": 1,
-      "avg_tone": -1.083
+      "avg_tone": -4.044
     },
     {
-      "source": "kgns.tv",
+      "source": "euronews.com",
       "n": 1,
-      "avg_tone": -3.896
+      "avg_tone": -1.689
     },
     {
-      "source": "theworldfolio.com",
+      "source": "nashvilleherald.com",
       "n": 1,
-      "avg_tone": 1.308
+      "avg_tone": 2.544
+    },
+    {
+      "source": "newsweek.com",
+      "n": 1,
+      "avg_tone": -1.182
+    },
+    {
+      "source": "iheart.com",
+      "n": 1,
+      "avg_tone": 0.935
+    },
+    {
+      "source": "ibtimes.com.au",
+      "n": 1,
+      "avg_tone": 0.32
+    },
+    {
+      "source": "georgeherald.com",
+      "n": 1,
+      "avg_tone": 1.275
     }
   ],
   "top_themes": [
     {
-      "theme": "TAX_ECON_PRICE",
-      "n": 26
-    },
-    {
-      "theme": "GEN_HOLIDAY",
-      "n": 10
-    },
-    {
-      "theme": "TAX_ETHNICITY_JAPANESE",
-      "n": 10
-    },
-    {
-      "theme": "TAX_WORLDLANGUAGES_JAPANESE",
-      "n": 10
-    },
-    {
-      "theme": "WB_698_TRADE",
-      "n": 9
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 29
     },
     {
       "theme": "GENERAL_GOVERNMENT",
-      "n": 9
+      "n": 26
     },
     {
-      "theme": "TAX_FNCACT_GUIDE",
-      "n": 9
+      "theme": "USPEC_POLICY1",
+      "n": 22
     },
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 8
+      "theme": "WB_1104_MACROECONOMIC_VULNERABILITY_AND_DEBT",
+      "n": 21
     },
     {
-      "theme": "TAX_WORLDLANGUAGES_LATIN",
-      "n": 8
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 19
     },
     {
-      "theme": "TAX_ETHNICITY_AMERICAN",
-      "n": 8
+      "theme": "ECON_DEBT",
+      "n": 19
     },
     {
-      "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 8
-    },
-    {
-      "theme": "TAX_WORLDLANGUAGES_GITANO",
-      "n": 8
-    },
-    {
-      "theme": "SANCTIONS",
-      "n": 7
+      "theme": "WB_450_DEBT",
+      "n": 19
     },
     {
       "theme": "LEADER",
-      "n": 6
+      "n": 17
     },
     {
-      "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
-      "n": 6
+      "theme": "ECON_TAXATION",
+      "n": 15
+    },
+    {
+      "theme": "EPU_POLICY_TAX",
+      "n": 15
+    },
+    {
+      "theme": "EPU_CATS_TAXES",
+      "n": 15
+    },
+    {
+      "theme": "EPU_POLICY_CONGRESS",
+      "n": 15
+    },
+    {
+      "theme": "TAX_FNCACT_OFFICIAL",
+      "n": 14
+    },
+    {
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 13
+    },
+    {
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 12
     }
   ]
 }
