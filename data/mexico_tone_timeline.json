@@ -1,24 +1,9 @@
 {
-  "generated_at": "2026-12-27T07:38:41.730260+00:00",
-  "rows_total_scanned_last_run": 1838,
-  "rows_mexico_last_run": 12,
-  "overall_avg_tone_4h": -0.919,
+  "generated_at": "2026-12-27T14:47:29.688118+00:00",
+  "rows_total_scanned_last_run": 1624,
+  "rows_mexico_last_run": 8,
+  "overall_avg_tone_4h": -0.846,
   "timeline": [
-    {
-      "time": "2026-12-24T07:45",
-      "avg_tone": -1.209,
-      "n_articles": 4
-    },
-    {
-      "time": "2026-12-24T14:30",
-      "avg_tone": 1.099,
-      "n_articles": 7
-    },
-    {
-      "time": "2026-12-24T14:45",
-      "avg_tone": -1.135,
-      "n_articles": 10
-    },
     {
       "time": "2026-12-24T15:00",
       "avg_tone": 0.898,
@@ -198,110 +183,125 @@
       "time": "2026-12-27T07:45",
       "avg_tone": -2.867,
       "n_articles": 2
+    },
+    {
+      "time": "2026-12-27T14:00",
+      "avg_tone": 2.873,
+      "n_articles": 1
+    },
+    {
+      "time": "2026-12-27T14:30",
+      "avg_tone": 0.86,
+      "n_articles": 2
+    },
+    {
+      "time": "2026-12-27T14:45",
+      "avg_tone": 0.718,
+      "n_articles": 5
     }
   ],
   "top_sources": [
     {
-      "source": "riotimesonline.com",
-      "n": 5,
-      "avg_tone": -2.51
+      "source": "mexicoledger.com",
+      "n": 1,
+      "avg_tone": 0.0
     },
     {
-      "source": "freetalklive.com",
+      "source": "lufkindailynews.com",
       "n": 1,
-      "avg_tone": -4.044
+      "avg_tone": 3.875
     },
     {
-      "source": "euronews.com",
+      "source": "organiser.org",
       "n": 1,
-      "avg_tone": -1.689
+      "avg_tone": 3.781
     },
     {
-      "source": "nashvilleherald.com",
+      "source": "thestar.com.my",
       "n": 1,
-      "avg_tone": 2.544
+      "avg_tone": -6.764
     },
     {
-      "source": "newsweek.com",
+      "source": "ctmirror.org",
       "n": 1,
-      "avg_tone": -1.182
+      "avg_tone": 2.698
     },
     {
-      "source": "iheart.com",
+      "source": "mauimagazine.net",
       "n": 1,
-      "avg_tone": 0.935
+      "avg_tone": 3.861
     },
     {
-      "source": "ibtimes.com.au",
+      "source": "magnoliareporter.com",
       "n": 1,
-      "avg_tone": 0.32
+      "avg_tone": -2.14
     },
     {
-      "source": "georgeherald.com",
+      "source": "irishmirror.ie",
       "n": 1,
-      "avg_tone": 1.275
+      "avg_tone": 2.873
     }
   ],
   "top_themes": [
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 29
+      "theme": "WB_698_TRADE",
+      "n": 94
+    },
+    {
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 35
+    },
+    {
+      "theme": "TAX_ETHNICITY_INDIAN",
+      "n": 31
+    },
+    {
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 19
     },
     {
       "theme": "GENERAL_GOVERNMENT",
-      "n": 26
-    },
-    {
-      "theme": "USPEC_POLICY1",
-      "n": 22
-    },
-    {
-      "theme": "WB_1104_MACROECONOMIC_VULNERABILITY_AND_DEBT",
-      "n": 21
-    },
-    {
-      "theme": "TAX_FNCACT_PRESIDENT",
       "n": 19
-    },
-    {
-      "theme": "ECON_DEBT",
-      "n": 19
-    },
-    {
-      "theme": "WB_450_DEBT",
-      "n": 19
-    },
-    {
-      "theme": "LEADER",
-      "n": 17
-    },
-    {
-      "theme": "ECON_TAXATION",
-      "n": 15
-    },
-    {
-      "theme": "EPU_POLICY_TAX",
-      "n": 15
-    },
-    {
-      "theme": "EPU_CATS_TAXES",
-      "n": 15
-    },
-    {
-      "theme": "EPU_POLICY_CONGRESS",
-      "n": 15
-    },
-    {
-      "theme": "TAX_FNCACT_OFFICIAL",
-      "n": 14
     },
     {
       "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 13
+      "n": 19
     },
     {
-      "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 12
+      "theme": "EPU_ECONOMY",
+      "n": 18
+    },
+    {
+      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
+      "n": 17
+    },
+    {
+      "theme": "WB_840_JUSTICE",
+      "n": 16
+    },
+    {
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 16
+    },
+    {
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 15
+    },
+    {
+      "theme": "WB_818_INDUSTRY_POLICY_AND_REAL_SECTORS",
+      "n": 15
+    },
+    {
+      "theme": "WB_1281_MANUFACTURING",
+      "n": 15
+    },
+    {
+      "theme": "WB_2470_PEACE_OPERATIONS_AND_CONFLICT_MANAGEMENT",
+      "n": 15
+    },
+    {
+      "theme": "MARITIME_PIRACY",
+      "n": 14
     }
   ]
 }
