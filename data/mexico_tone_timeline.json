@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-27T14:47:29.688118+00:00",
-  "rows_total_scanned_last_run": 1624,
-  "rows_mexico_last_run": 8,
-  "overall_avg_tone_4h": -0.846,
+  "generated_at": "2026-12-27T19:19:38.765241+00:00",
+  "rows_total_scanned_last_run": 1914,
+  "rows_mexico_last_run": 23,
+  "overall_avg_tone_4h": -0.875,
   "timeline": [
-    {
-      "time": "2026-12-24T15:00",
-      "avg_tone": 0.898,
-      "n_articles": 12
-    },
-    {
-      "time": "2026-12-24T15:15",
-      "avg_tone": -1.919,
-      "n_articles": 6
-    },
     {
       "time": "2026-12-24T20:00",
       "avg_tone": -0.067,
@@ -198,110 +188,160 @@
       "time": "2026-12-27T14:45",
       "avg_tone": 0.718,
       "n_articles": 5
+    },
+    {
+      "time": "2026-12-27T18:45",
+      "avg_tone": -2.585,
+      "n_articles": 6
+    },
+    {
+      "time": "2026-12-27T19:00",
+      "avg_tone": -0.267,
+      "n_articles": 9
+    },
+    {
+      "time": "2026-12-27T19:15",
+      "avg_tone": -0.619,
+      "n_articles": 8
     }
   ],
   "top_sources": [
     {
-      "source": "mexicoledger.com",
+      "source": "prokerala.com",
+      "n": 2,
+      "avg_tone": 1.739
+    },
+    {
+      "source": "dominicantoday.com",
       "n": 1,
       "avg_tone": 0.0
     },
     {
-      "source": "lufkindailynews.com",
+      "source": "bignewsnetwork.com",
       "n": 1,
-      "avg_tone": 3.875
+      "avg_tone": 0.0
     },
     {
-      "source": "organiser.org",
+      "source": "haitisun.com",
       "n": 1,
-      "avg_tone": 3.781
+      "avg_tone": 0.0
     },
     {
-      "source": "thestar.com.my",
+      "source": "vladtv.com",
       "n": 1,
-      "avg_tone": -6.764
+      "avg_tone": -3.488
     },
     {
-      "source": "ctmirror.org",
+      "source": "southtahoenow.com",
       "n": 1,
-      "avg_tone": 2.698
+      "avg_tone": 3.289
     },
     {
-      "source": "mauimagazine.net",
+      "source": "thegazette.com",
       "n": 1,
-      "avg_tone": 3.861
+      "avg_tone": -2.479
     },
     {
-      "source": "magnoliareporter.com",
+      "source": "deadline.com",
       "n": 1,
-      "avg_tone": -2.14
+      "avg_tone": 0.211
     },
     {
-      "source": "irishmirror.ie",
+      "source": "newsday.com",
       "n": 1,
-      "avg_tone": 2.873
+      "avg_tone": -2.486
+    },
+    {
+      "source": "usmagazine.com",
+      "n": 1,
+      "avg_tone": 1.835
+    },
+    {
+      "source": "mendocinobeacon.com",
+      "n": 1,
+      "avg_tone": -4.935
+    },
+    {
+      "source": "k945.com",
+      "n": 1,
+      "avg_tone": 1.883
+    },
+    {
+      "source": "caribbeanherald.com",
+      "n": 1,
+      "avg_tone": 0.0
+    },
+    {
+      "source": "mexicostar.com",
+      "n": 1,
+      "avg_tone": 0.0
+    },
+    {
+      "source": "jpost.com",
+      "n": 1,
+      "avg_tone": -1.984
     }
   ],
   "top_themes": [
     {
-      "theme": "WB_698_TRADE",
-      "n": 94
-    },
-    {
       "theme": "UNGP_FORESTS_RIVERS_OCEANS",
-      "n": 35
+      "n": 48
     },
     {
-      "theme": "TAX_ETHNICITY_INDIAN",
-      "n": 31
+      "theme": "CRISISLEX_C07_SAFETY",
+      "n": 36
     },
     {
-      "theme": "EPU_ECONOMY_HISTORIC",
-      "n": 19
+      "theme": "WB_698_TRADE",
+      "n": 30
     },
     {
       "theme": "GENERAL_GOVERNMENT",
-      "n": 19
-    },
-    {
-      "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 19
-    },
-    {
-      "theme": "EPU_ECONOMY",
-      "n": 18
-    },
-    {
-      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
-      "n": 17
-    },
-    {
-      "theme": "WB_840_JUSTICE",
-      "n": 16
+      "n": 28
     },
     {
       "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 16
+      "n": 28
+    },
+    {
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 25
+    },
+    {
+      "theme": "GENERAL_HEALTH",
+      "n": 24
+    },
+    {
+      "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
+      "n": 23
+    },
+    {
+      "theme": "LEGISLATION",
+      "n": 22
+    },
+    {
+      "theme": "EPU_POLICY_LAW",
+      "n": 22
+    },
+    {
+      "theme": "MEDICAL",
+      "n": 20
+    },
+    {
+      "theme": "EDUCATION",
+      "n": 20
     },
     {
       "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 15
+      "n": 20
     },
     {
-      "theme": "WB_818_INDUSTRY_POLICY_AND_REAL_SECTORS",
-      "n": 15
+      "theme": "WB_695_POVERTY",
+      "n": 20
     },
     {
-      "theme": "WB_1281_MANUFACTURING",
-      "n": 15
-    },
-    {
-      "theme": "WB_2470_PEACE_OPERATIONS_AND_CONFLICT_MANAGEMENT",
-      "n": 15
-    },
-    {
-      "theme": "MARITIME_PIRACY",
-      "n": 14
+      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
+      "n": 19
     }
   ]
 }
