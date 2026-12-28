@@ -1,14 +1,9 @@
 {
-  "generated_at": "2026-12-27T23:03:43.174578+00:00",
-  "rows_total_scanned_last_run": 1802,
-  "rows_mexico_last_run": 35,
-  "overall_avg_tone_4h": -1.069,
+  "generated_at": "2026-12-28T02:50:00.017771+00:00",
+  "rows_total_scanned_last_run": 1783,
+  "rows_mexico_last_run": 41,
+  "overall_avg_tone_4h": -1.738,
   "timeline": [
-    {
-      "time": "2026-12-25T00:15",
-      "avg_tone": -1.697,
-      "n_articles": 5
-    },
     {
       "time": "2026-12-25T06:30",
       "avg_tone": -2.541,
@@ -213,53 +208,68 @@
       "time": "2026-12-27T23:00",
       "avg_tone": -1.894,
       "n_articles": 9
+    },
+    {
+      "time": "2026-12-28T02:15",
+      "avg_tone": -3.654,
+      "n_articles": 10
+    },
+    {
+      "time": "2026-12-28T02:30",
+      "avg_tone": -2.107,
+      "n_articles": 9
+    },
+    {
+      "time": "2026-12-28T02:45",
+      "avg_tone": -2.638,
+      "n_articles": 8
+    },
+    {
+      "time": "2026-12-28T03:00",
+      "avg_tone": -2.953,
+      "n_articles": 14
     }
   ],
   "top_sources": [
     {
-      "source": "thejournal.ie",
-      "n": 4,
-      "avg_tone": -3.67
+      "source": "kvia.com",
+      "n": 2,
+      "avg_tone": -4.152
     },
     {
-      "source": "gringogazette.com",
-      "n": 3,
-      "avg_tone": 0.635
+      "source": "keyt.com",
+      "n": 2,
+      "avg_tone": -4.152
     },
     {
-      "source": "kimt.com",
+      "source": "ktvz.com",
+      "n": 2,
+      "avg_tone": -4.152
+    },
+    {
+      "source": "kesq.com",
+      "n": 2,
+      "avg_tone": -4.152
+    },
+    {
+      "source": "cbsnews.com",
+      "n": 2,
+      "avg_tone": 0.978
+    },
+    {
+      "source": "caribbeanherald.com",
+      "n": 2,
+      "avg_tone": -7.987
+    },
+    {
+      "source": "krdo.com",
+      "n": 2,
+      "avg_tone": -4.152
+    },
+    {
+      "source": "panow.com",
       "n": 1,
-      "avg_tone": -2.269
-    },
-    {
-      "source": "bundesliga.com",
-      "n": 1,
-      "avg_tone": 1.427
-    },
-    {
-      "source": "hot96.com",
-      "n": 1,
-      "avg_tone": -3.383
-    },
-    {
-      "source": "theage.com.au",
-      "n": 1,
-      "avg_tone": -1.21
-    },
-    {
-      "source": "kfgo.com",
-      "n": 1,
-      "avg_tone": -3.383
-    },
-    {
-      "source": "pilotonline.com",
-      "n": 1,
-      "avg_tone": -2.708
-    },
-    {
-      "source": "newcanaanite.com",
-      "n": 1,
-      "avg_tone": 1.818
+      "avg_tone": -1.174
     },
     {
       "source": "ghanamma.com",
@@ -267,91 +277,96 @@
       "avg_tone": -5.369
     },
     {
-      "source": "komu.com",
+      "source": "greensburgdailynews.com",
       "n": 1,
-      "avg_tone": -6.499
+      "avg_tone": -1.66
     },
     {
-      "source": "boxingnews24.com",
+      "source": "kob.com",
       "n": 1,
-      "avg_tone": -2.292
+      "avg_tone": 3.137
     },
     {
-      "source": "texarkanagazette.com",
+      "source": "finanznachrichten.de",
       "n": 1,
-      "avg_tone": -1.154
+      "avg_tone": 3.629
     },
     {
-      "source": "tpr.org",
+      "source": "magnoliareporter.com",
       "n": 1,
-      "avg_tone": -1.199
+      "avg_tone": -7.326
     },
     {
-      "source": "kelo.com",
+      "source": "bnnbloomberg.ca",
       "n": 1,
-      "avg_tone": -3.383
+      "avg_tone": 0.306
+    },
+    {
+      "source": "afghanistansun.com",
+      "n": 1,
+      "avg_tone": -7.972
     }
   ],
   "top_themes": [
     {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 47
-    },
-    {
-      "theme": "LEADER",
-      "n": 42
-    },
-    {
       "theme": "GENERAL_GOVERNMENT",
-      "n": 38
+      "n": 97
     },
     {
       "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 36
+      "n": 86
     },
     {
-      "theme": "EPU_ECONOMY_HISTORIC",
-      "n": 29
+      "theme": "LEADER",
+      "n": 85
     },
     {
       "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 29
+      "n": 78
     },
     {
-      "theme": "CRISISLEX_C07_SAFETY",
-      "n": 29
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 74
     },
     {
-      "theme": "WB_698_TRADE",
-      "n": 28
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 64
     },
     {
       "theme": "EPU_ECONOMY",
-      "n": 26
+      "n": 63
     },
     {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 25
-    },
-    {
-      "theme": "CRISISLEX_T02_INJURED",
-      "n": 25
-    },
-    {
-      "theme": "TAX_FNCACT_MINISTER",
-      "n": 25
-    },
-    {
-      "theme": "ARMEDCONFLICT",
-      "n": 25
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 51
     },
     {
       "theme": "EPU_CATS_NATIONAL_SECURITY",
-      "n": 25
+      "n": 44
     },
     {
-      "theme": "KILL",
-      "n": 25
+      "theme": "CRISISLEX_C07_SAFETY",
+      "n": 39
+    },
+    {
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 36
+    },
+    {
+      "theme": "UNREST_BELLIGERENT",
+      "n": 34
+    },
+    {
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 33
+    },
+    {
+      "theme": "ARMEDCONFLICT",
+      "n": 32
+    },
+    {
+      "theme": "SANCTIONS",
+      "n": 31
     }
   ]
 }
