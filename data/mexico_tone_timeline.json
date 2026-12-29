@@ -1,24 +1,9 @@
 {
-  "generated_at": "2026-12-28T21:08:35.847267+00:00",
-  "rows_total_scanned_last_run": 4277,
-  "rows_mexico_last_run": 120,
-  "overall_avg_tone_4h": -3.185,
+  "generated_at": "2026-12-29T03:40:14.622685+00:00",
+  "rows_total_scanned_last_run": 2443,
+  "rows_mexico_last_run": 56,
+  "overall_avg_tone_4h": -3.43,
   "timeline": [
-    {
-      "time": "2026-12-25T23:45",
-      "avg_tone": -4.171,
-      "n_articles": 2
-    },
-    {
-      "time": "2026-12-26T00:00",
-      "avg_tone": 0.746,
-      "n_articles": 4
-    },
-    {
-      "time": "2026-12-26T00:15",
-      "avg_tone": -2.391,
-      "n_articles": 3
-    },
     {
       "time": "2026-12-26T05:45",
       "avg_tone": -1.587,
@@ -228,145 +213,165 @@
       "time": "2026-12-28T21:15",
       "avg_tone": -2.958,
       "n_articles": 20
+    },
+    {
+      "time": "2026-12-29T03:00",
+      "avg_tone": -1.95,
+      "n_articles": 13
+    },
+    {
+      "time": "2026-12-29T03:15",
+      "avg_tone": -4.18,
+      "n_articles": 10
+    },
+    {
+      "time": "2026-12-29T03:30",
+      "avg_tone": -4.233,
+      "n_articles": 20
+    },
+    {
+      "time": "2026-12-29T03:45",
+      "avg_tone": -2.947,
+      "n_articles": 13
     }
   ],
   "top_sources": [
     {
+      "source": "europesun.com",
+      "n": 4,
+      "avg_tone": -5.109
+    },
+    {
+      "source": "trinidadtimes.com",
+      "n": 3,
+      "avg_tone": -4.915
+    },
+    {
+      "source": "mexicostar.com",
+      "n": 3,
+      "avg_tone": -3.899
+    },
+    {
+      "source": "webindia123.com",
+      "n": 3,
+      "avg_tone": -4.794
+    },
+    {
+      "source": "aol.com",
+      "n": 2,
+      "avg_tone": 3.277
+    },
+    {
+      "source": "ijpr.org",
+      "n": 2,
+      "avg_tone": -2.431
+    },
+    {
       "source": "ghanamma.com",
-      "n": 7,
-      "avg_tone": -3.544
-    },
-    {
-      "source": "wellandtribune.ca",
-      "n": 3,
-      "avg_tone": -3.707
-    },
-    {
-      "source": "hindustantimes.com",
-      "n": 3,
-      "avg_tone": -0.823
-    },
-    {
-      "source": "bostonherald.com",
-      "n": 3,
-      "avg_tone": -5.171
-    },
-    {
-      "source": "columbian.com",
-      "n": 3,
-      "avg_tone": -2.991
-    },
-    {
-      "source": "nbcdfw.com",
       "n": 2,
-      "avg_tone": -4.538
+      "avg_tone": -1.964
     },
     {
-      "source": "wcax.com",
+      "source": "kpic.com",
       "n": 2,
-      "avg_tone": -6.548
+      "avg_tone": -0.509
     },
     {
-      "source": "ktiv.com",
-      "n": 2,
-      "avg_tone": -6.354
-    },
-    {
-      "source": "nbcconnecticut.com",
-      "n": 2,
-      "avg_tone": -4.513
-    },
-    {
-      "source": "greekherald.com",
-      "n": 2,
-      "avg_tone": -6.085
-    },
-    {
-      "source": "jcpost.com",
-      "n": 2,
-      "avg_tone": -5.719
-    },
-    {
-      "source": "fox10phoenix.com",
-      "n": 2,
-      "avg_tone": -2.987
-    },
-    {
-      "source": "ckom.com",
-      "n": 2,
-      "avg_tone": -5.146
-    },
-    {
-      "source": "caribbeanherald.com",
-      "n": 2,
-      "avg_tone": -6.36
-    },
-    {
-      "source": "newsbusters.org",
+      "source": "siasat.com",
       "n": 1,
-      "avg_tone": -1.716
+      "avg_tone": -5.17
+    },
+    {
+      "source": "iranherald.com",
+      "n": 1,
+      "avg_tone": -4.493
+    },
+    {
+      "source": "staradvertiser.com",
+      "n": 1,
+      "avg_tone": -3.604
+    },
+    {
+      "source": "news4sanantonio.com",
+      "n": 1,
+      "avg_tone": -7.692
+    },
+    {
+      "source": "theepochtimes.com",
+      "n": 1,
+      "avg_tone": -5.816
+    },
+    {
+      "source": "dailyadvance.com",
+      "n": 1,
+      "avg_tone": -6.039
+    },
+    {
+      "source": "kmvt.com",
+      "n": 1,
+      "avg_tone": 1.412
     }
   ],
   "top_themes": [
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 553
-    },
-    {
       "theme": "LEADER",
-      "n": 545
+      "n": 148
     },
     {
       "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 538
+      "n": 145
     },
     {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 398
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 135
     },
     {
       "theme": "TAX_ETHNICITY_AMERICAN",
-      "n": 263
+      "n": 108
     },
     {
-      "theme": "IDEOLOGY",
-      "n": 257
-    },
-    {
-      "theme": "EPU_POLICY_LAW",
-      "n": 254
-    },
-    {
-      "theme": "GENERAL_GOVERNMENT",
-      "n": 251
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 98
     },
     {
       "theme": "LEGISLATION",
-      "n": 248
+      "n": 87
+    },
+    {
+      "theme": "EPU_POLICY_LAW",
+      "n": 87
     },
     {
       "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
-      "n": 218
+      "n": 80
     },
     {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 214
+      "theme": "CRISISLEX_C07_SAFETY",
+      "n": 79
+    },
+    {
+      "theme": "IDEOLOGY",
+      "n": 79
     },
     {
       "theme": "WB_845_LEGAL_AND_REGULATORY_FRAMEWORK",
-      "n": 200
+      "n": 76
     },
     {
       "theme": "WB_962_INTERNATIONAL_LAW",
-      "n": 200
+      "n": 76
     },
     {
-      "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 195
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 72
     },
     {
-      "theme": "WB_2470_PEACE_OPERATIONS_AND_CONFLICT_MANAGEMENT",
-      "n": 178
+      "theme": "SOVEREIGNTY",
+      "n": 72
+    },
+    {
+      "theme": "ARMEDCONFLICT",
+      "n": 69
     }
   ]
 }
