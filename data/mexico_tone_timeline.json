@@ -1,34 +1,9 @@
 {
-  "generated_at": "2026-12-30T07:16:13.364366+00:00",
-  "rows_total_scanned_last_run": 2491,
-  "rows_mexico_last_run": 59,
-  "overall_avg_tone_4h": -3.092,
+  "generated_at": "2026-12-30T15:22:57.608602+00:00",
+  "rows_total_scanned_last_run": 4657,
+  "rows_mexico_last_run": 68,
+  "overall_avg_tone_4h": -2.908,
   "timeline": [
-    {
-      "time": "2026-12-27T07:30",
-      "avg_tone": -1.668,
-      "n_articles": 6
-    },
-    {
-      "time": "2026-12-27T07:45",
-      "avg_tone": -2.867,
-      "n_articles": 2
-    },
-    {
-      "time": "2026-12-27T14:00",
-      "avg_tone": 2.873,
-      "n_articles": 1
-    },
-    {
-      "time": "2026-12-27T14:30",
-      "avg_tone": 0.86,
-      "n_articles": 2
-    },
-    {
-      "time": "2026-12-27T14:45",
-      "avg_tone": 0.718,
-      "n_articles": 5
-    },
     {
       "time": "2026-12-27T18:45",
       "avg_tone": -2.585,
@@ -223,145 +198,165 @@
       "time": "2026-12-30T07:15",
       "avg_tone": -3.967,
       "n_articles": 9
+    },
+    {
+      "time": "2026-12-30T14:45",
+      "avg_tone": -1.648,
+      "n_articles": 14
+    },
+    {
+      "time": "2026-12-30T15:00",
+      "avg_tone": -0.365,
+      "n_articles": 15
+    },
+    {
+      "time": "2026-12-30T15:15",
+      "avg_tone": -1.558,
+      "n_articles": 19
+    },
+    {
+      "time": "2026-12-30T15:30",
+      "avg_tone": -0.964,
+      "n_articles": 20
     }
   ],
   "top_sources": [
     {
+      "source": "riotimesonline.com",
+      "n": 6,
+      "avg_tone": -2.518
+    },
+    {
       "source": "iheart.com",
-      "n": 19,
-      "avg_tone": -6.985
+      "n": 4,
+      "avg_tone": 1.481
     },
     {
       "source": "ghanamma.com",
-      "n": 13,
-      "avg_tone": -3.225
+      "n": 3,
+      "avg_tone": -4.244
     },
     {
-      "source": "bdnews24.com",
+      "source": "kaieteurnewsonline.com",
+      "n": 3,
+      "avg_tone": -3.506
+    },
+    {
+      "source": "theglobeandmail.com",
       "n": 2,
-      "avg_tone": -5.666
+      "avg_tone": -3.274
     },
     {
-      "source": "islamicinvitationturkey.com",
+      "source": "nj.com",
       "n": 2,
-      "avg_tone": -8.875
+      "avg_tone": 1.072
     },
     {
-      "source": "zerohedge.com",
-      "n": 1,
-      "avg_tone": -2.825
+      "source": "foodpoisoningbulletin.com",
+      "n": 2,
+      "avg_tone": -3.595
     },
     {
-      "source": "barcablaugranes.com",
-      "n": 1,
-      "avg_tone": 0.928
+      "source": "edmontonsun.com",
+      "n": 2,
+      "avg_tone": -0.747
     },
     {
-      "source": "abcnews.com",
-      "n": 1,
-      "avg_tone": -3.877
+      "source": "aljazeera.com",
+      "n": 2,
+      "avg_tone": -3.655
     },
     {
-      "source": "kfgo.com",
-      "n": 1,
-      "avg_tone": -1.657
+      "source": "mlive.com",
+      "n": 2,
+      "avg_tone": 1.181
     },
     {
-      "source": "keysnews.com",
+      "source": "cnet.com",
       "n": 1,
-      "avg_tone": -6.388
+      "avg_tone": 1.389
     },
     {
-      "source": "newser.com",
+      "source": "ecoticias.com",
       "n": 1,
-      "avg_tone": -3.689
+      "avg_tone": -2.124
     },
     {
-      "source": "thestar.com.my",
+      "source": "clickorlando.com",
       "n": 1,
-      "avg_tone": -1.543
+      "avg_tone": 0.196
     },
     {
-      "source": "orissapost.com",
+      "source": "butlereagle.com",
       "n": 1,
-      "avg_tone": -6.355
+      "avg_tone": -5.979
     },
     {
-      "source": "rte.ie",
+      "source": "science20.com",
       "n": 1,
-      "avg_tone": -6.272
-    },
-    {
-      "source": "irishtimes.com",
-      "n": 1,
-      "avg_tone": -5.181
-    },
-    {
-      "source": "toronto.citynews.ca",
-      "n": 1,
-      "avg_tone": -0.074
+      "avg_tone": 0.0
     }
   ],
   "top_themes": [
     {
-      "theme": "LEADER",
-      "n": 167
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 227
     },
     {
       "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 213
+    },
+    {
+      "theme": "LEADER",
+      "n": 210
+    },
+    {
+      "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
+      "n": 185
+    },
+    {
+      "theme": "TOURISM",
+      "n": 172
+    },
+    {
+      "theme": "WB_346_COMPETITIVE_INDUSTRIES",
+      "n": 169
+    },
+    {
+      "theme": "WB_818_INDUSTRY_POLICY_AND_REAL_SECTORS",
+      "n": 169
+    },
+    {
+      "theme": "WB_825_TOURISM",
       "n": 167
     },
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 160
-    },
-    {
-      "theme": "CRISISLEX_C07_SAFETY",
-      "n": 118
-    },
-    {
       "theme": "TAX_ETHNICITY_AMERICAN",
-      "n": 113
-    },
-    {
-      "theme": "GENERAL_GOVERNMENT",
-      "n": 92
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 80
-    },
-    {
-      "theme": "EPU_POLICY_LAW",
-      "n": 75
-    },
-    {
-      "theme": "LEGISLATION",
-      "n": 74
+      "n": 147
     },
     {
       "theme": "TAX_FNCACT_LEADERS",
-      "n": 71
+      "n": 133
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 115
+    },
+    {
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 101
+    },
+    {
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 85
+    },
+    {
+      "theme": "ECON_STOCKMARKET",
+      "n": 85
     },
     {
       "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
-      "n": 66
-    },
-    {
-      "theme": "UNREST_BELLIGERENT",
-      "n": 65
-    },
-    {
-      "theme": "DRONES",
-      "n": 60
-    },
-    {
-      "theme": "WB_845_LEGAL_AND_REGULATORY_FRAMEWORK",
-      "n": 59
-    },
-    {
-      "theme": "WB_962_INTERNATIONAL_LAW",
-      "n": 59
+      "n": 73
     }
   ]
 }
