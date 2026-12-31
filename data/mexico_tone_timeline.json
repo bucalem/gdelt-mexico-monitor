@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-31T08:51:16.418077+00:00",
-  "rows_total_scanned_last_run": 2455,
-  "rows_mexico_last_run": 66,
-  "overall_avg_tone_4h": -2.751,
+  "generated_at": "2026-12-31T16:54:08.696370+00:00",
+  "rows_total_scanned_last_run": 4283,
+  "rows_mexico_last_run": 55,
+  "overall_avg_tone_4h": -2.734,
   "timeline": [
-    {
-      "time": "2026-12-28T10:00",
-      "avg_tone": -4.119,
-      "n_articles": 15
-    },
-    {
-      "time": "2026-12-28T10:15",
-      "avg_tone": -3.844,
-      "n_articles": 27
-    },
-    {
-      "time": "2026-12-28T10:30",
-      "avg_tone": -3.883,
-      "n_articles": 15
-    },
-    {
-      "time": "2026-12-28T10:45",
-      "avg_tone": -2.928,
-      "n_articles": 18
-    },
     {
       "time": "2026-12-28T20:30",
       "avg_tone": -3.428,
@@ -223,145 +203,165 @@
       "time": "2026-12-31T09:00",
       "avg_tone": -4.492,
       "n_articles": 14
+    },
+    {
+      "time": "2026-12-31T16:15",
+      "avg_tone": -0.739,
+      "n_articles": 21
+    },
+    {
+      "time": "2026-12-31T16:30",
+      "avg_tone": -0.785,
+      "n_articles": 17
+    },
+    {
+      "time": "2026-12-31T16:45",
+      "avg_tone": -0.867,
+      "n_articles": 12
+    },
+    {
+      "time": "2026-12-31T17:00",
+      "avg_tone": 0.445,
+      "n_articles": 5
     }
   ],
   "top_sources": [
     {
-      "source": "iheart.com",
-      "n": 29,
-      "avg_tone": -5.296
+      "source": "banderasnews.com",
+      "n": 4,
+      "avg_tone": 5.498
+    },
+    {
+      "source": "channel3000.com",
+      "n": 2,
+      "avg_tone": 2.031
+    },
+    {
+      "source": "news-bulletin.com",
+      "n": 2,
+      "avg_tone": 0.0
+    },
+    {
+      "source": "lbc.co.uk",
+      "n": 2,
+      "avg_tone": -1.833
+    },
+    {
+      "source": "aol.com",
+      "n": 2,
+      "avg_tone": -0.694
     },
     {
       "source": "ghanamma.com",
       "n": 2,
-      "avg_tone": -4.849
+      "avg_tone": -3.575
     },
     {
-      "source": "euronews.com",
-      "n": 2,
-      "avg_tone": 1.792
-    },
-    {
-      "source": "santafenewmexican.com",
-      "n": 2,
-      "avg_tone": -3.328
-    },
-    {
-      "source": "kob.com",
-      "n": 2,
-      "avg_tone": -1.694
-    },
-    {
-      "source": "ktvo.com",
+      "source": "twitchy.com",
       "n": 1,
-      "avg_tone": -6.331
+      "avg_tone": -2.174
     },
     {
-      "source": "gjsentinel.com",
+      "source": "calcuttanews.net",
       "n": 1,
-      "avg_tone": -6.331
+      "avg_tone": 5.082
     },
     {
-      "source": "freemalaysiatoday.com",
+      "source": "news-herald.com",
       "n": 1,
-      "avg_tone": 0.0
+      "avg_tone": -4.747
     },
     {
-      "source": "jns.org",
+      "source": "pjmedia.com",
       "n": 1,
-      "avg_tone": 2.282
+      "avg_tone": -6.184
     },
     {
-      "source": "nbcphiladelphia.com",
+      "source": "parisstaronline.com",
       "n": 1,
-      "avg_tone": -4.926
+      "avg_tone": 4.084
     },
     {
-      "source": "prnewswire.com",
+      "source": "bignewsnetwork.com",
       "n": 1,
-      "avg_tone": 5.965
+      "avg_tone": 5.079
     },
     {
-      "source": "standard.co.uk",
+      "source": "rador.ro",
       "n": 1,
-      "avg_tone": -3.448
+      "avg_tone": -2.658
     },
     {
-      "source": "winknews.com",
+      "source": "nbcnewyork.com",
       "n": 1,
-      "avg_tone": -4.843
+      "avg_tone": -0.998
     },
     {
-      "source": "emirates247.com",
+      "source": "wmtram.com",
       "n": 1,
-      "avg_tone": -1.166
-    },
-    {
-      "source": "dailymail.com",
-      "n": 1,
-      "avg_tone": -4.143
+      "avg_tone": -3.689
     }
   ],
   "top_themes": [
     {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 110
+      "theme": "LEADER",
+      "n": 129
     },
     {
-      "theme": "WB_696_PUBLIC_SECTOR_MANAGEMENT",
-      "n": 90
-    },
-    {
-      "theme": "WB_1014_CRIMINAL_JUSTICE",
-      "n": 90
-    },
-    {
-      "theme": "LEGISLATION",
-      "n": 89
-    },
-    {
-      "theme": "EPU_POLICY_LAW",
-      "n": 86
+      "theme": "TAX_WORLDLANGUAGES_LATIN",
+      "n": 106
     },
     {
       "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 106
+    },
+    {
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 95
+    },
+    {
+      "theme": "USPEC_POLICY1",
       "n": 86
     },
     {
-      "theme": "WB_840_JUSTICE",
-      "n": 85
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 72
     },
     {
-      "theme": "SECURITY_SERVICES",
-      "n": 79
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 71
     },
     {
-      "theme": "WB_1920_FINANCIAL_SECTOR_DEVELOPMENT",
-      "n": 79
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 67
     },
     {
-      "theme": "WB_328_FINANCIAL_INTEGRITY",
-      "n": 79
+      "theme": "LEGISLATION",
+      "n": 67
     },
     {
-      "theme": "WB_2082_LAW_ENFORCEMENT",
-      "n": 79
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 62
     },
     {
-      "theme": "TAX_FNCACT_CRIMINAL",
-      "n": 73
+      "theme": "TAX_ETHNICITY_AMERICAN",
+      "n": 58
     },
     {
-      "theme": "WB_831_GOVERNANCE",
-      "n": 61
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 57
     },
     {
-      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
-      "n": 56
+      "theme": "CRISISLEX_C07_SAFETY",
+      "n": 52
     },
     {
-      "theme": "WB_2024_ANTI_CORRUPTION_AUTHORITIES",
-      "n": 56
+      "theme": "TAX_ETHNICITY_CHINESE",
+      "n": 51
+    },
+    {
+      "theme": "TAX_WORLDLANGUAGES_CHINESE",
+      "n": 51
     }
   ]
 }
