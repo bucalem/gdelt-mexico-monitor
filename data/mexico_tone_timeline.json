@@ -1,29 +1,9 @@
 {
-  "generated_at": "2026-12-31T16:54:08.696370+00:00",
-  "rows_total_scanned_last_run": 4283,
-  "rows_mexico_last_run": 55,
-  "overall_avg_tone_4h": -2.734,
+  "generated_at": "2026-12-31T22:25:45.191947+00:00",
+  "rows_total_scanned_last_run": 3502,
+  "rows_mexico_last_run": 47,
+  "overall_avg_tone_4h": -2.603,
   "timeline": [
-    {
-      "time": "2026-12-28T20:30",
-      "avg_tone": -3.428,
-      "n_articles": 36
-    },
-    {
-      "time": "2026-12-28T20:45",
-      "avg_tone": -4.002,
-      "n_articles": 34
-    },
-    {
-      "time": "2026-12-28T21:00",
-      "avg_tone": -3.282,
-      "n_articles": 30
-    },
-    {
-      "time": "2026-12-28T21:15",
-      "avg_tone": -2.958,
-      "n_articles": 20
-    },
     {
       "time": "2026-12-29T03:00",
       "avg_tone": -1.95,
@@ -223,145 +203,165 @@
       "time": "2026-12-31T17:00",
       "avg_tone": 0.445,
       "n_articles": 5
+    },
+    {
+      "time": "2026-12-31T21:45",
+      "avg_tone": -0.035,
+      "n_articles": 12
+    },
+    {
+      "time": "2026-12-31T22:00",
+      "avg_tone": -1.193,
+      "n_articles": 14
+    },
+    {
+      "time": "2026-12-31T22:15",
+      "avg_tone": -2.629,
+      "n_articles": 15
+    },
+    {
+      "time": "2026-12-31T22:30",
+      "avg_tone": -2.298,
+      "n_articles": 6
     }
   ],
   "top_sources": [
     {
-      "source": "banderasnews.com",
-      "n": 4,
-      "avg_tone": 5.498
-    },
-    {
-      "source": "channel3000.com",
+      "source": "theconservativetreehouse.com",
       "n": 2,
-      "avg_tone": 2.031
-    },
-    {
-      "source": "news-bulletin.com",
-      "n": 2,
-      "avg_tone": 0.0
-    },
-    {
-      "source": "lbc.co.uk",
-      "n": 2,
-      "avg_tone": -1.833
+      "avg_tone": -1.22
     },
     {
       "source": "aol.com",
       "n": 2,
-      "avg_tone": -0.694
+      "avg_tone": 6.058
     },
     {
-      "source": "ghanamma.com",
-      "n": 2,
-      "avg_tone": -3.575
-    },
-    {
-      "source": "twitchy.com",
+      "source": "krmg.com",
       "n": 1,
-      "avg_tone": -2.174
+      "avg_tone": -9.375
     },
     {
-      "source": "calcuttanews.net",
+      "source": "ktvh.com",
       "n": 1,
-      "avg_tone": 5.082
+      "avg_tone": 2.897
     },
     {
-      "source": "news-herald.com",
+      "source": "culturemap.com",
       "n": 1,
-      "avg_tone": -4.747
+      "avg_tone": 3.981
     },
     {
-      "source": "pjmedia.com",
+      "source": "news-gazette.com",
       "n": 1,
-      "avg_tone": -6.184
+      "avg_tone": 0.0
     },
     {
-      "source": "parisstaronline.com",
+      "source": "alipac.us",
       "n": 1,
-      "avg_tone": 4.084
+      "avg_tone": -9.27
     },
     {
-      "source": "bignewsnetwork.com",
+      "source": "fansided.com",
       "n": 1,
-      "avg_tone": 5.079
+      "avg_tone": -2.024
     },
     {
-      "source": "rador.ro",
+      "source": "dailygazette.com",
       "n": 1,
-      "avg_tone": -2.658
+      "avg_tone": 0.0
     },
     {
-      "source": "nbcnewyork.com",
+      "source": "abc3340.com",
       "n": 1,
-      "avg_tone": -0.998
+      "avg_tone": 0.279
     },
     {
-      "source": "wmtram.com",
+      "source": "mynews4.com",
       "n": 1,
-      "avg_tone": -3.689
+      "avg_tone": 0.279
+    },
+    {
+      "source": "wsbradio.com",
+      "n": 1,
+      "avg_tone": -9.116
+    },
+    {
+      "source": "wboc.com",
+      "n": 1,
+      "avg_tone": -9.621
+    },
+    {
+      "source": "tpr.org",
+      "n": 1,
+      "avg_tone": -1.762
+    },
+    {
+      "source": "canadianinquirer.net",
+      "n": 1,
+      "avg_tone": -1.342
     }
   ],
   "top_themes": [
     {
-      "theme": "LEADER",
-      "n": 129
-    },
-    {
-      "theme": "TAX_WORLDLANGUAGES_LATIN",
-      "n": 106
-    },
-    {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 106
-    },
-    {
-      "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 95
-    },
-    {
-      "theme": "USPEC_POLICY1",
-      "n": 86
-    },
-    {
-      "theme": "EPU_POLICY_GOVERNMENT",
-      "n": 72
+      "theme": "AGRICULTURE",
+      "n": 54
     },
     {
       "theme": "GENERAL_GOVERNMENT",
-      "n": 71
-    },
-    {
-      "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 67
-    },
-    {
-      "theme": "LEGISLATION",
-      "n": 67
-    },
-    {
-      "theme": "EPU_ECONOMY_HISTORIC",
-      "n": 62
-    },
-    {
-      "theme": "TAX_ETHNICITY_AMERICAN",
-      "n": 58
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 57
+      "n": 49
     },
     {
       "theme": "CRISISLEX_C07_SAFETY",
-      "n": 52
+      "n": 39
     },
     {
-      "theme": "TAX_ETHNICITY_CHINESE",
-      "n": 51
+      "theme": "EPU_POLICY_GOVERNMENT",
+      "n": 37
     },
     {
-      "theme": "TAX_WORLDLANGUAGES_CHINESE",
-      "n": 51
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 37
+    },
+    {
+      "theme": "SCIENCE",
+      "n": 34
+    },
+    {
+      "theme": "TAX_FOODSTAPLES_MILK",
+      "n": 34
+    },
+    {
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 32
+    },
+    {
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 32
+    },
+    {
+      "theme": "LEADER",
+      "n": 29
+    },
+    {
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 29
+    },
+    {
+      "theme": "TAX_WORLDMAMMALS_JAGUAR",
+      "n": 24
+    },
+    {
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 24
+    },
+    {
+      "theme": "WB_507_ENERGY_AND_EXTRACTIVES",
+      "n": 23
+    },
+    {
+      "theme": "WB_895_MINING_SYSTEMS",
+      "n": 23
     }
   ]
 }
