@@ -1,29 +1,9 @@
 {
-  "generated_at": "2027-01-01T02:59:02.841094+00:00",
-  "rows_total_scanned_last_run": 2449,
-  "rows_mexico_last_run": 86,
-  "overall_avg_tone_4h": -1.702,
+  "generated_at": "2027-01-01T10:46:32.929282+00:00",
+  "rows_total_scanned_last_run": 2265,
+  "rows_mexico_last_run": 45,
+  "overall_avg_tone_4h": -1.027,
   "timeline": [
-    {
-      "time": "2026-12-29T03:00",
-      "avg_tone": -1.95,
-      "n_articles": 13
-    },
-    {
-      "time": "2026-12-29T03:15",
-      "avg_tone": -4.18,
-      "n_articles": 10
-    },
-    {
-      "time": "2026-12-29T03:30",
-      "avg_tone": -4.233,
-      "n_articles": 20
-    },
-    {
-      "time": "2026-12-29T03:45",
-      "avg_tone": -2.947,
-      "n_articles": 13
-    },
     {
       "time": "2026-12-29T11:00",
       "avg_tone": -1.891,
@@ -243,13 +223,38 @@
       "time": "2027-01-01T03:00",
       "avg_tone": -0.629,
       "n_articles": 18
+    },
+    {
+      "time": "2027-01-01T10:00",
+      "avg_tone": -1.38,
+      "n_articles": 18
+    },
+    {
+      "time": "2027-01-01T10:15",
+      "avg_tone": -0.977,
+      "n_articles": 9
+    },
+    {
+      "time": "2027-01-01T10:30",
+      "avg_tone": -0.769,
+      "n_articles": 6
+    },
+    {
+      "time": "2027-01-01T10:45",
+      "avg_tone": 0.222,
+      "n_articles": 12
     }
   ],
   "top_sources": [
     {
-      "source": "cbs4local.com",
-      "n": 3,
-      "avg_tone": -4.389
+      "source": "niagarafallsreview.ca",
+      "n": 5,
+      "avg_tone": -1.951
+    },
+    {
+      "source": "wellandtribune.ca",
+      "n": 5,
+      "avg_tone": -1.951
     },
     {
       "source": "ghanamma.com",
@@ -257,131 +262,126 @@
       "avg_tone": 0.424
     },
     {
-      "source": "wcti12.com",
+      "source": "caribbeanherald.com",
       "n": 2,
-      "avg_tone": -3.46
+      "avg_tone": -2.515
     },
     {
-      "source": "kpic.com",
+      "source": "iraqsun.com",
       "n": 2,
-      "avg_tone": -3.46
+      "avg_tone": 0.978
     },
     {
-      "source": "cubaheadlines.com",
-      "n": 2,
-      "avg_tone": -2.306
-    },
-    {
-      "source": "breitbart.com",
-      "n": 2,
-      "avg_tone": -8.485
-    },
-    {
-      "source": "kval.com",
-      "n": 2,
-      "avg_tone": -3.46
-    },
-    {
-      "source": "heraldglobe.com",
-      "n": 2,
-      "avg_tone": 0.219
-    },
-    {
-      "source": "krcrtv.com",
-      "n": 2,
-      "avg_tone": -3.46
-    },
-    {
-      "source": "katv.com",
-      "n": 2,
-      "avg_tone": -3.46
-    },
-    {
-      "source": "northcountrypublicradio.org",
+      "source": "europesun.com",
       "n": 1,
-      "avg_tone": 0.5
+      "avg_tone": 4.682
     },
     {
-      "source": "kcbx.org",
+      "source": "glasgowtimes.co.uk",
       "n": 1,
-      "avg_tone": 0.432
+      "avg_tone": 0.3
     },
     {
-      "source": "capebretonpost.com",
+      "source": "the-star.co.ke",
       "n": 1,
-      "avg_tone": 1.553
+      "avg_tone": -1.905
     },
     {
-      "source": "wuwf.org",
+      "source": "ibtimes.co.in",
       "n": 1,
-      "avg_tone": 0.432
+      "avg_tone": 4.606
     },
     {
-      "source": "hngn.com",
+      "source": "mirror.co.uk",
       "n": 1,
-      "avg_tone": -3.382
+      "avg_tone": 0.382
+    },
+    {
+      "source": "thehindubusinessline.com",
+      "n": 1,
+      "avg_tone": 0.0
+    },
+    {
+      "source": "middleeaststar.com",
+      "n": 1,
+      "avg_tone": -2.725
+    },
+    {
+      "source": "theguardian.com",
+      "n": 1,
+      "avg_tone": 1.274
+    },
+    {
+      "source": "arkansasonline.com",
+      "n": 1,
+      "avg_tone": -4.9
+    },
+    {
+      "source": "dailystar.co.uk",
+      "n": 1,
+      "avg_tone": 2.555
     }
   ],
   "top_themes": [
     {
-      "theme": "WB_698_TRADE",
-      "n": 306
-    },
-    {
-      "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 255
-    },
-    {
-      "theme": "TAX_ETHNICITY_CANADIAN",
-      "n": 234
-    },
-    {
-      "theme": "TAX_ETHNICITY_AMERICAN",
-      "n": 230
-    },
-    {
       "theme": "LEADER",
-      "n": 212
+      "n": 185
     },
     {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 204
+      "theme": "TAX_FNCACT_MINISTER",
+      "n": 118
+    },
+    {
+      "theme": "WB_698_TRADE",
+      "n": 101
+    },
+    {
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 71
+    },
+    {
+      "theme": "WB_2432_FRAGILITY_CONFLICT_AND_VIOLENCE",
+      "n": 62
     },
     {
       "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 195
+      "n": 62
+    },
+    {
+      "theme": "GENERAL_GOVERNMENT",
+      "n": 61
+    },
+    {
+      "theme": "MANMADE_DISASTER_IMPLIED",
+      "n": 61
+    },
+    {
+      "theme": "TAX_ETHNICITY_AMERICAN",
+      "n": 55
+    },
+    {
+      "theme": "WB_2433_CONFLICT_AND_VIOLENCE",
+      "n": 45
+    },
+    {
+      "theme": "WB_2462_POLITICAL_VIOLENCE_AND_WAR",
+      "n": 41
     },
     {
       "theme": "EPU_ECONOMY_HISTORIC",
-      "n": 163
+      "n": 40
+    },
+    {
+      "theme": "WB_2465_REVOLUTIONARY_VIOLENCE",
+      "n": 40
     },
     {
       "theme": "WB_1921_PRIVATE_SECTOR_DEVELOPMENT",
-      "n": 153
+      "n": 38
     },
     {
-      "theme": "WB_346_COMPETITIVE_INDUSTRIES",
-      "n": 146
-    },
-    {
-      "theme": "WB_818_INDUSTRY_POLICY_AND_REAL_SECTORS",
-      "n": 146
-    },
-    {
-      "theme": "WB_1281_MANUFACTURING",
-      "n": 146
-    },
-    {
-      "theme": "TAX_FNCACT_WORKERS",
-      "n": 139
-    },
-    {
-      "theme": "TAX_ECON_PRICE",
-      "n": 120
-    },
-    {
-      "theme": "EPU_POLICY_WHITE_HOUSE",
-      "n": 116
+      "theme": "TAX_ETHNICITY_CANADIAN",
+      "n": 32
     }
   ]
 }
