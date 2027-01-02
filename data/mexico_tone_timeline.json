@@ -1,34 +1,9 @@
 {
-  "generated_at": "2027-01-01T18:39:18.654460+00:00",
-  "rows_total_scanned_last_run": 3760,
-  "rows_mexico_last_run": 58,
-  "overall_avg_tone_4h": -1.299,
+  "generated_at": "2027-01-02T00:10:00.432374+00:00",
+  "rows_total_scanned_last_run": 2187,
+  "rows_mexico_last_run": 41,
+  "overall_avg_tone_4h": -0.983,
   "timeline": [
-    {
-      "time": "2026-12-29T18:45",
-      "avg_tone": -4.142,
-      "n_articles": 31
-    },
-    {
-      "time": "2026-12-29T19:00",
-      "avg_tone": -2.064,
-      "n_articles": 19
-    },
-    {
-      "time": "2026-12-29T19:15",
-      "avg_tone": -3.022,
-      "n_articles": 19
-    },
-    {
-      "time": "2026-12-29T23:45",
-      "avg_tone": -3.701,
-      "n_articles": 30
-    },
-    {
-      "time": "2026-12-30T00:00",
-      "avg_tone": -2.861,
-      "n_articles": 22
-    },
     {
       "time": "2026-12-30T00:15",
       "avg_tone": -2.29,
@@ -238,145 +213,165 @@
       "time": "2027-01-01T18:45",
       "avg_tone": 0.55,
       "n_articles": 9
+    },
+    {
+      "time": "2027-01-01T23:30",
+      "avg_tone": 1.646,
+      "n_articles": 13
+    },
+    {
+      "time": "2027-01-01T23:45",
+      "avg_tone": -0.715,
+      "n_articles": 7
+    },
+    {
+      "time": "2027-01-02T00:00",
+      "avg_tone": -1.343,
+      "n_articles": 7
+    },
+    {
+      "time": "2027-01-02T00:15",
+      "avg_tone": 0.234,
+      "n_articles": 14
     }
   ],
   "top_sources": [
     {
-      "source": "kfoxtv.com",
-      "n": 3,
-      "avg_tone": -0.408
+      "source": "riotimesonline.com",
+      "n": 5,
+      "avg_tone": -1.037
     },
     {
-      "source": "krcgtv.com",
-      "n": 3,
-      "avg_tone": -6.723
-    },
-    {
-      "source": "deadline.com",
+      "source": "butlereagle.com",
       "n": 2,
-      "avg_tone": 2.205
+      "avg_tone": -0.037
     },
     {
-      "source": "columbian.com",
+      "source": "thegazette.com",
       "n": 2,
-      "avg_tone": -1.855
+      "avg_tone": -1.52
     },
     {
-      "source": "morningjournal.com",
-      "n": 2,
-      "avg_tone": 1.185
-    },
-    {
-      "source": "koat.com",
-      "n": 2,
-      "avg_tone": -0.147
-    },
-    {
-      "source": "independent.co.uk",
+      "source": "wyomingnews.com",
       "n": 1,
-      "avg_tone": -2.354
+      "avg_tone": 2.521
     },
     {
-      "source": "dailykos.com",
+      "source": "dailymail.com",
       "n": 1,
-      "avg_tone": 0.344
+      "avg_tone": -1.898
     },
     {
-      "source": "garoweonline.com",
+      "source": "oilprice.com",
       "n": 1,
-      "avg_tone": -1.268
+      "avg_tone": -2.005
     },
     {
-      "source": "smh.com.au",
+      "source": "guampdn.com",
       "n": 1,
-      "avg_tone": 2.716
+      "avg_tone": 2.355
     },
     {
-      "source": "eonline.com",
+      "source": "foxla.com",
       "n": 1,
-      "avg_tone": 1.362
+      "avg_tone": 1.571
     },
     {
-      "source": "news4jax.com",
+      "source": "whbl.com",
       "n": 1,
-      "avg_tone": 2.653
+      "avg_tone": 3.636
     },
     {
-      "source": "stereogum.com",
+      "source": "themountainpress.com",
       "n": 1,
-      "avg_tone": 2.226
+      "avg_tone": 2.355
     },
     {
-      "source": "bozemandailychronicle.com",
+      "source": "omakchronicle.com",
       "n": 1,
-      "avg_tone": 2.454
+      "avg_tone": 2.355
     },
     {
-      "source": "nypost.com",
+      "source": "kjzz.org",
       "n": 1,
-      "avg_tone": -3.186
+      "avg_tone": 0.0
+    },
+    {
+      "source": "yardbarker.com",
+      "n": 1,
+      "avg_tone": -5.479
+    },
+    {
+      "source": "timesrepublican.com",
+      "n": 1,
+      "avg_tone": -4.747
+    },
+    {
+      "source": "pjmedia.com",
+      "n": 1,
+      "avg_tone": 1.513
     }
   ],
   "top_themes": [
     {
-      "theme": "NATURAL_DISASTER_ICE",
-      "n": 273
+      "theme": "WB_135_TRANSPORT",
+      "n": 65
+    },
+    {
+      "theme": "WB_1803_TRANSPORT_INFRASTRUCTURE",
+      "n": 56
+    },
+    {
+      "theme": "SOC_POINTSOFINTEREST_AIRPORT",
+      "n": 53
+    },
+    {
+      "theme": "WB_1804_AIRPORTS",
+      "n": 53
+    },
+    {
+      "theme": "TAX_ECON_PRICE",
+      "n": 52
     },
     {
       "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 129
-    },
-    {
-      "theme": "TAX_MILITARY_TITLE_OFFICER",
-      "n": 129
-    },
-    {
-      "theme": "TAX_FNCACT_OFFICER",
-      "n": 129
-    },
-    {
-      "theme": "LEADER",
-      "n": 76
-    },
-    {
-      "theme": "WB_698_TRADE",
-      "n": 74
-    },
-    {
-      "theme": "TAX_FNCACT_AGENT",
-      "n": 73
-    },
-    {
-      "theme": "CRISISLEX_CRISISLEXREC",
-      "n": 72
+      "n": 46
     },
     {
       "theme": "TAX_ETHNICITY_AMERICAN",
-      "n": 72
-    },
-    {
-      "theme": "TAX_FNCACT_IMMIGRANT",
-      "n": 72
-    },
-    {
-      "theme": "MEDICAL",
-      "n": 69
-    },
-    {
-      "theme": "TAX_FNCACT_AUTHOR",
-      "n": 69
-    },
-    {
-      "theme": "GENERAL_HEALTH",
-      "n": 67
-    },
-    {
-      "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 64
+      "n": 45
     },
     {
       "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 63
+      "n": 41
+    },
+    {
+      "theme": "LEADER",
+      "n": 39
+    },
+    {
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 37
+    },
+    {
+      "theme": "TAX_ETHNICITY_CANADIAN",
+      "n": 31
+    },
+    {
+      "theme": "WB_698_TRADE",
+      "n": 30
+    },
+    {
+      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
+      "n": 27
+    },
+    {
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 25
+    },
+    {
+      "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 25
     }
   ]
 }
