@@ -1,19 +1,9 @@
 {
-  "generated_at": "2027-01-02T00:10:00.432374+00:00",
-  "rows_total_scanned_last_run": 2187,
-  "rows_mexico_last_run": 41,
-  "overall_avg_tone_4h": -0.983,
+  "generated_at": "2027-01-02T05:58:36.499093+00:00",
+  "rows_total_scanned_last_run": 1955,
+  "rows_mexico_last_run": 16,
+  "overall_avg_tone_4h": -0.98,
   "timeline": [
-    {
-      "time": "2026-12-30T00:15",
-      "avg_tone": -2.29,
-      "n_articles": 17
-    },
-    {
-      "time": "2026-12-30T00:30",
-      "avg_tone": -3.214,
-      "n_articles": 17
-    },
     {
       "time": "2026-12-30T06:30",
       "avg_tone": -4.55,
@@ -233,145 +223,155 @@
       "time": "2027-01-02T00:15",
       "avg_tone": 0.234,
       "n_articles": 14
+    },
+    {
+      "time": "2027-01-02T05:15",
+      "avg_tone": -2.165,
+      "n_articles": 4
+    },
+    {
+      "time": "2027-01-02T05:30",
+      "avg_tone": -1.172,
+      "n_articles": 3
+    },
+    {
+      "time": "2027-01-02T05:45",
+      "avg_tone": -1.104,
+      "n_articles": 2
+    },
+    {
+      "time": "2027-01-02T06:00",
+      "avg_tone": -1.828,
+      "n_articles": 7
     }
   ],
   "top_sources": [
     {
-      "source": "riotimesonline.com",
-      "n": 5,
-      "avg_tone": -1.037
-    },
-    {
-      "source": "butlereagle.com",
+      "source": "hngnews.com",
       "n": 2,
-      "avg_tone": -0.037
+      "avg_tone": -4.39
     },
     {
-      "source": "thegazette.com",
+      "source": "recorderonline.com",
       "n": 2,
-      "avg_tone": -1.52
+      "avg_tone": 1.378
     },
     {
-      "source": "wyomingnews.com",
-      "n": 1,
-      "avg_tone": 2.521
+      "source": "el-balad.com",
+      "n": 2,
+      "avg_tone": -2.122
     },
     {
-      "source": "dailymail.com",
+      "source": "thedigitalcourier.com",
       "n": 1,
-      "avg_tone": -1.898
+      "avg_tone": -3.62
     },
     {
-      "source": "oilprice.com",
+      "source": "galvnews.com",
       "n": 1,
-      "avg_tone": -2.005
+      "avg_tone": -2.515
     },
     {
-      "source": "guampdn.com",
+      "source": "bnnbloomberg.ca",
       "n": 1,
-      "avg_tone": 2.355
+      "avg_tone": -0.641
     },
     {
-      "source": "foxla.com",
+      "source": "hometownregister.com",
       "n": 1,
-      "avg_tone": 1.571
+      "avg_tone": -3.62
     },
     {
-      "source": "whbl.com",
+      "source": "geneamusings.com",
       "n": 1,
-      "avg_tone": 3.636
+      "avg_tone": 1.411
     },
     {
-      "source": "themountainpress.com",
+      "source": "irishtimes.com",
       "n": 1,
-      "avg_tone": 2.355
+      "avg_tone": 0.728
     },
     {
-      "source": "omakchronicle.com",
+      "source": "cedarnews.net",
       "n": 1,
-      "avg_tone": 2.355
+      "avg_tone": -1.86
     },
     {
-      "source": "kjzz.org",
+      "source": "wyomingnewsnow.tv",
       "n": 1,
-      "avg_tone": 0.0
+      "avg_tone": -3.62
     },
     {
-      "source": "yardbarker.com",
+      "source": "wpbf.com",
       "n": 1,
-      "avg_tone": -5.479
+      "avg_tone": -0.976
     },
     {
-      "source": "timesrepublican.com",
+      "source": "latintimes.com",
       "n": 1,
-      "avg_tone": -4.747
-    },
-    {
-      "source": "pjmedia.com",
-      "n": 1,
-      "avg_tone": 1.513
+      "avg_tone": -2.204
     }
   ],
   "top_themes": [
     {
-      "theme": "WB_135_TRANSPORT",
-      "n": 65
-    },
-    {
-      "theme": "WB_1803_TRANSPORT_INFRASTRUCTURE",
-      "n": 56
-    },
-    {
-      "theme": "SOC_POINTSOFINTEREST_AIRPORT",
-      "n": 53
-    },
-    {
-      "theme": "WB_1804_AIRPORTS",
-      "n": 53
-    },
-    {
-      "theme": "TAX_ECON_PRICE",
-      "n": 52
-    },
-    {
       "theme": "MANMADE_DISASTER_IMPLIED",
-      "n": 46
-    },
-    {
-      "theme": "TAX_ETHNICITY_AMERICAN",
-      "n": 45
-    },
-    {
-      "theme": "USPEC_POLITICS_GENERAL1",
-      "n": 41
-    },
-    {
-      "theme": "LEADER",
-      "n": 39
-    },
-    {
-      "theme": "TAX_FNCACT_PRESIDENT",
-      "n": 37
-    },
-    {
-      "theme": "TAX_ETHNICITY_CANADIAN",
-      "n": 31
-    },
-    {
-      "theme": "WB_698_TRADE",
-      "n": 30
-    },
-    {
-      "theme": "UNGP_FORESTS_RIVERS_OCEANS",
-      "n": 27
-    },
-    {
-      "theme": "EPU_ECONOMY_HISTORIC",
-      "n": 25
+      "n": 34
     },
     {
       "theme": "CRISISLEX_CRISISLEXREC",
+      "n": 27
+    },
+    {
+      "theme": "LEADER",
       "n": 25
+    },
+    {
+      "theme": "TAX_FNCACT_PRESIDENT",
+      "n": 23
+    },
+    {
+      "theme": "CRISISLEX_T03_DEAD",
+      "n": 21
+    },
+    {
+      "theme": "USPEC_POLITICS_GENERAL1",
+      "n": 21
+    },
+    {
+      "theme": "EDUCATION",
+      "n": 20
+    },
+    {
+      "theme": "SOC_POINTSOFINTEREST_SCHOOL",
+      "n": 18
+    },
+    {
+      "theme": "KILL",
+      "n": 17
+    },
+    {
+      "theme": "TAX_FNCACT_MAN",
+      "n": 16
+    },
+    {
+      "theme": "WB_698_TRADE",
+      "n": 14
+    },
+    {
+      "theme": "TAX_ETHNICITY_CANADIAN",
+      "n": 10
+    },
+    {
+      "theme": "EPU_ECONOMY_HISTORIC",
+      "n": 9
+    },
+    {
+      "theme": "TAX_RELIGION_CHURCH",
+      "n": 9
+    },
+    {
+      "theme": "BORDER",
+      "n": 8
     }
   ]
 }
